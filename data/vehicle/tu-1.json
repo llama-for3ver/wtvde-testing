@@ -1,0 +1,283 @@
+{
+  "id": "tu-1",
+  "country": "ussr",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 4,
+  "economic_rank": 14,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 5.3,
+    "simulation": 5.7
+  },
+  "premium": true,
+  "release_date": "2021-09-07",
+  "value": 0,
+  "req_exp": 63000,
+  "ge_cost": 4880,
+  "crew_total_count": 3,
+  "train1_cost": 10000,
+  "train2_cost": 320000,
+  "train3_cost_gold": 1100,
+  "train3_cost_exp": 1050000,
+  "sl_mul_arcade": 2.16,
+  "sl_mul_realistic": 3.71,
+  "sl_mul_simulator": 12.0,
+  "exp_mul": 1.72,
+  "repair_time_arcade": 35.69,
+  "repair_time_realistic": 81.27,
+  "repair_time_simulator": 121.77,
+  "repair_time_no_crew_arcade": 407.38,
+  "repair_time_no_crew_realistic": 498.54,
+  "repair_time_no_crew_simulator": 579.54,
+  "repair_cost_arcade": 1779,
+  "repair_cost_realistic": 2655,
+  "repair_cost_simulator": 5037,
+  "repair_cost_per_min_arcade": 603,
+  "repair_cost_per_min_realistic": 598,
+  "repair_cost_per_min_simulator": 483,
+  "repair_cost_full_upgraded_arcade": 1779,
+  "repair_cost_full_upgraded_realistic": 2655,
+  "repair_cost_full_upgraded_simulator": 5037,
+  "aerodynamics": {
+    "length": 13.8,
+    "wingspan": 18.86,
+    "wing_area": 48.8,
+    "empty_weight": 7597.0,
+    "max_takeoff_weight": 12360.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ns23_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ns23_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ns45_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ns45_new_gun",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "t-18",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_torpedo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "tu-2_pkd-2",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_turret_belt_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_turret_new_gun",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "tu-1_default",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_6x_fab250",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_3x_fab500",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_3x_fab1000",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_2x_an45_torpedo",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_6x_brab250",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_3x_brab500",
+      "weapons": []
+    },
+    {
+      "name": "tu-1_3x_brab1000",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 3050.0,
+    "max_load_left_wing": 1350.0,
+    "max_load_right_wing": 1350.0,
+    "max_disbalance": 1100.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

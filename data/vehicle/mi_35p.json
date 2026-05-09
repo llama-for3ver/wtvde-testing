@@ -1,0 +1,320 @@
+{
+  "id": "mi_35p",
+  "country": "ussr",
+  "unit_class": "exp_helicopter",
+  "unit_move_type": "helicopter",
+  "vehicle_type": "attack_helicopter",
+  "vehicle_sub_types": [
+    "attack_helicopter",
+    "utility_helicopter"
+  ],
+  "rank": 7,
+  "economic_rank": 25,
+  "br": {
+    "arcade": 11.0,
+    "realistic": 11.7,
+    "simulation": 10.7
+  },
+  "premium": false,
+  "release_date": "2025-09-23",
+  "value": 1080000,
+  "req_exp": 540000,
+  "crew_total_count": 2,
+  "train1_cost": 300000,
+  "train2_cost": 1030000,
+  "train3_cost_gold": 3000,
+  "train3_cost_exp": 1140000,
+  "sl_mul_arcade": 1.0,
+  "sl_mul_realistic": 2.02,
+  "sl_mul_simulator": 3.43,
+  "exp_mul": 2.38,
+  "repair_time_arcade": 144.18,
+  "repair_time_realistic": 342.36,
+  "repair_time_simulator": 360.36,
+  "repair_time_no_crew_arcade": 624.36,
+  "repair_time_no_crew_realistic": 1020.72,
+  "repair_time_no_crew_simulator": 1056.72,
+  "repair_cost_arcade": 8770,
+  "repair_cost_realistic": 4568,
+  "repair_cost_simulator": 5071,
+  "repair_cost_per_min_arcade": 643,
+  "repair_cost_per_min_realistic": 1039,
+  "repair_cost_per_min_simulator": 1044,
+  "repair_cost_full_upgraded_arcade": 14967,
+  "repair_cost_full_upgraded_realistic": 7795,
+  "repair_cost_full_upgraded_simulator": 8655,
+  "modifications": [
+    {
+      "name": "MAW_system_heli_false_thermal_targets_large",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 370,
+      "value": 21000,
+      "repair_coeff": 0.164,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "automatic_air_extinguisher",
+      "tier": 3,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": 0.09,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98_main_rotor",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 370,
+      "value": 21000,
+      "repair_coeff": 0.065,
+      "icon": "modifications/cd_98_main_rotor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "heli_flak_jacket",
+      "tier": 1,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 18000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_flak_jacket.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_night_vision_system",
+      "tier": 4,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": 0.09,
+      "icon": "modifications/night_vision_device.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_screen_exhaust_device",
+      "tier": 1,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 18000,
+      "repair_coeff": 0.024,
+      "icon": "modifications/heli_screen_exhaust_device.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "heli_structure",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 370,
+      "value": 21000,
+      "repair_coeff": 0.046,
+      "icon": "modifications/heli_structure.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": 0.099,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "il_28sh_upk23_gunpod",
+      "tier": 3,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": null,
+      "icon": "modifications/gunpods.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ka_9K121",
+      "tier": 4,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": null,
+      "icon": "modifications/atgm_heli_preset.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_28_C13",
+      "tier": 1,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 18000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket_large.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_35_9M120_8",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 370,
+      "value": 21000,
+      "repair_coeff": null,
+      "icon": "modifications/atgm_heli_preset.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_35_9M39",
+      "tier": 4,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_heli",
+      "tier": 1,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 18000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_heli_cover",
+      "tier": 4,
+      "req_exp": 25000,
+      "ge_cost": 660,
+      "value": 37000,
+      "repair_coeff": 0.085,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ns23_belt_pack",
+      "tier": 1,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 18000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ns23_new_gun",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 370,
+      "value": 21000,
+      "repair_coeff": 0.019,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN3+",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN3+"
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": "GEN2",
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "ballistic_computer": {
+    "has_gun_ccip": true,
+    "has_turret_ccip": true,
+    "has_bombs_ccip": false,
+    "has_rocket_ccip": true,
+    "has_gun_ccrp": false,
+    "has_turret_ccrp": true,
+    "has_bombs_ccrp": false,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "mi_35p_default",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_9M39",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_c_8_ko",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_c_13",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_9M120_x16",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_9M120",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_rocket_9k127",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_4xfab250",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_2xfab500",
+      "weapons": []
+    },
+    {
+      "name": "mi_35p_upk_23_250",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 2400.0,
+    "max_load_left_wing": 1200.0,
+    "max_load_right_wing": 1200.0,
+    "max_disbalance": 500.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

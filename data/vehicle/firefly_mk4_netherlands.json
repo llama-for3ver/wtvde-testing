@@ -1,0 +1,295 @@
+{
+  "id": "firefly_mk4_netherlands",
+  "country": "france",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "naval_aircraft",
+    "strike_aircraft"
+  ],
+  "rank": 3,
+  "economic_rank": 9,
+  "br": {
+    "arcade": 4.0,
+    "realistic": 3.7,
+    "simulation": 4.0
+  },
+  "premium": false,
+  "release_date": "2024-06-19",
+  "value": 76000,
+  "req_exp": 26000,
+  "crew_total_count": 2,
+  "train1_cost": 22000,
+  "train2_cost": 76000,
+  "train3_cost_gold": 500,
+  "train3_cost_exp": 320000,
+  "sl_mul_arcade": 0.61,
+  "sl_mul_realistic": 1.21,
+  "sl_mul_simulator": 2.48,
+  "exp_mul": 1.42,
+  "repair_time_arcade": 7.0,
+  "repair_time_realistic": 16.07,
+  "repair_time_simulator": 49.48,
+  "repair_time_no_crew_arcade": 350.0,
+  "repair_time_no_crew_realistic": 368.14,
+  "repair_time_no_crew_simulator": 434.96,
+  "repair_cost_arcade": 897,
+  "repair_cost_realistic": 1465,
+  "repair_cost_simulator": 3290,
+  "repair_cost_per_min_arcade": 358,
+  "repair_cost_per_min_realistic": 371,
+  "repair_cost_per_min_simulator": 319,
+  "repair_cost_full_upgraded_arcade": 1161,
+  "repair_cost_full_upgraded_realistic": 1840,
+  "repair_cost_full_upgraded_simulator": 4133,
+  "required_vehicle": "fokker_d23",
+  "aerodynamics": {
+    "length": 11.46,
+    "wingspan": 13.57,
+    "wing_area": 31.48,
+    "empty_weight": 4960.0,
+    "max_takeoff_weight": 9000.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 115,
+      "value": 2200,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 140,
+      "value": 2700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "gloster_rc",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 140,
+      "value": 2700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_lbc",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 250,
+      "value": 4900,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_mbc",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 180,
+      "value": 3500,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_belt_pack",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 115,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk5_new_gun",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 140,
+      "value": 2700,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 140,
+      "value": 2700,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 180,
+      "value": 3500,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 250,
+      "value": 4900,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 250,
+      "value": 4900,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 115,
+      "value": 2200,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "sea_hawk_25lb_rocket_ap_mk1",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 115,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 180,
+      "value": 3500,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "firefly_mk4_netherlands_default",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_rp3_rockets",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_rp3_x16_rockets",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_25ap_rockets",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_25ap_x16_rockets",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_500lbs_bombs",
+      "weapons": []
+    },
+    {
+      "name": "firefly_mk4_netherlands_1000lbs_bombs",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1140.0,
+    "max_load_left_wing": 570.0,
+    "max_load_right_wing": 570.0,
+    "max_disbalance": 300.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 10,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

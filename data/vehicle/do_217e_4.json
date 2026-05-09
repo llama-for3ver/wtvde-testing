@@ -1,0 +1,344 @@
+{
+  "id": "do_217e_4",
+  "country": "germany",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "frontline_bomber"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 5.0,
+    "realistic": 4.7,
+    "simulation": 4.3
+  },
+  "premium": false,
+  "value": 105000,
+  "req_exp": 17000,
+  "crew_total_count": 5,
+  "train1_cost": 30000,
+  "train2_cost": 105000,
+  "train3_cost_gold": 590,
+  "train3_cost_exp": 360000,
+  "sl_mul_arcade": 0.83,
+  "sl_mul_realistic": 2.03,
+  "sl_mul_simulator": 3.51,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 9.81,
+  "repair_time_realistic": 54.36,
+  "repair_time_simulator": 90.36,
+  "repair_time_no_crew_arcade": 355.62,
+  "repair_time_no_crew_realistic": 444.72,
+  "repair_time_no_crew_simulator": 516.72,
+  "repair_cost_arcade": 1184,
+  "repair_cost_realistic": 3082,
+  "repair_cost_simulator": 5067,
+  "repair_cost_per_min_arcade": 388,
+  "repair_cost_per_min_realistic": 400,
+  "repair_cost_per_min_simulator": 323,
+  "repair_cost_full_upgraded_arcade": 1592,
+  "repair_cost_full_upgraded_realistic": 4018,
+  "repair_cost_full_upgraded_simulator": 6606,
+  "required_vehicle": "do_217e_2",
+  "aerodynamics": {
+    "length": 18.2,
+    "wingspan": 19.0,
+    "wing_area": 56.6,
+    "empty_weight": 10204.0,
+    "max_takeoff_weight": 16500.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 155,
+      "value": 2400,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.051,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "do217_250-500kg_pylon",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "do217_2x1000kg_pylon",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "do217_etc2000",
+      "tier": 4,
+      "req_exp": 1900,
+      "ge_cost": 250,
+      "value": 3700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "flamm_250",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 155,
+      "value": 2400,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "flamm_500",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.05,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "mg131_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 155,
+      "value": 2400,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg131_turret_new_gun",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.014,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg15120_belt_pack",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg15120_new_gun",
+      "tier": 4,
+      "req_exp": 1900,
+      "ge_cost": 250,
+      "value": 3700,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg15_turret_new_gun",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.009,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 155,
+      "value": 2400,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mgff_turret_belt_pack",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mgff_turret_new_gun",
+      "tier": 4,
+      "req_exp": 1900,
+      "ge_cost": 250,
+      "value": 3700,
+      "repair_coeff": 0.014,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.035,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 1900,
+      "ge_cost": 250,
+      "value": 3700,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 1900,
+      "ge_cost": 250,
+      "value": 3700,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 155,
+      "value": 2400,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "do_217_e2_e4_default",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_sc50",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_sc250",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_sc500",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_2x_sc1000",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_sc1000",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_fl250",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_flamm500",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_pc500",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_pc1000",
+      "weapons": []
+    },
+    {
+      "name": "do_217_e2_e4_torpedo",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 4000.0,
+    "max_load_left_wing": 1200.0,
+    "max_load_right_wing": 1200.0,
+    "max_disbalance": 900.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

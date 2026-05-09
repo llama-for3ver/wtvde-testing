@@ -1,0 +1,326 @@
+{
+  "id": "germ_sdkfz_234_2_mod",
+  "country": "germany",
+  "unit_class": "exp_tank",
+  "unit_move_type": "wheeled_vehicle",
+  "vehicle_type": "light_tank",
+  "vehicle_sub_types": [
+    "light_tank"
+  ],
+  "rank": 2,
+  "economic_rank": 6,
+  "br": {
+    "arcade": 3.3,
+    "realistic": 3.7,
+    "simulation": 3.7
+  },
+  "premium": true,
+  "release_date": "2026-03-18",
+  "value": 0,
+  "req_exp": 11000,
+  "ge_cost": 1000,
+  "crew_total_count": 4,
+  "train1_cost": 4800,
+  "train2_cost": 32000,
+  "train3_cost_gold": 210,
+  "train3_cost_exp": 440000,
+  "sl_mul_arcade": 0.88,
+  "sl_mul_realistic": 1.14,
+  "sl_mul_simulator": 1.59,
+  "exp_mul": 1.24,
+  "repair_time_arcade": 1.12,
+  "repair_time_realistic": 2.24,
+  "repair_time_simulator": 2.34,
+  "repair_time_no_crew_arcade": 338.24,
+  "repair_time_no_crew_realistic": 340.48,
+  "repair_time_no_crew_simulator": 340.68,
+  "repair_cost_arcade": 439,
+  "repair_cost_realistic": 484,
+  "repair_cost_simulator": 655,
+  "repair_cost_per_min_arcade": 137,
+  "repair_cost_per_min_realistic": 129,
+  "repair_cost_per_min_simulator": 148,
+  "repair_cost_full_upgraded_arcade": 439,
+  "repair_cost_full_upgraded_realistic": 484,
+  "repair_cost_full_upgraded_simulator": 655,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 11740,
+  "modifications": [
+    {
+      "name": "50mm_kwk_38_39_APCR1_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "50mm_kwk_38_39_APCR2_ammo_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "camouflage_net",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_camouflage.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_car_suspension",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_car_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_wheels",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_wheels.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "50mm_KwK39_1_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "50mm_pzgr_39",
+          "ammo_type": "apc_tank",
+          "caliber": 0.05,
+          "mass": 2.05,
+          "speed": 835.0,
+          "max_distance": 7000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.017
+        }
+      ]
+    },
+    {
+      "name": "7_92mm_MG42_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00792,
+          "mass": 0.01155,
+          "speed": 865.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00792,
+          "mass": 0.01155,
+          "speed": 865.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00792,
+          "mass": 0.01155,
+          "speed": 865.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00792,
+          "mass": 0.01155,
+          "speed": 865.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t_ball",
+          "caliber": 0.00792,
+          "mass": 0.01,
+          "speed": 905.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

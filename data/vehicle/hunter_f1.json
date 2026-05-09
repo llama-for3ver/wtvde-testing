@@ -1,0 +1,271 @@
+{
+  "id": "hunter_f1",
+  "country": "britain",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 9.0,
+    "realistic": 8.7,
+    "simulation": 9.0,
+    "ground_realistic": 9.0,
+    "ground_simulation": 9.0
+  },
+  "premium": false,
+  "value": 420000,
+  "req_exp": 150000,
+  "crew_total_count": 1,
+  "train1_cost": 120000,
+  "train2_cost": 420000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 890000,
+  "sl_mul_arcade": 1.26,
+  "sl_mul_realistic": 3.8,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 126.18,
+  "repair_time_realistic": 216.36,
+  "repair_time_simulator": 630.48,
+  "repair_time_no_crew_arcade": 588.36,
+  "repair_time_no_crew_realistic": 768.72,
+  "repair_time_no_crew_simulator": 1596.96,
+  "repair_cost_arcade": 3030,
+  "repair_cost_realistic": 8644,
+  "repair_cost_simulator": 9424,
+  "repair_cost_per_min_arcade": 1111,
+  "repair_cost_per_min_realistic": 1054,
+  "repair_cost_per_min_simulator": 865,
+  "repair_cost_full_upgraded_arcade": 4436,
+  "repair_cost_full_upgraded_realistic": 12656,
+  "repair_cost_full_upgraded_simulator": 13798,
+  "required_vehicle": "venom_fb4",
+  "aerodynamics": {
+    "length": 12.8,
+    "wingspan": 10.26,
+    "wing_area": 31.56,
+    "empty_weight": 5970.31,
+    "max_takeoff_weight": 9530.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 8600,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "aden_belt_pack",
+      "tier": 1,
+      "req_exp": 8600,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "aden_new_gun",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": 0.022,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 14000,
+      "ge_cost": 460,
+      "value": 22000,
+      "repair_coeff": 0.078,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": 0.057,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": 0.056,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 14000,
+      "ge_cost": 460,
+      "value": 22000,
+      "repair_coeff": 0.085,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hydravlic_power",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 460,
+      "value": 22000,
+      "repair_coeff": 0.022,
+      "icon": "modifications/booster.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 1,
+      "req_exp": 8600,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": 0.04,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 14000,
+      "ge_cost": 460,
+      "value": 22000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 14000,
+      "ge_cost": 460,
+      "value": 22000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonADEN",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.237,
+          "speed": 810.0,
+          "max_distance": 4000.0,
+          "explosive_type": "torpex",
+          "explosive_mass": 0.056
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.03,
+          "mass": 0.247,
+          "speed": 810.0,
+          "max_distance": 4000.0,
+          "explosive_type": "torpex",
+          "explosive_mass": 0.056
+        },
+        {
+          "name": null,
+          "ammo_type": "ap",
+          "caliber": 0.03,
+          "mass": 0.274,
+          "speed": 795.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.03,
+          "mass": 0.247,
+          "speed": 810.0,
+          "max_distance": 4000.0,
+          "explosive_type": "torpex",
+          "explosive_mass": 0.056
+        },
+        {
+          "name": null,
+          "ammo_type": "ap",
+          "caliber": 0.03,
+          "mass": 0.274,
+          "speed": 795.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap",
+          "caliber": 0.03,
+          "mass": 0.274,
+          "speed": 795.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.237,
+          "speed": 810.0,
+          "max_distance": 4000.0,
+          "explosive_type": "torpex",
+          "explosive_mass": 0.056
+        },
+        {
+          "name": null,
+          "ammo_type": "ap",
+          "caliber": 0.03,
+          "mass": 0.274,
+          "speed": 795.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.03,
+          "mass": 0.247,
+          "speed": 810.0,
+          "max_distance": 4000.0,
+          "explosive_type": "torpex",
+          "explosive_mass": 0.056
+        }
+      ]
+    }
+  ]
+}

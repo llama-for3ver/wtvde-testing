@@ -1,0 +1,273 @@
+{
+  "id": "uk_ratel_zt3",
+  "country": "britain",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "wheeled_vehicle",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "missile_tank",
+    "tank_destroyer"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 8.3,
+    "realistic": 8.3,
+    "simulation": 8.3
+  },
+  "premium": false,
+  "release_date": "2021-03-10",
+  "value": 450000,
+  "req_exp": 81000,
+  "crew_total_count": 4,
+  "train1_cost": 130000,
+  "train2_cost": 450000,
+  "train3_cost_gold": 2000,
+  "train3_cost_exp": 890000,
+  "sl_mul_arcade": 1.6,
+  "sl_mul_realistic": 2.1,
+  "sl_mul_simulator": 2.5,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 135.18,
+  "repair_time_realistic": 288.36,
+  "repair_time_simulator": 288.36,
+  "repair_time_no_crew_arcade": 606.36,
+  "repair_time_no_crew_realistic": 912.72,
+  "repair_time_no_crew_simulator": 912.72,
+  "repair_cost_arcade": 4177,
+  "repair_cost_realistic": 4782,
+  "repair_cost_simulator": 5065,
+  "repair_cost_per_min_arcade": 1009,
+  "repair_cost_per_min_realistic": 971,
+  "repair_cost_per_min_simulator": 944,
+  "repair_cost_full_upgraded_arcade": 5874,
+  "repair_cost_full_upgraded_realistic": 6727,
+  "repair_cost_full_upgraded_simulator": 7125,
+  "required_vehicle": "uk_fv510_isv",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 18500,
+  "modifications": [
+    {
+      "name": "127mm_uk_zt3_ingwe_ammo_pack",
+      "tier": 3,
+      "req_exp": 8800,
+      "ge_cost": 340,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3300,
+      "ge_cost": 430,
+      "value": 17000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "modern_tank_laser_rangefinder",
+      "tier": 4,
+      "req_exp": 9200,
+      "ge_cost": 360,
+      "value": 15000,
+      "repair_coeff": 0.021,
+      "icon": "modifications/tank_laser_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_car_suspension",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 430,
+      "value": 17000,
+      "repair_coeff": 0.021,
+      "icon": "modifications/new_car_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 430,
+      "value": 17000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 9200,
+      "ge_cost": 360,
+      "value": 15000,
+      "repair_coeff": 0.055,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 8800,
+      "ge_cost": 340,
+      "value": 14000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 9400,
+      "ge_cost": 370,
+      "value": 15000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 9200,
+      "ge_cost": 360,
+      "value": 15000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 8800,
+      "ge_cost": 340,
+      "value": 14000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_wheels",
+      "tier": 1,
+      "req_exp": 9400,
+      "ge_cost": 370,
+      "value": 15000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_wheels.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "night_vision_system",
+      "tier": 4,
+      "req_exp": 9200,
+      "ge_cost": 360,
+      "value": 15000,
+      "repair_coeff": 0.075,
+      "icon": "modifications/night_vision_device.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 8800,
+      "ge_cost": 340,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 4,
+      "req_exp": 9200,
+      "ge_cost": 360,
+      "value": 15000,
+      "repair_coeff": 0.053,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 2800,
+      "ge_cost": 370,
+      "value": 15000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": "GEN3",
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN2"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "127mm_ZT_3_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "127mm_swift",
+          "ammo_type": "atgm_tank",
+          "caliber": 0.127,
+          "mass": 28.0,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "7_62mm_Browning_MG4_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.00762,
+          "mass": 0.009849433,
+          "speed": 835.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

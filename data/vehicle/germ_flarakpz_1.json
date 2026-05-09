@@ -1,0 +1,249 @@
+{
+  "id": "germ_flarakpz_1",
+  "country": "germany",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "tank",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 7,
+  "economic_rank": 25,
+  "br": {
+    "arcade": 10.0,
+    "realistic": 10.0,
+    "simulation": 10.0
+  },
+  "premium": false,
+  "release_date": "2019-05-28",
+  "value": 830000,
+  "req_exp": 300000,
+  "crew_total_count": 3,
+  "train1_cost": 240000,
+  "train2_cost": 830000,
+  "train3_cost_gold": 2100,
+  "train3_cost_exp": 1140000,
+  "sl_mul_arcade": 1.6,
+  "sl_mul_realistic": 1.98,
+  "sl_mul_simulator": 2.38,
+  "exp_mul": 2.38,
+  "repair_time_arcade": 171.18,
+  "repair_time_realistic": 342.36,
+  "repair_time_simulator": 360.36,
+  "repair_time_no_crew_arcade": 678.36,
+  "repair_time_no_crew_realistic": 1020.72,
+  "repair_time_no_crew_simulator": 1056.72,
+  "repair_cost_arcade": 4682,
+  "repair_cost_realistic": 4739,
+  "repair_cost_simulator": 5428,
+  "repair_cost_per_min_arcade": 991,
+  "repair_cost_per_min_realistic": 1113,
+  "repair_cost_per_min_simulator": 1101,
+  "repair_cost_full_upgraded_arcade": 6718,
+  "repair_cost_full_upgraded_realistic": 6799,
+  "repair_cost_full_upgraded_simulator": 7787,
+  "required_vehicle": "germ_wiesel_2_adwc",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 32500,
+  "modifications": [
+    {
+      "name": "163mm_roland_3_aam_ammo_pack",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 290,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 290,
+      "value": 19000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 410,
+      "value": 26000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 410,
+      "value": 26000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3600,
+      "ge_cost": 290,
+      "value": 19000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "modern_tank_stereo_rangefinder",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 410,
+      "value": 26000,
+      "repair_coeff": 0.022,
+      "icon": "modifications/tank_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 290,
+      "value": 19000,
+      "repair_coeff": 0.019,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 410,
+      "value": 26000,
+      "repair_coeff": 0.056,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 390,
+      "value": 25000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 18000,
+      "ge_cost": 440,
+      "value": 28000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 290,
+      "value": 19000,
+      "repair_coeff": 0.011,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 18000,
+      "ge_cost": 440,
+      "value": 28000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 410,
+      "value": 26000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 390,
+      "value": 25000,
+      "repair_coeff": 0.033,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 390,
+      "value": 25000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 390,
+      "value": 25000,
+      "repair_coeff": 0.055,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 5400,
+      "ge_cost": 440,
+      "value": 28000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "163mm_roland_2_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "163mm_roland_2",
+          "ammo_type": "sam_tank",
+          "caliber": 0.163,
+          "mass": 65.0,
+          "speed": 550.0,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

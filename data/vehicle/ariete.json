@@ -1,0 +1,180 @@
+{
+  "id": "ariete",
+  "country": "italy",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 9.3,
+    "realistic": 9.3,
+    "simulation": 9.0
+  },
+  "premium": true,
+  "release_date": "2022-06-15",
+  "value": 0,
+  "req_exp": 150000,
+  "ge_cost": 8730,
+  "crew_total_count": 1,
+  "train1_cost": 10000,
+  "train2_cost": 680000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 1780000,
+  "sl_mul_arcade": 2.46,
+  "sl_mul_realistic": 7.6,
+  "sl_mul_simulator": 12.0,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 84.21,
+  "repair_time_realistic": 243.27,
+  "repair_time_simulator": 256.77,
+  "repair_time_no_crew_arcade": 504.42,
+  "repair_time_no_crew_realistic": 822.54,
+  "repair_time_no_crew_simulator": 849.54,
+  "repair_cost_arcade": 2075,
+  "repair_cost_realistic": 6271,
+  "repair_cost_simulator": 6833,
+  "repair_cost_per_min_arcade": 801,
+  "repair_cost_per_min_realistic": 734,
+  "repair_cost_per_min_simulator": 627,
+  "repair_cost_full_upgraded_arcade": 2075,
+  "repair_cost_full_upgraded_realistic": 6271,
+  "repair_cost_full_upgraded_simulator": 6833,
+  "aerodynamics": {
+    "length": 10.1,
+    "wingspan": 12.58,
+    "wing_area": 24.24,
+    "empty_weight": 3385.0,
+    "max_takeoff_weight": 5606.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "aden_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "aden_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonHispano_hs825",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.03,
+          "mass": 0.225,
+          "speed": 1100.0,
+          "max_distance": 4500.0,
+          "explosive_type": "rdx_tnt",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.23,
+          "speed": 1095.0,
+          "max_distance": 8290.0,
+          "explosive_type": "trianilite",
+          "explosive_mass": 0.022
+        }
+      ]
+    }
+  ]
+}

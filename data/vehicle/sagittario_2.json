@@ -1,0 +1,180 @@
+{
+  "id": "sagittario_2",
+  "country": "italy",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 9.0,
+    "realistic": 9.3,
+    "simulation": 8.0
+  },
+  "premium": false,
+  "release_date": "2021-06-02",
+  "value": 420000,
+  "req_exp": 150000,
+  "crew_total_count": 1,
+  "train1_cost": 120000,
+  "train2_cost": 420000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 890000,
+  "sl_mul_arcade": 1.3,
+  "sl_mul_realistic": 3.8,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 126.18,
+  "repair_time_realistic": 630.64,
+  "repair_time_simulator": 638.02,
+  "repair_time_no_crew_arcade": 588.36,
+  "repair_time_no_crew_realistic": 1597.28,
+  "repair_time_no_crew_simulator": 1612.04,
+  "repair_cost_arcade": 3522,
+  "repair_cost_realistic": 9505,
+  "repair_cost_simulator": 13342,
+  "repair_cost_per_min_arcade": 1226,
+  "repair_cost_per_min_realistic": 1159,
+  "repair_cost_per_min_simulator": 929,
+  "repair_cost_full_upgraded_arcade": 4690,
+  "repair_cost_full_upgraded_realistic": 12656,
+  "repair_cost_full_upgraded_simulator": 17766,
+  "required_vehicle": "fiat_g91_ps",
+  "aerodynamics": {
+    "length": 10.1,
+    "wingspan": 12.58,
+    "wing_area": 24.24,
+    "empty_weight": 3385.0,
+    "max_takeoff_weight": 5606.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 350,
+      "value": 21000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "aden_belt_pack",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 350,
+      "value": 21000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "aden_new_gun",
+      "tier": 2,
+      "req_exp": 9700,
+      "ge_cost": 260,
+      "value": 15000,
+      "repair_coeff": 0.02,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 430,
+      "value": 25000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 570,
+      "value": 33000,
+      "repair_coeff": 0.051,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 16000,
+      "ge_cost": 430,
+      "value": 25000,
+      "repair_coeff": 0.077,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 9700,
+      "ge_cost": 260,
+      "value": 15000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 570,
+      "value": 33000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 9700,
+      "ge_cost": 260,
+      "value": 15000,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonHispano_hs825",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.03,
+          "mass": 0.225,
+          "speed": 1100.0,
+          "max_distance": 4500.0,
+          "explosive_type": "rdx_tnt",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.23,
+          "speed": 1095.0,
+          "max_distance": 8290.0,
+          "explosive_type": "trianilite",
+          "explosive_mass": 0.022
+        }
+      ]
+    }
+  ]
+}

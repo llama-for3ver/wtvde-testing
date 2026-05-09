@@ -1,0 +1,258 @@
+{
+  "id": "b_52h",
+  "country": "usa",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "jet_bomber",
+    "longrange_bomber"
+  ],
+  "rank": 6,
+  "economic_rank": 22,
+  "br": {
+    "arcade": 8.7,
+    "realistic": 8.7,
+    "simulation": 8.7
+  },
+  "premium": true,
+  "event": "nuclear_thunder",
+  "release_date": "2026-04-01",
+  "value": 480000,
+  "req_exp": 170000,
+  "crew_total_count": 6,
+  "train1_cost": 135000,
+  "train2_cost": 480000,
+  "train3_cost_gold": 2400,
+  "train3_cost_exp": 950000,
+  "sl_mul_arcade": 1.07,
+  "sl_mul_realistic": 3.35,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.2,
+  "repair_time_arcade": 135.18,
+  "repair_time_realistic": 655.99,
+  "repair_time_simulator": 667.09,
+  "repair_time_no_crew_arcade": 606.36,
+  "repair_time_no_crew_realistic": 1647.98,
+  "repair_time_no_crew_simulator": 1670.18,
+  "repair_cost_arcade": 3748,
+  "repair_cost_realistic": 13325,
+  "repair_cost_simulator": 19100,
+  "repair_cost_per_min_arcade": 1321,
+  "repair_cost_per_min_realistic": 1315,
+  "repair_cost_per_min_simulator": 956,
+  "repair_cost_full_upgraded_arcade": 4726,
+  "repair_cost_full_upgraded_realistic": 16804,
+  "repair_cost_full_upgraded_simulator": 24086,
+  "aerodynamics": {
+    "length": 70.0,
+    "wingspan": 70.0,
+    "wing_area": 370.0,
+    "empty_weight": 80000.0,
+    "max_takeoff_weight": 255000.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 300,
+      "value": 15000,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "M60_belt_pack",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 300,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "M60_new_gun",
+      "tier": 3,
+      "req_exp": 9000,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 9000,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "countermeasures_belt_pack",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 300,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 9000,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 340,
+      "value": 17000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 47000,
+      "ge_cost": 1500,
+      "value": 75000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 340,
+      "value": 17000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "us_2000lb_mk84",
+      "tier": 3,
+      "req_exp": 9000,
+      "ge_cost": 280,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_750lb_m117a1",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 340,
+      "value": 17000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN3",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN3"
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": "GEN1",
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "ballistic_computer": {
+    "has_gun_ccip": false,
+    "has_turret_ccip": false,
+    "has_bombs_ccip": true,
+    "has_rocket_ccip": false,
+    "has_gun_ccrp": false,
+    "has_turret_ccrp": false,
+    "has_bombs_ccrp": true,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "b_52h_default",
+      "weapons": []
+    },
+    {
+      "name": "b_52h_mk82_air",
+      "weapons": []
+    },
+    {
+      "name": "b_52h_mk117r",
+      "weapons": []
+    },
+    {
+      "name": "b_52h_mk117_air",
+      "weapons": []
+    },
+    {
+      "name": "b_52h_mk84",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 31500.0,
+    "max_load_left_wing": 10000.0,
+    "max_load_right_wing": 10000.0,
+    "max_disbalance": 10000.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

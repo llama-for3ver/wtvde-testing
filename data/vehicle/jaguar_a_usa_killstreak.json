@@ -1,0 +1,217 @@
+{
+  "id": "jaguar_a_usa_killstreak",
+  "country": "usa",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 6,
+  "economic_rank": 23,
+  "br": {
+    "arcade": 9.7,
+    "realistic": 10.0,
+    "simulation": 9.7
+  },
+  "premium": false,
+  "release_date": "2020-09-08",
+  "value": 530000,
+  "req_exp": 190000,
+  "crew_total_count": 1,
+  "train1_cost": 150000,
+  "train2_cost": 530000,
+  "train3_cost_gold": 2600,
+  "train3_cost_exp": 1010000,
+  "sl_mul_arcade": 0.9,
+  "sl_mul_realistic": 3.17,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.26,
+  "repair_time_arcade": 171.18,
+  "repair_time_realistic": 708.7,
+  "repair_time_simulator": 712.2,
+  "repair_time_no_crew_arcade": 678.36,
+  "repair_time_no_crew_realistic": 1753.4,
+  "repair_time_no_crew_simulator": 1760.4,
+  "repair_cost_arcade": 4577,
+  "repair_cost_realistic": 12657,
+  "repair_cost_simulator": 14477,
+  "repair_cost_per_min_arcade": 1773,
+  "repair_cost_per_min_realistic": 1774,
+  "repair_cost_per_min_simulator": 1394,
+  "repair_cost_full_upgraded_arcade": 4577,
+  "repair_cost_full_upgraded_realistic": 12657,
+  "repair_cost_full_upgraded_simulator": 14477,
+  "aerodynamics": {
+    "length": 12.62,
+    "wingspan": 11.23,
+    "wing_area": 32.56,
+    "empty_weight": 5382.6,
+    "max_takeoff_weight": 8061.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "ballistic_computer": {
+    "has_gun_ccip": true,
+    "has_turret_ccip": false,
+    "has_bombs_ccip": true,
+    "has_rocket_ccip": true,
+    "has_gun_ccrp": false,
+    "has_turret_ccrp": false,
+    "has_bombs_ccrp": false,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonDEFA553",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.028
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.028
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.03,
+          "mass": 0.275,
+          "speed": 760.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.03,
+          "mass": 0.275,
+          "speed": 760.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.03,
+          "mass": 0.275,
+          "speed": 760.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.03,
+          "mass": 0.275,
+          "speed": 760.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.028
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.03,
+          "mass": 0.275,
+          "speed": 760.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.05
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.24,
+          "speed": 820.0,
+          "max_distance": 4000.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.028
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "so_4050_vautour_2b",
+  "country": "france",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "jet_bomber"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 9.7,
+    "realistic": 9.0,
+    "simulation": 9.0,
+    "ground_realistic": 8.3,
+    "ground_simulation": 8.3
+  },
+  "premium": false,
+  "release_date": "2017-10-27",
+  "value": 420000,
+  "req_exp": 150000,
+  "crew_total_count": 2,
+  "train1_cost": 120000,
+  "train2_cost": 420000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 890000,
+  "sl_mul_arcade": 1.02,
+  "sl_mul_realistic": 2.59,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 117.18,
+  "repair_time_realistic": 633.36,
+  "repair_time_simulator": 643.01,
+  "repair_time_no_crew_arcade": 570.36,
+  "repair_time_no_crew_realistic": 1602.72,
+  "repair_time_no_crew_simulator": 1622.02,
+  "repair_cost_arcade": 2869,
+  "repair_cost_realistic": 10922,
+  "repair_cost_simulator": 15936,
+  "repair_cost_per_min_arcade": 1229,
+  "repair_cost_per_min_realistic": 1232,
+  "repair_cost_per_min_simulator": 903,
+  "repair_cost_full_upgraded_arcade": 3820,
+  "repair_cost_full_upgraded_realistic": 14543,
+  "repair_cost_full_upgraded_simulator": 21220,
+  "required_vehicle": "lancaster_mr7_france",
+  "aerodynamics": {
+    "length": 17.65,
+    "wingspan": 21.45,
+    "wing_area": 60.78,
+    "empty_weight": 13170.0,
+    "max_takeoff_weight": 23200.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 430,
+      "value": 21000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "b-17_sbc",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 430,
+      "value": 21000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "b-25_lbc",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "fr_750lb_m117",
+      "tier": 2,
+      "req_exp": 7200,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 690,
+      "value": 33000,
+      "repair_coeff": 0.051,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 360,
+      "value": 17000,
+      "repair_coeff": 0.077,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hydravlic_power",
+      "tier": 2,
+      "req_exp": 7200,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.02,
+      "icon": "modifications/booster.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 7200,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 690,
+      "value": 33000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 7200,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "so_4050_vautour_2b_default",
+      "weapons": []
+    },
+    {
+      "name": "so_4050_vautour_2b_bombs_500",
+      "weapons": []
+    },
+    {
+      "name": "so_4050_vautour_2b_bombs_750",
+      "weapons": []
+    },
+    {
+      "name": "so_4050_vautour_2b_bombs_1000",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 4400.0,
+    "max_load_left_wing": 1500.0,
+    "max_load_right_wing": 1500.0,
+    "max_disbalance": 1000.0,
+    "pylons": [
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

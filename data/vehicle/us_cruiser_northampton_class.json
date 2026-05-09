@@ -1,0 +1,489 @@
+{
+  "id": "us_cruiser_northampton_class",
+  "country": "usa",
+  "unit_class": "exp_cruiser",
+  "unit_move_type": "ship",
+  "vehicle_type": "heavy_cruiser",
+  "vehicle_sub_types": [
+    "heavy_cruiser"
+  ],
+  "rank": 4,
+  "economic_rank": 12,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 5.7,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "release_date": "2020-09-08",
+  "value": 115000,
+  "req_exp": 33000,
+  "crew_total_count": 872,
+  "train1_cost": 33000,
+  "train2_cost": 115000,
+  "train3_cost_gold": 820,
+  "train3_cost_exp": 440000,
+  "sl_mul_arcade": 3.97,
+  "sl_mul_realistic": 6.0,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.6,
+  "repair_time_arcade": 117.18,
+  "repair_time_realistic": 54.36,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 570.36,
+  "repair_time_no_crew_realistic": 444.72,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 7854,
+  "repair_cost_realistic": 8218,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 565,
+  "repair_cost_per_min_realistic": 405,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 10600,
+  "repair_cost_full_upgraded_realistic": 11090,
+  "required_vehicle": "us_destroyer_gearing",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 12800000,
+  "modifications": [
+    {
+      "name": "127mm_usa_mk36_navy_radio_fuse_ammo_pack",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": null,
+      "icon": "modifications/he_frag_proxi_fuze_ship.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "203mm_us_mk17_navy_special_common_ammo_pack",
+      "tier": 4,
+      "req_exp": 2300,
+      "ge_cost": 290,
+      "value": 4300,
+      "repair_coeff": null,
+      "icon": "modifications/he_frag_base_fuse_tank.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "203mm_us_mk19_navy_ap_ammo_pack",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 210,
+      "value": 3200,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "203mm_us_mk25_navy_hc_ammo_pack",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 200,
+      "value": 3000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 200,
+      "value": 3000,
+      "repair_coeff": 0.046,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aa_caliber_turrets",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 210,
+      "value": 3200,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_aa_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 200,
+      "value": 3000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": 0.008,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 2300,
+      "ge_cost": 290,
+      "value": 4300,
+      "repair_coeff": 0.023,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 210,
+      "value": 3200,
+      "repair_coeff": 0.026,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 2300,
+      "ge_cost": 290,
+      "value": 4300,
+      "repair_coeff": 0.011,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 200,
+      "value": 3000,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": 0.019,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_ammo_wetting",
+      "tier": 4,
+      "req_exp": 2300,
+      "ge_cost": 290,
+      "value": 4300,
+      "repair_coeff": 0.009,
+      "icon": "modifications/ship_ammo_wetting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_anti_fragmentation_protection",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": 0.011,
+      "icon": "modifications/ship_anti_fragmentation_protection.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": 0.011,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 200,
+      "value": 3000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_supportPlane",
+      "tier": 4,
+      "req_exp": 2300,
+      "ge_cost": 290,
+      "value": 4300,
+      "repair_coeff": 0.04,
+      "icon": "modifications/shipSupportPlane.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 210,
+      "value": 3200,
+      "repair_coeff": 0.046,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_venting",
+      "tier": 3,
+      "req_exp": 1400,
+      "ge_cost": 175,
+      "value": 2600,
+      "repair_coeff": 0.013,
+      "icon": "modifications/ship_venting.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "127mm_25_5inch_mk13_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 8,
+      "ammos": [
+        {
+          "name": "127mm_aa_mk34_mod10",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.127,
+          "mass": 25.0,
+          "speed": 792.0,
+          "max_distance": 50000.0,
+          "explosive_type": "exp_d",
+          "explosive_mass": 3.288
+        },
+        {
+          "name": "127mm_25_aac_mk36",
+          "ammo_type": "he_frag_dist_fuse",
+          "caliber": 0.127,
+          "mass": 24.42,
+          "speed": 657.0,
+          "max_distance": 50000.0,
+          "explosive_type": "exp_d",
+          "explosive_mass": 3.22
+        }
+      ]
+    },
+    {
+      "name": "12_7mm_m2_browning_naval_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 8,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "203mm_55_8inch_mk9_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 9,
+      "ammos": [
+        {
+          "name": "203mm_mk_14_common",
+          "ammo_type": "common_tank",
+          "caliber": 0.203,
+          "mass": 117.9,
+          "speed": 853.0,
+          "max_distance": 80000.0,
+          "explosive_type": "exp_d",
+          "explosive_mass": 4.94
+        }
+      ]
+    },
+    {
+      "name": "28mm_75_mk_1_chicago_piano_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 16,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.028,
+          "mass": 0.416,
+          "speed": 823.0,
+          "max_distance": 8500.0,
+          "explosive_type": "exp_d",
+          "explosive_mass": 0.015
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "fr_lorraine_155",
+  "country": "france",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 4.3,
+    "realistic": 4.3,
+    "simulation": 4.3
+  },
+  "premium": true,
+  "event": "chronicles_2018",
+  "value": 0,
+  "req_exp": 33000,
+  "ge_cost": 1600,
+  "crew_total_count": 6,
+  "train1_cost": 10000,
+  "train2_cost": 165000,
+  "train3_cost_gold": 470,
+  "train3_cost_exp": 710000,
+  "sl_mul_arcade": 1.76,
+  "sl_mul_realistic": 2.65,
+  "sl_mul_simulator": 3.41,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 7.08,
+  "repair_time_realistic": 14.71,
+  "repair_time_simulator": 14.71,
+  "repair_time_no_crew_arcade": 350.16,
+  "repair_time_no_crew_realistic": 365.42,
+  "repair_time_no_crew_simulator": 365.42,
+  "repair_cost_arcade": 835,
+  "repair_cost_realistic": 1033,
+  "repair_cost_simulator": 1309,
+  "repair_cost_per_min_arcade": 231,
+  "repair_cost_per_min_realistic": 241,
+  "repair_cost_per_min_simulator": 234,
+  "repair_cost_full_upgraded_arcade": 835,
+  "repair_cost_full_upgraded_realistic": 1033,
+  "repair_cost_full_upgraded_simulator": 1309,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 29950,
+  "modifications": [
+    {
+      "name": "155mm_M110_Smoke_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "155mm_Obusier_Modele_1950_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "155mm_m107",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.155,
+          "mass": 43.1,
+          "speed": 563.0,
+          "max_distance": 43000.0,
+          "explosive_type": "comp_b",
+          "explosive_mass": 6.98
+        }
+      ]
+    },
+    {
+      "name": "20mm_MG151_20_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "20mm_brgr",
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_pzbrgr_ph",
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

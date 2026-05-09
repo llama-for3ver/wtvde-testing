@@ -1,0 +1,459 @@
+{
+  "id": "la-7b-20",
+  "country": "ussr",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 4,
+  "economic_rank": 13,
+  "br": {
+    "arcade": 5.0,
+    "realistic": 5.0,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "value": 185000,
+  "req_exp": 54000,
+  "crew_total_count": 1,
+  "train1_cost": 52000,
+  "train2_cost": 185000,
+  "train3_cost_gold": 940,
+  "train3_cost_exp": 480000,
+  "sl_mul_arcade": 0.88,
+  "sl_mul_realistic": 2.12,
+  "sl_mul_simulator": 4.44,
+  "exp_mul": 1.66,
+  "repair_time_arcade": 42.74,
+  "repair_time_realistic": 144.36,
+  "repair_time_simulator": 72.36,
+  "repair_time_no_crew_arcade": 421.48,
+  "repair_time_no_crew_realistic": 624.72,
+  "repair_time_no_crew_simulator": 480.72,
+  "repair_cost_arcade": 2363,
+  "repair_cost_realistic": 5576,
+  "repair_cost_simulator": 8299,
+  "repair_cost_per_min_arcade": 758,
+  "repair_cost_per_min_realistic": 781,
+  "repair_cost_per_min_simulator": 632,
+  "repair_cost_full_upgraded_arcade": 3241,
+  "repair_cost_full_upgraded_realistic": 7414,
+  "repair_cost_full_upgraded_simulator": 11036,
+  "required_vehicle": "la-7",
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 2400,
+      "ge_cost": 155,
+      "value": 4400,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "b20_new_gun",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 330,
+      "value": 9300,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 2900,
+      "ge_cost": 190,
+      "value": 5300,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 2900,
+      "ge_cost": 190,
+      "value": 5300,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "la-7_armorplate_10",
+      "tier": 3,
+      "req_exp": 2900,
+      "ge_cost": 190,
+      "value": 5300,
+      "repair_coeff": 0.029,
+      "icon": "modifications/armor_back.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "la-7_dz-40",
+      "tier": 1,
+      "req_exp": 2400,
+      "ge_cost": 155,
+      "value": 4400,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "la-7_rear_armorglass_75",
+      "tier": 1,
+      "req_exp": 2400,
+      "ge_cost": 155,
+      "value": 4400,
+      "repair_coeff": 0.029,
+      "icon": "modifications/armor_glas.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 5300,
+      "ge_cost": 340,
+      "value": 9600,
+      "repair_coeff": 0.036,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 330,
+      "value": 9300,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 330,
+      "value": 9300,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 2400,
+      "ge_cost": 155,
+      "value": 4400,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "shvak_belt_pack",
+      "tier": 3,
+      "req_exp": 2900,
+      "ge_cost": 190,
+      "value": 5300,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 5300,
+      "ge_cost": 340,
+      "value": 9600,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonB20S",
+      "weapon_type": "cannon",
+      "count": 3,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.0056
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "LA7_default",
+      "weapons": []
+    },
+    {
+      "name": "la-7_fab50",
+      "weapons": [
+        {
+          "name": "su_fab50",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.24,
+              "mass": 49.76,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 26.35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "la-7_fab100",
+      "weapons": [
+        {
+          "name": "su_fab100",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.28,
+              "mass": 103.5,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 36.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "la-7_bombs",
+      "weapons": [
+        {
+          "name": "su_fab50",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.24,
+              "mass": 49.76,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 26.35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "id": "ussr_bmp_2",
+  "country": "ussr",
+  "unit_class": "exp_tank",
+  "unit_move_type": "tank",
+  "vehicle_type": "light_tank",
+  "vehicle_sub_types": [
+    "light_tank"
+  ],
+  "rank": 6,
+  "economic_rank": 20,
+  "br": {
+    "arcade": 8.7,
+    "realistic": 8.7,
+    "simulation": 8.7
+  },
+  "premium": false,
+  "release_date": "2018-09-11",
+  "value": 380000,
+  "req_exp": 135000,
+  "crew_total_count": 3,
+  "train1_cost": 110000,
+  "train2_cost": 380000,
+  "train3_cost_gold": 1400,
+  "train3_cost_exp": 830000,
+  "sl_mul_arcade": 1.21,
+  "sl_mul_realistic": 1.59,
+  "sl_mul_simulator": 1.97,
+  "exp_mul": 2.08,
+  "repair_time_arcade": 117.18,
+  "repair_time_realistic": 234.36,
+  "repair_time_simulator": 252.36,
+  "repair_time_no_crew_arcade": 570.36,
+  "repair_time_no_crew_realistic": 804.72,
+  "repair_time_no_crew_simulator": 840.72,
+  "repair_cost_arcade": 3063,
+  "repair_cost_realistic": 3299,
+  "repair_cost_simulator": 3939,
+  "repair_cost_per_min_arcade": 857,
+  "repair_cost_per_min_realistic": 861,
+  "repair_cost_per_min_simulator": 868,
+  "repair_cost_full_upgraded_arcade": 5123,
+  "repair_cost_full_upgraded_realistic": 5517,
+  "repair_cost_full_upgraded_simulator": 6587,
+  "required_vehicle": "ussr_bmp_1",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 14000,
+  "modifications": [
+    {
+      "name": "30mm_2a42_APDS_ammo_pack",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "30mm_2a42_AP_ammo_pack",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 260,
+      "value": 9600,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 5400,
+      "ge_cost": 240,
+      "value": 8600,
+      "repair_coeff": 0.037,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "bmp_2d_improvement",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/tank_additional_armor.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.037,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 1600,
+      "ge_cost": 240,
+      "value": 8600,
+      "repair_coeff": 0.012,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 5400,
+      "ge_cost": 240,
+      "value": 8600,
+      "repair_coeff": 0.022,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.065,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 260,
+      "value": 9600,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 5400,
+      "ge_cost": 240,
+      "value": 8600,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 260,
+      "value": 9600,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.057,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": 0.038,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_engine_smoke_screen_system",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.064,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 5400,
+      "ge_cost": 240,
+      "value": 8600,
+      "repair_coeff": 0.027,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 4,
+      "req_exp": 6500,
+      "ge_cost": 290,
+      "value": 10000,
+      "repair_coeff": 0.064,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_support_ucav",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 220,
+      "value": 8000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/scout_streak.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 1800,
+      "ge_cost": 260,
+      "value": 9600,
+      "repair_coeff": 0.012,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": "GEN1",
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "125mm_9m113_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "125mm_9M113",
+          "ammo_type": "atgm_tank",
+          "caliber": 0.125,
+          "mass": 14.5,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "30mm_2A42_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "30mm_UBR6",
+          "ammo_type": "ap_t",
+          "caliber": 0.03,
+          "mass": 0.4,
+          "speed": 970.0,
+          "max_distance": 7760.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UBR6",
+          "ammo_type": "ap_t",
+          "caliber": 0.03,
+          "mass": 0.4,
+          "speed": 970.0,
+          "max_distance": 7760.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UBR6",
+          "ammo_type": "ap_t",
+          "caliber": 0.03,
+          "mass": 0.4,
+          "speed": 970.0,
+          "max_distance": 7760.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UOR6",
+          "ammo_type": "he_frag_t",
+          "caliber": 0.03,
+          "mass": 0.385,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": "30mm_3UBR8",
+          "ammo_type": "apds_autocannon",
+          "caliber": 0.03,
+          "mass": 0.304,
+          "speed": 1120.0,
+          "max_distance": 7000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_3UBR8",
+          "ammo_type": "apds_autocannon",
+          "caliber": 0.03,
+          "mass": 0.304,
+          "speed": 1120.0,
+          "max_distance": 7000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_3UBR8",
+          "ammo_type": "apds_autocannon",
+          "caliber": 0.03,
+          "mass": 0.304,
+          "speed": 1120.0,
+          "max_distance": 7000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_3UBR8",
+          "ammo_type": "apds_autocannon",
+          "caliber": 0.03,
+          "mass": 0.304,
+          "speed": 1120.0,
+          "max_distance": 7000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UOR6",
+          "ammo_type": "he_frag_t",
+          "caliber": 0.03,
+          "mass": 0.385,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": "30mm_3ubr_11",
+          "ammo_type": "apds_fs_long_tank",
+          "caliber": 0.03,
+          "mass": 0.165,
+          "speed": 1260.0,
+          "max_distance": 10000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_3ubr_11",
+          "ammo_type": "apds_fs_long_tank",
+          "caliber": 0.03,
+          "mass": 0.165,
+          "speed": 1260.0,
+          "max_distance": 10000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_3ubr_11",
+          "ammo_type": "apds_fs_long_tank",
+          "caliber": 0.03,
+          "mass": 0.165,
+          "speed": 1260.0,
+          "max_distance": 10000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UOF8",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.389,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.049
+        },
+        {
+          "name": "30mm_UOF8",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.389,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.049
+        },
+        {
+          "name": "30mm_UOF8",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.389,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.049
+        },
+        {
+          "name": "30mm_UBR6",
+          "ammo_type": "ap_t",
+          "caliber": 0.03,
+          "mass": 0.4,
+          "speed": 970.0,
+          "max_distance": 7760.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UBR6",
+          "ammo_type": "ap_t",
+          "caliber": 0.03,
+          "mass": 0.4,
+          "speed": 970.0,
+          "max_distance": 7760.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "30mm_UOF8",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.389,
+          "speed": 960.0,
+          "max_distance": 7200.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.049
+        }
+      ]
+    },
+    {
+      "name": "7_62mm_PKT_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_i_ball",
+          "caliber": 0.00762,
+          "mass": 0.00995,
+          "speed": 817.5,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball",
+          "caliber": 0.00762,
+          "mass": 0.0091,
+          "speed": 865.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

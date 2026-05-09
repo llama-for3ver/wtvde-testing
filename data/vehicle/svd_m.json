@@ -1,0 +1,214 @@
+{
+  "id": "svd_m",
+  "country": "ussr",
+  "unit_class": "exp_human",
+  "unit_move_type": "unknown",
+  "vehicle_type": "human",
+  "vehicle_sub_types": [
+    "human",
+    "human_sniper"
+  ],
+  "rank": 7,
+  "economic_rank": 25,
+  "br": {
+    "arcade": 11.3,
+    "realistic": 11.3,
+    "simulation": 11.3
+  },
+  "premium": true,
+  "value": 830000,
+  "req_exp": 300000,
+  "train1_cost": 240000,
+  "train2_cost": 830000,
+  "train3_cost_gold": 3000,
+  "train3_cost_exp": 1140000,
+  "sl_mul_arcade": 1.48,
+  "sl_mul_realistic": 1.0,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 2.38,
+  "repair_time_arcade": 198.18,
+  "repair_time_realistic": 0.0,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 732.36,
+  "repair_time_no_crew_realistic": 0.0,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 6476,
+  "repair_cost_realistic": 0,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 1539,
+  "repair_cost_per_min_realistic": 0,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 6711,
+  "modifications": [
+    {
+      "name": "at_laucher_rpg_7",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 360,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/atgm_heli_preset.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "bulletproof_vest_light",
+      "tier": 1,
+      "req_exp": 11000,
+      "ge_cost": 330,
+      "value": 17000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/light_armor.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "bulletproof_vest_light_ghillie",
+      "tier": 1,
+      "req_exp": 11000,
+      "ge_cost": 330,
+      "value": 17000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/camouflage_suit.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "explosive_charge",
+      "tier": 3,
+      "req_exp": 22000,
+      "ge_cost": 670,
+      "value": 34000,
+      "repair_coeff": null,
+      "icon": "modifications/depth_charge.avif",
+      "mod_class": "equipment_grenade"
+    },
+    {
+      "name": "fpv_drone",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 640,
+      "value": 33000,
+      "repair_coeff": null,
+      "icon": "modifications/fpv_drone.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "human_medkit",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 640,
+      "value": 33000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/first_aid_kit_plus_mod.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "mpads_igla",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 360,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "muzzle_rotor43_svdm_suppressor",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 640,
+      "value": 33000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/muzzle_attachment_silencer.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_1p87",
+      "tier": 1,
+      "req_exp": 11000,
+      "ge_cost": 330,
+      "value": 17000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_holographic_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_scp_t4iecdq",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 360,
+      "value": 19000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_small_ratio_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_shakhin",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 640,
+      "value": 33000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_thermal_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_vortex_lpvo",
+      "tier": 3,
+      "req_exp": 22000,
+      "ge_cost": 670,
+      "value": 34000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_lvpo.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shotgun_ks_p",
+      "tier": 1,
+      "req_exp": 11000,
+      "ge_cost": 330,
+      "value": 17000,
+      "repair_coeff": null,
+      "icon": "modifications/underbarrel_shotgun.svg",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "sidearms_pistol_mp_443",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 360,
+      "value": 19000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/ship_type_boat.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "smoke_grenade",
+      "tier": 2,
+      "req_exp": 12000,
+      "ge_cost": 360,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "equipment_grenade"
+    },
+    {
+      "name": "strike_drone",
+      "tier": 3,
+      "req_exp": 22000,
+      "ge_cost": 670,
+      "value": 34000,
+      "repair_coeff": null,
+      "icon": "modifications/kamikaze_drone_mod.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "stun_grenade",
+      "tier": 1,
+      "req_exp": 11000,
+      "ge_cost": 330,
+      "value": 17000,
+      "repair_coeff": null,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "equipment_grenade"
+    }
+  ]
+}

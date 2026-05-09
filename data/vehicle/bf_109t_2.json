@@ -1,0 +1,246 @@
+{
+  "id": "bf_109t_2",
+  "country": "germany",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 2,
+  "economic_rank": 6,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 3.0,
+    "simulation": 3.0
+  },
+  "premium": true,
+  "release_date": "2025-09-23",
+  "value": 0,
+  "req_exp": 11000,
+  "ge_cost": 1000,
+  "crew_total_count": 1,
+  "train1_cost": 4800,
+  "train2_cost": 32000,
+  "train3_cost_gold": 250,
+  "train3_cost_exp": 440000,
+  "sl_mul_arcade": 0.83,
+  "sl_mul_realistic": 1.98,
+  "sl_mul_simulator": 4.02,
+  "exp_mul": 1.24,
+  "repair_time_arcade": 1.12,
+  "repair_time_realistic": 2.6,
+  "repair_time_simulator": 3.15,
+  "repair_time_no_crew_arcade": 338.24,
+  "repair_time_no_crew_realistic": 341.2,
+  "repair_time_no_crew_simulator": 342.3,
+  "repair_cost_arcade": 435,
+  "repair_cost_realistic": 771,
+  "repair_cost_simulator": 1160,
+  "repair_cost_per_min_arcade": 152,
+  "repair_cost_per_min_realistic": 135,
+  "repair_cost_per_min_simulator": 122,
+  "repair_cost_full_upgraded_arcade": 435,
+  "repair_cost_full_upgraded_realistic": 771,
+  "repair_cost_full_upgraded_simulator": 1160,
+  "aerodynamics": {
+    "length": 8.738,
+    "wingspan": 9.867,
+    "wing_area": 16.2,
+    "empty_weight": 2050.0,
+    "max_takeoff_weight": 2700.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "Bf-109E-3_4xSC50",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "Bf-109E-3_SC250",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "flamm_250",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "mg17_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mgff_belt_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mgffm_new_gun",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "bf_109t_2_default",
+      "weapons": []
+    },
+    {
+      "name": "bf_109t_2_4xSC50",
+      "weapons": []
+    },
+    {
+      "name": "bf_109t_2_SC250",
+      "weapons": []
+    },
+    {
+      "name": "bf_109t_2_flamm_250",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": null,
+    "max_load_left_wing": null,
+    "max_load_right_wing": null,
+    "max_disbalance": null,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

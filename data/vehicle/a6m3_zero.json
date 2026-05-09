@@ -1,0 +1,242 @@
+{
+  "id": "a6m3_zero",
+  "country": "japan",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "naval_aircraft"
+  ],
+  "rank": 3,
+  "economic_rank": 8,
+  "br": {
+    "arcade": 4.3,
+    "realistic": 4.0,
+    "simulation": 3.7
+  },
+  "premium": false,
+  "value": 47000,
+  "req_exp": 18000,
+  "crew_total_count": 1,
+  "train1_cost": 13000,
+  "train2_cost": 47000,
+  "train3_cost_gold": 400,
+  "train3_cost_exp": 280000,
+  "sl_mul_arcade": 0.52,
+  "sl_mul_realistic": 1.3,
+  "sl_mul_simulator": 2.73,
+  "exp_mul": 1.36,
+  "repair_time_arcade": 4.53,
+  "repair_time_realistic": 13.35,
+  "repair_time_simulator": 26.55,
+  "repair_time_no_crew_arcade": 345.06,
+  "repair_time_no_crew_realistic": 362.7,
+  "repair_time_no_crew_simulator": 389.1,
+  "repair_cost_arcade": 807,
+  "repair_cost_realistic": 1830,
+  "repair_cost_simulator": 2626,
+  "repair_cost_per_min_arcade": 286,
+  "repair_cost_per_min_realistic": 298,
+  "repair_cost_per_min_simulator": 245,
+  "repair_cost_full_upgraded_arcade": 1132,
+  "repair_cost_full_upgraded_realistic": 2487,
+  "repair_cost_full_upgraded_simulator": 3568,
+  "required_vehicle": "a6m2_mod11",
+  "aerodynamics": {
+    "length": 9.05,
+    "wingspan": 11.0,
+    "wing_area": 21.438,
+    "empty_weight": 1854.0,
+    "max_takeoff_weight": 2834.95,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "a6m_9in_mod30",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 115,
+      "value": 1800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 130,
+      "value": 2000,
+      "repair_coeff": 0.072,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 130,
+      "value": 2000,
+      "repair_coeff": 0.053,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 130,
+      "value": 2000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 115,
+      "value": 1800,
+      "repair_coeff": 0.037,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3400,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3400,
+      "repair_coeff": 0.018,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 115,
+      "value": 1800,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "type89_belt_pack",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type97_new_gun",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 115,
+      "value": 1800,
+      "repair_coeff": 0.01,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type99mk1_belt_pack",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 130,
+      "value": 2000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type99mk1_new_gun",
+      "tier": 4,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3400,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "a6m3_default",
+      "weapons": []
+    },
+    {
+      "name": "a6m3_zero_ptb",
+      "weapons": []
+    },
+    {
+      "name": "A6M3_2x60kg",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 150.0,
+    "max_load_left_wing": 70.0,
+    "max_load_right_wing": 70.0,
+    "max_disbalance": 70.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

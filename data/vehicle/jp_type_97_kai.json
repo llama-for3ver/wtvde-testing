@@ -1,0 +1,244 @@
+{
+  "id": "jp_type_97_kai",
+  "country": "japan",
+  "unit_class": "exp_tank",
+  "unit_move_type": "tank",
+  "vehicle_type": "medium_tank",
+  "vehicle_sub_types": [
+    "medium_tank"
+  ],
+  "rank": 2,
+  "economic_rank": 4,
+  "br": {
+    "arcade": 2.3,
+    "realistic": 2.3,
+    "simulation": 2.3
+  },
+  "premium": false,
+  "value": 10000,
+  "req_exp": 7900,
+  "crew_total_count": 5,
+  "train1_cost": 3000,
+  "train2_cost": 10000,
+  "train3_cost_gold": 115,
+  "train3_cost_exp": 160000,
+  "sl_mul_arcade": 0.26,
+  "sl_mul_realistic": 0.38,
+  "sl_mul_simulator": 0.44,
+  "exp_mul": 1.12,
+  "repair_time_arcade": 0.45,
+  "repair_time_realistic": 0.9,
+  "repair_time_simulator": 1.03,
+  "repair_time_no_crew_arcade": 336.9,
+  "repair_time_no_crew_realistic": 337.8,
+  "repair_time_no_crew_simulator": 338.06,
+  "repair_cost_arcade": 417,
+  "repair_cost_realistic": 446,
+  "repair_cost_simulator": 559,
+  "repair_cost_per_min_arcade": 115,
+  "repair_cost_per_min_realistic": 113,
+  "repair_cost_per_min_simulator": 117,
+  "repair_cost_full_upgraded_arcade": 537,
+  "repair_cost_full_upgraded_realistic": 573,
+  "repair_cost_full_upgraded_simulator": 719,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 15800,
+  "modifications": [
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 120,
+      "value": 730,
+      "repair_coeff": 0.039,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 390,
+      "ge_cost": 60,
+      "value": 380,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 390,
+      "ge_cost": 60,
+      "value": 380,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 120,
+      "value": 730,
+      "repair_coeff": 0.05,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 580,
+      "ge_cost": 90,
+      "value": 560,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 460,
+      "ge_cost": 75,
+      "value": 450,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 390,
+      "ge_cost": 60,
+      "value": 380,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 460,
+      "ge_cost": 75,
+      "value": 450,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 120,
+      "value": 730,
+      "repair_coeff": 0.044,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 580,
+      "ge_cost": 90,
+      "value": 560,
+      "repair_coeff": 0.03,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 580,
+      "ge_cost": 90,
+      "value": 560,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 390,
+      "ge_cost": 60,
+      "value": 380,
+      "repair_coeff": 0.021,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 460,
+      "ge_cost": 75,
+      "value": 450,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "47mm_Type1_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "47mm_type1_ap",
+          "ammo_type": "aphe_tank",
+          "caliber": 0.047,
+          "mass": 1.49,
+          "speed": 808.0,
+          "max_distance": 7000.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.014
+        }
+      ]
+    },
+    {
+      "name": "7_7mm_Type_97_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

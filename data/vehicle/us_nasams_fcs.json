@@ -1,0 +1,200 @@
+{
+  "id": "us_nasams_fcs",
+  "country": "usa",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "wheeled_vehicle",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 8,
+  "economic_rank": 29,
+  "br": {
+    "arcade": 12.7,
+    "realistic": 12.7,
+    "simulation": 12.7
+  },
+  "premium": false,
+  "release_date": "2025-12-16",
+  "value": 1120000,
+  "req_exp": 420000,
+  "crew_total_count": 2,
+  "train1_cost": 320000,
+  "train2_cost": 1120000,
+  "train3_cost_gold": 2300,
+  "train3_cost_exp": 1430000,
+  "sl_mul_arcade": 1.6,
+  "sl_mul_realistic": 2.1,
+  "sl_mul_simulator": 2.04,
+  "exp_mul": 2.62,
+  "repair_time_arcade": 225.18,
+  "repair_time_realistic": 504.36,
+  "repair_time_simulator": 360.36,
+  "repair_time_no_crew_arcade": 786.36,
+  "repair_time_no_crew_realistic": 1344.72,
+  "repair_time_no_crew_simulator": 1056.72,
+  "repair_cost_arcade": 6017,
+  "repair_cost_realistic": 7309,
+  "repair_cost_simulator": 8311,
+  "repair_cost_per_min_arcade": 1074,
+  "repair_cost_per_min_realistic": 1212,
+  "repair_cost_per_min_simulator": 1267,
+  "repair_cost_full_upgraded_arcade": 7855,
+  "repair_cost_full_upgraded_realistic": 9542,
+  "repair_cost_full_upgraded_simulator": 10850,
+  "required_vehicle": "us_sl_amraam_fcs",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 4200,
+  "modifications": [
+    {
+      "name": "254mm_amraam_er_aam_ammo_pack",
+      "tier": 3,
+      "req_exp": 27000,
+      "ge_cost": 450,
+      "value": 41000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 18000,
+      "ge_cost": 300,
+      "value": 27000,
+      "repair_coeff": 0.029,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 26000,
+      "ge_cost": 430,
+      "value": 40000,
+      "repair_coeff": 0.039,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 26000,
+      "ge_cost": 430,
+      "value": 40000,
+      "repair_coeff": 0.029,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 5400,
+      "ge_cost": 300,
+      "value": 27000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_car_suspension",
+      "tier": 2,
+      "req_exp": 18000,
+      "ge_cost": 300,
+      "value": 27000,
+      "repair_coeff": 0.02,
+      "icon": "modifications/new_car_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 18000,
+      "ge_cost": 300,
+      "value": 27000,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 26000,
+      "ge_cost": 430,
+      "value": 40000,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 27000,
+      "ge_cost": 450,
+      "value": 41000,
+      "repair_coeff": 0.033,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 22000,
+      "ge_cost": 360,
+      "value": 34000,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 26000,
+      "ge_cost": 430,
+      "value": 40000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_wheels",
+      "tier": 1,
+      "req_exp": 22000,
+      "ge_cost": 360,
+      "value": 34000,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_wheels.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 27000,
+      "ge_cost": 450,
+      "value": 41000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 6600,
+      "ge_cost": 360,
+      "value": 34000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false
+}

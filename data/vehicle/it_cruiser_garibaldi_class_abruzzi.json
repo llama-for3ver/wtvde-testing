@@ -1,0 +1,538 @@
+{
+  "id": "it_cruiser_garibaldi_class_abruzzi",
+  "country": "italy",
+  "unit_class": "exp_cruiser",
+  "unit_move_type": "ship",
+  "vehicle_type": "light_cruiser",
+  "vehicle_sub_types": [
+    "light_cruiser"
+  ],
+  "rank": 5,
+  "economic_rank": 16,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 5.7,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "release_date": "2022-12-20",
+  "value": 280000,
+  "req_exp": 90000,
+  "crew_total_count": 772,
+  "train1_cost": 80000,
+  "train2_cost": 280000,
+  "train3_cost_gold": 1400,
+  "train3_cost_exp": 620000,
+  "sl_mul_arcade": 4.5,
+  "sl_mul_realistic": 6.0,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.84,
+  "repair_time_arcade": 273.15,
+  "repair_time_realistic": 546.52,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 882.3,
+  "repair_time_no_crew_realistic": 1429.04,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 12444,
+  "repair_cost_realistic": 12564,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 896,
+  "repair_cost_per_min_realistic": 650,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 16162,
+  "repair_cost_full_upgraded_realistic": 16317,
+  "required_vehicle": "it_cruiser_eugenio_di_savoia",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 9000000,
+  "modifications": [
+    {
+      "name": "100mm_it_dirompente_contro_aerea_navy_he_df_ammo_pack",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": null,
+      "icon": "modifications/he_frag_dist_fuse_ship.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "100mm_it_perforante_navy_ap_ammo_pack",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "152mm_it_contro_aerea_naval_he_ammo_pack",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "152mm_it_palla_naval_ap_ammo_pack",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": 0.044,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aa_caliber_turrets",
+      "tier": 1,
+      "req_exp": 5600,
+      "ge_cost": 410,
+      "value": 9600,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_aa_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": 0.008,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": 0.022,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 5600,
+      "ge_cost": 410,
+      "value": 9600,
+      "repair_coeff": 0.025,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_ammo_wetting",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": 0.009,
+      "icon": "modifications/ship_ammo_wetting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_anti_fragmentation_protection",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_anti_fragmentation_protection.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_bomb_mortar",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": null,
+      "icon": "modifications/ship_mortar.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 230,
+      "value": 5500,
+      "repair_coeff": 0.034,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 5600,
+      "ge_cost": 410,
+      "value": 9600,
+      "repair_coeff": 0.044,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_venting",
+      "tier": 3,
+      "req_exp": 3500,
+      "ge_cost": 250,
+      "value": 6000,
+      "repair_coeff": 0.013,
+      "icon": "modifications/ship_venting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "torpedoes_movement_mode",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 330,
+      "value": 7900,
+      "repair_coeff": 0.001,
+      "icon": "modifications/torpedo.avif",
+      "mod_class": "firepower"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "100mm_47_1928_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 8,
+      "ammos": [
+        {
+          "name": "100mm_47_granata_dirompente_he",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.1,
+          "mass": 13.2,
+          "speed": 850.0,
+          "max_distance": 40000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 1.3
+        }
+      ]
+    },
+    {
+      "name": "152mm_55_mod_45_1934_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 10,
+      "ammos": [
+        {
+          "name": "152mm_53_granata_dirompente_he",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.152,
+          "mass": 44.57,
+          "speed": 935.0,
+          "max_distance": 60000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 2.39
+        }
+      ]
+    },
+    {
+      "name": "20mm_65_breda_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 10,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.135,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.003
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.14,
+          "speed": 832.0,
+          "max_distance": 8000.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.001
+        }
+      ]
+    },
+    {
+      "name": "37mm_54_breda_mod1938_mod38_aircool_twin_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 8,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.037,
+          "mass": 0.828,
+          "speed": 800.0,
+          "max_distance": 11000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.03
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "torpedoes",
+      "weapons": [
+        {
+          "name": "it_533mm_si270_tipo_m_torpedo",
+          "weapon_type": "torpedo",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.533,
+              "mass": 1715.0,
+              "speed": 25.72,
+              "max_distance": 4000.0,
+              "explosive_type": "tnt",
+              "explosive_mass": 270.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bomb_mortar_torpedoes",
+      "weapons": [
+        {
+          "name": "depth_charge_it_btg",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.36,
+              "mass": 63.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 50.0
+            }
+          ]
+        },
+        {
+          "name": "it_533mm_si270_tipo_m_torpedo",
+          "weapon_type": "torpedo",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.533,
+              "mass": 1715.0,
+              "speed": 25.72,
+              "max_distance": 4000.0,
+              "explosive_type": "tnt",
+              "explosive_mass": 270.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bomb_mortar",
+      "weapons": [
+        {
+          "name": "depth_charge_it_btg",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.36,
+              "mass": 63.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "it_cruiser_garibaldi_class_abruzzi_default",
+      "weapons": []
+    }
+  ]
+}

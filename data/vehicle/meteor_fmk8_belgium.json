@@ -1,0 +1,209 @@
+{
+  "id": "meteor_fmk8_belgium",
+  "country": "france",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 5,
+  "economic_rank": 19,
+  "br": {
+    "arcade": 7.7,
+    "realistic": 8.0,
+    "simulation": 8.0
+  },
+  "premium": false,
+  "release_date": "2024-06-19",
+  "value": 340000,
+  "req_exp": 120000,
+  "crew_total_count": 1,
+  "train1_cost": 98000,
+  "train2_cost": 340000,
+  "train3_cost_gold": 1800,
+  "train3_cost_exp": 780000,
+  "sl_mul_arcade": 1.3,
+  "sl_mul_realistic": 3.76,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.02,
+  "repair_time_arcade": 108.18,
+  "repair_time_realistic": 180.36,
+  "repair_time_simulator": 599.34,
+  "repair_time_no_crew_arcade": 552.36,
+  "repair_time_no_crew_realistic": 696.72,
+  "repair_time_no_crew_simulator": 1534.68,
+  "repair_cost_arcade": 3331,
+  "repair_cost_realistic": 9354,
+  "repair_cost_simulator": 11949,
+  "repair_cost_per_min_arcade": 1081,
+  "repair_cost_per_min_realistic": 1090,
+  "repair_cost_per_min_simulator": 832,
+  "repair_cost_full_upgraded_arcade": 4745,
+  "repair_cost_full_upgraded_realistic": 13326,
+  "repair_cost_full_upgraded_simulator": 17021,
+  "required_vehicle": "spitfire_fr_mk14e_belgium",
+  "aerodynamics": {
+    "length": 12.62,
+    "wingspan": 11.23,
+    "wing_area": 32.56,
+    "empty_weight": 5382.6,
+    "max_takeoff_weight": 8061.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 370,
+      "value": 16000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 640,
+      "value": 27000,
+      "repair_coeff": 0.075,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 6400,
+      "ge_cost": 240,
+      "value": 10000,
+      "repair_coeff": 0.056,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 3,
+      "req_exp": 6400,
+      "ge_cost": 240,
+      "value": 10000,
+      "repair_coeff": 0.054,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "gloster_rc",
+      "tier": 2,
+      "req_exp": 7600,
+      "ge_cost": 280,
+      "value": 12000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_belt_pack",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 370,
+      "value": 16000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk5_new_gun",
+      "tier": 3,
+      "req_exp": 6400,
+      "ge_cost": 240,
+      "value": 10000,
+      "repair_coeff": 0.016,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 6400,
+      "ge_cost": 240,
+      "value": 10000,
+      "repair_coeff": 0.083,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 7600,
+      "ge_cost": 280,
+      "value": 12000,
+      "repair_coeff": 0.038,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 17000,
+      "ge_cost": 640,
+      "value": 27000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 7600,
+      "ge_cost": 280,
+      "value": 12000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "meteor_fmk8_belgium_default",
+      "weapons": []
+    },
+    {
+      "name": "meteor_fmk8_belgium_8rockets",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 500.0,
+    "max_load_left_wing": 500.0,
+    "max_load_right_wing": 500.0,
+    "max_disbalance": 500.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "il_ss_11_halftrack",
+  "country": "israel",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "missile_tank",
+    "tank_destroyer"
+  ],
+  "rank": 4,
+  "economic_rank": 14,
+  "br": {
+    "arcade": 6.7,
+    "realistic": 6.7,
+    "simulation": 6.7
+  },
+  "premium": false,
+  "release_date": "2022-03-22",
+  "value": 200000,
+  "req_exp": 31000,
+  "crew_total_count": 3,
+  "train1_cost": 57000,
+  "train2_cost": 200000,
+  "train3_cost_gold": 800,
+  "train3_cost_exp": 520000,
+  "sl_mul_arcade": 1.24,
+  "sl_mul_realistic": 1.95,
+  "sl_mul_simulator": 2.38,
+  "exp_mul": 1.72,
+  "repair_time_arcade": 63.18,
+  "repair_time_realistic": 144.36,
+  "repair_time_simulator": 180.36,
+  "repair_time_no_crew_arcade": 462.36,
+  "repair_time_no_crew_realistic": 624.72,
+  "repair_time_no_crew_simulator": 696.72,
+  "repair_cost_arcade": 3693,
+  "repair_cost_realistic": 4198,
+  "repair_cost_simulator": 6000,
+  "repair_cost_per_min_arcade": 856,
+  "repair_cost_per_min_realistic": 867,
+  "repair_cost_per_min_simulator": 866,
+  "repair_cost_full_upgraded_arcade": 4675,
+  "repair_cost_full_upgraded_realistic": 5315,
+  "repair_cost_full_upgraded_simulator": 7595,
+  "required_vehicle": "il_m109a1",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 8550,
+  "modifications": [
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 125,
+      "value": 5200,
+      "repair_coeff": 0.028,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 5700,
+      "ge_cost": 240,
+      "value": 9800,
+      "repair_coeff": 0.028,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 125,
+      "value": 5200,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 125,
+      "value": 5200,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 5700,
+      "ge_cost": 240,
+      "value": 9800,
+      "repair_coeff": 0.049,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 4400,
+      "ge_cost": 185,
+      "value": 7600,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 125,
+      "value": 5200,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 5300,
+      "ge_cost": 220,
+      "value": 9100,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 5700,
+      "ge_cost": 240,
+      "value": 9800,
+      "repair_coeff": 0.043,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 4400,
+      "ge_cost": 185,
+      "value": 7600,
+      "repair_coeff": 0.029,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 4400,
+      "ge_cost": 185,
+      "value": 7600,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 5300,
+      "ge_cost": 220,
+      "value": 9100,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "164mm_lfk_ss11_rocket_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "164mm_lfk_ss_11",
+          "ammo_type": "atgm_tank",
+          "caliber": 0.164,
+          "mass": 30.0,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

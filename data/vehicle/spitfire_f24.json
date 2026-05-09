@@ -1,0 +1,326 @@
+{
+  "id": "spitfire_f24",
+  "country": "britain",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 4,
+  "economic_rank": 15,
+  "br": {
+    "arcade": 6.3,
+    "realistic": 6.7,
+    "simulation": 6.7
+  },
+  "premium": false,
+  "value": 210000,
+  "req_exp": 35000,
+  "crew_total_count": 1,
+  "train1_cost": 61000,
+  "train2_cost": 210000,
+  "train3_cost_gold": 1200,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.09,
+  "sl_mul_realistic": 2.96,
+  "sl_mul_simulator": 5.96,
+  "exp_mul": 1.78,
+  "repair_time_arcade": 72.18,
+  "repair_time_realistic": 108.36,
+  "repair_time_simulator": 528.15,
+  "repair_time_no_crew_arcade": 480.36,
+  "repair_time_no_crew_realistic": 552.72,
+  "repair_time_no_crew_simulator": 1392.3,
+  "repair_cost_arcade": 3275,
+  "repair_cost_realistic": 8314,
+  "repair_cost_simulator": 12368,
+  "repair_cost_per_min_arcade": 1008,
+  "repair_cost_per_min_realistic": 1027,
+  "repair_cost_per_min_simulator": 796,
+  "repair_cost_full_upgraded_arcade": 4236,
+  "repair_cost_full_upgraded_realistic": 10445,
+  "repair_cost_full_upgraded_simulator": 15538,
+  "required_vehicle": "spitfire_f22",
+  "modifications": [
+    {
+      "name": "150_octan_fuel",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 300,
+      "value": 6600,
+      "repair_coeff": 0.023,
+      "icon": "modifications/oil.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 3100,
+      "ge_cost": 230,
+      "value": 5200,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 3800,
+      "ge_cost": 290,
+      "value": 6300,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hispano_belt_pack",
+      "tier": 3,
+      "req_exp": 3800,
+      "ge_cost": 290,
+      "value": 6300,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk_2_1943_new_gun",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 300,
+      "value": 6600,
+      "repair_coeff": 0.014,
+      "icon": "modifications/gun_camora_mod.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 3800,
+      "ge_cost": 290,
+      "value": 6300,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 260,
+      "value": 5800,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 300,
+      "value": 6600,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 300,
+      "value": 6600,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 3100,
+      "ge_cost": 230,
+      "value": 5200,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "spitfire_mbc",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 260,
+      "value": 5800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "spitfire_mbc_additional",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 260,
+      "value": 5800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "spitfire_rc",
+      "tier": 3,
+      "req_exp": 3800,
+      "ge_cost": 290,
+      "value": 6300,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "spitfire_sbc",
+      "tier": 1,
+      "req_exp": 3100,
+      "ge_cost": 230,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "spitfire_sbc_additional",
+      "tier": 1,
+      "req_exp": 3100,
+      "ge_cost": 230,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 260,
+      "value": 5800,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "triplex_rp",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 300,
+      "value": 6600,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "default",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_rockets",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f24_rockets",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_triplex",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_1x250lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_2x250lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_3x250lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_3x250lbs_mc",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_1x500lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_2x500lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_3x500lbs",
+      "weapons": []
+    },
+    {
+      "name": "spitfire_f22_3x500lbs_mc",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 700.0,
+    "max_load_left_wing": 315.0,
+    "max_load_right_wing": 315.0,
+    "max_disbalance": 220.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

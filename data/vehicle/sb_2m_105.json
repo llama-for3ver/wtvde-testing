@@ -1,0 +1,232 @@
+{
+  "id": "sb_2m_105",
+  "country": "ussr",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "light_bomber"
+  ],
+  "rank": 1,
+  "economic_rank": 3,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 2.7,
+    "simulation": 2.7
+  },
+  "premium": false,
+  "value": 6300,
+  "req_exp": 3000,
+  "crew_total_count": 4,
+  "train1_cost": 1800,
+  "train2_cost": 6300,
+  "train3_cost_gold": 80,
+  "train3_cost_exp": 135000,
+  "sl_mul_arcade": 0.24,
+  "sl_mul_realistic": 0.54,
+  "sl_mul_simulator": 1.03,
+  "exp_mul": 1.06,
+  "repair_time_arcade": 0.28,
+  "repair_time_realistic": 0.68,
+  "repair_time_simulator": 1.03,
+  "repair_time_no_crew_arcade": 336.56,
+  "repair_time_no_crew_realistic": 337.36,
+  "repair_time_no_crew_simulator": 338.06,
+  "repair_cost_arcade": 347,
+  "repair_cost_realistic": 580,
+  "repair_cost_simulator": 871,
+  "repair_cost_per_min_arcade": 90,
+  "repair_cost_per_min_realistic": 92,
+  "repair_cost_per_min_simulator": 74,
+  "repair_cost_full_upgraded_arcade": 480,
+  "repair_cost_full_upgraded_realistic": 777,
+  "repair_cost_full_upgraded_simulator": 1166,
+  "required_vehicle": "sb_2m_103u_mv3",
+  "aerodynamics": {
+    "length": 12.27,
+    "wingspan": 20.33,
+    "wing_area": 56.7,
+    "empty_weight": 4060.0,
+    "max_takeoff_weight": 6392.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 400,
+      "ge_cost": 70,
+      "value": 300,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 480,
+      "ge_cost": 85,
+      "value": 360,
+      "repair_coeff": 0.071,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 500,
+      "ge_cost": 85,
+      "value": 380,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 500,
+      "ge_cost": 85,
+      "value": 380,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 450,
+      "ge_cost": 80,
+      "value": 340,
+      "repair_coeff": 0.036,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 480,
+      "ge_cost": 85,
+      "value": 360,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 480,
+      "ge_cost": 85,
+      "value": 360,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 400,
+      "ge_cost": 70,
+      "value": 300,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "sb-2_der-19",
+      "tier": 4,
+      "req_exp": 480,
+      "ge_cost": 85,
+      "value": 360,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "sb-2_der-25",
+      "tier": 2,
+      "req_exp": 450,
+      "ge_cost": 80,
+      "value": 340,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 400,
+      "ge_cost": 70,
+      "value": 300,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_turret_new_gun",
+      "tier": 3,
+      "req_exp": 500,
+      "ge_cost": 85,
+      "value": 380,
+      "repair_coeff": 0.009,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 450,
+      "ge_cost": 80,
+      "value": 340,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "sb_2m_105_default",
+      "weapons": []
+    },
+    {
+      "name": "sb_2m_103c_fab_250",
+      "weapons": []
+    },
+    {
+      "name": "sb_2m_103c_fab_500",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1600.0,
+    "max_load_left_wing": 600.0,
+    "max_load_right_wing": 600.0,
+    "max_disbalance": 250.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

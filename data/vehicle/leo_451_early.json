@@ -1,0 +1,287 @@
+{
+  "id": "leo_451_early",
+  "country": "france",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "frontline_bomber"
+  ],
+  "rank": 2,
+  "economic_rank": 5,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 3.0,
+    "simulation": 3.0
+  },
+  "premium": false,
+  "release_date": "2017-10-27",
+  "value": 16000,
+  "req_exp": 9200,
+  "crew_total_count": 4,
+  "train1_cost": 4500,
+  "train2_cost": 16000,
+  "train3_cost_gold": 180,
+  "train3_cost_exp": 190000,
+  "sl_mul_arcade": 0.43,
+  "sl_mul_realistic": 0.9,
+  "sl_mul_simulator": 1.56,
+  "exp_mul": 1.18,
+  "repair_time_arcade": 0.89,
+  "repair_time_realistic": 2.86,
+  "repair_time_simulator": 6.41,
+  "repair_time_no_crew_arcade": 337.78,
+  "repair_time_no_crew_realistic": 341.72,
+  "repair_time_no_crew_simulator": 348.82,
+  "repair_cost_arcade": 633,
+  "repair_cost_realistic": 1017,
+  "repair_cost_simulator": 1675,
+  "repair_cost_per_min_arcade": 164,
+  "repair_cost_per_min_realistic": 166,
+  "repair_cost_per_min_simulator": 139,
+  "repair_cost_full_upgraded_arcade": 896,
+  "repair_cost_full_upgraded_realistic": 1395,
+  "repair_cost_full_upgraded_simulator": 2299,
+  "required_vehicle": "nc_223_3",
+  "aerodynamics": {
+    "length": 7.06,
+    "wingspan": 9.75,
+    "wing_area": 24.15,
+    "empty_weight": 1480.0,
+    "max_takeoff_weight": 2500.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "7_5mm_belt_pack",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "7_5mm_turret_belt_pack",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "automatic_air_extinguisher",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": 0.053,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "fr_100_gp_standart",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "fr_f222_s",
+      "tier": 2,
+      "req_exp": 470,
+      "ge_cost": 105,
+      "value": 530,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "fr_f222_tgpu",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk5_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk5_turret_new_gun",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": 0.015,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 350,
+      "ge_cost": 80,
+      "value": 400,
+      "repair_coeff": 0.052,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "mac39_new_gun",
+      "tier": 2,
+      "req_exp": 470,
+      "ge_cost": 105,
+      "value": 530,
+      "repair_coeff": 0.01,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mac39_turret_new_gun",
+      "tier": 4,
+      "req_exp": 910,
+      "ge_cost": 210,
+      "value": 1000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 470,
+      "ge_cost": 105,
+      "value": 530,
+      "repair_coeff": 0.037,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 910,
+      "ge_cost": 210,
+      "value": 1000,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 910,
+      "ge_cost": 210,
+      "value": 1000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 470,
+      "ge_cost": 105,
+      "value": 530,
+      "repair_coeff": 0.047,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "leo_451_default",
+      "weapons": []
+    },
+    {
+      "name": "leo_451_100kg",
+      "weapons": []
+    },
+    {
+      "name": "leo_451_200kg",
+      "weapons": []
+    },
+    {
+      "name": "leo_451_500kg",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 2100.0,
+    "max_load_left_wing": 600.0,
+    "max_load_right_wing": 600.0,
+    "max_disbalance": 400.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

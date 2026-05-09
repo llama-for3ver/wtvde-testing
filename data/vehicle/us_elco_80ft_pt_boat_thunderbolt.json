@@ -1,0 +1,561 @@
+{
+  "id": "us_elco_80ft_pt_boat_thunderbolt",
+  "country": "usa",
+  "unit_class": "exp_torpedo_boat",
+  "unit_move_type": "fast_ship",
+  "vehicle_type": "boat",
+  "vehicle_sub_types": [
+    "boat",
+    "torpedo_boat"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 3.0,
+    "simulation": 3.0
+  },
+  "premium": true,
+  "release_date": "2018-10-23",
+  "value": 0,
+  "req_exp": 36000,
+  "ge_cost": 1600,
+  "crew_total_count": 12,
+  "train1_cost": 10000,
+  "train2_cost": 180000,
+  "train3_cost_gold": 590,
+  "train3_cost_exp": 710000,
+  "sl_mul_arcade": 1.99,
+  "sl_mul_realistic": 3.5,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 7.35,
+  "repair_time_realistic": 15.71,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 350.7,
+  "repair_time_no_crew_realistic": 367.42,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 1101,
+  "repair_cost_realistic": 1622,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 329,
+  "repair_cost_per_min_realistic": 369,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 1101,
+  "repair_cost_full_upgraded_realistic": 1622,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 51000,
+  "modifications": [
+    {
+      "name": "20mm_oerlikon_navy_ap_ammo_pack",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "20mm_oerlikon_navy_he_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "37mm_AN_M4_naval_AP_ammo_pack",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aa_caliber_turrets",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_aa_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_main_caliber_support",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "12_7mm_m2_browning_naval_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t_ball_M20",
+          "caliber": 0.0127,
+          "mass": 0.0403,
+          "speed": 887.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball_M1",
+          "caliber": 0.0127,
+          "mass": 0.041,
+          "speed": 944.0,
+          "max_distance": 3000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0012
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball_M2",
+          "caliber": 0.0127,
+          "mass": 0.046,
+          "speed": 856.0,
+          "max_distance": 3000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "20mm_oerlikon_mk2_single_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 5,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0077
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.00453
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0077
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0077
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.00453
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0077
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.02,
+          "mass": 0.123,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.00453
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.02,
+          "mass": 0.122,
+          "speed": 830.0,
+          "max_distance": 8000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "37mm_56_an_m4_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.037,
+          "mass": 0.61,
+          "speed": 609.6,
+          "max_distance": 5300.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.045
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "torpedoes",
+      "weapons": [
+        {
+          "name": "us_569mm_22_5_in_mark13_torpedo",
+          "weapon_type": "torpedo",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.571,
+              "mass": 884.0,
+              "speed": 15.43,
+              "max_distance": 5210.0,
+              "explosive_type": "tnt",
+              "explosive_mass": 178.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "us_elco_80ft_pt_boat_thunderbolt_default",
+      "weapons": []
+    }
+  ]
+}

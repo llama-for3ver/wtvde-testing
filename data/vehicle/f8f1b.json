@@ -1,0 +1,335 @@
+{
+  "id": "f8f1b",
+  "country": "usa",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "naval_aircraft"
+  ],
+  "rank": 4,
+  "economic_rank": 13,
+  "br": {
+    "arcade": 6.3,
+    "realistic": 6.3,
+    "simulation": 6.3
+  },
+  "premium": false,
+  "value": 185000,
+  "req_exp": 54000,
+  "crew_total_count": 1,
+  "train1_cost": 52000,
+  "train2_cost": 185000,
+  "train3_cost_gold": 940,
+  "train3_cost_exp": 480000,
+  "sl_mul_arcade": 1.06,
+  "sl_mul_realistic": 2.21,
+  "sl_mul_simulator": 4.72,
+  "exp_mul": 1.66,
+  "repair_time_arcade": 45.18,
+  "repair_time_realistic": 162.36,
+  "repair_time_simulator": 72.36,
+  "repair_time_no_crew_arcade": 426.36,
+  "repair_time_no_crew_realistic": 660.72,
+  "repair_time_no_crew_simulator": 480.72,
+  "repair_cost_arcade": 2505,
+  "repair_cost_realistic": 6019,
+  "repair_cost_simulator": 9105,
+  "repair_cost_per_min_arcade": 757,
+  "repair_cost_per_min_realistic": 789,
+  "repair_cost_per_min_simulator": 609,
+  "repair_cost_full_upgraded_arcade": 3461,
+  "repair_cost_full_upgraded_realistic": 8057,
+  "repair_cost_full_upgraded_simulator": 12189,
+  "required_vehicle": "f4u-1c",
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1900,
+      "ge_cost": 200,
+      "value": 3500,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "an_mk1",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "anm3_belt_pack",
+      "tier": 3,
+      "req_exp": 2400,
+      "ge_cost": 250,
+      "value": 4400,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "anm3_new_gun",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_belt_pack",
+      "tier": 1,
+      "req_exp": 1900,
+      "ge_cost": 200,
+      "value": 3500,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_new_gun",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3800,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 2400,
+      "ge_cost": 250,
+      "value": 4400,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "dgp-1_gunpod",
+      "tier": 1,
+      "req_exp": 1900,
+      "ge_cost": 200,
+      "value": 3500,
+      "repair_coeff": null,
+      "icon": "modifications/gunpods.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "flbc_mk1",
+      "tier": 3,
+      "req_exp": 2400,
+      "ge_cost": 250,
+      "value": 4400,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "fmbc_mk1",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "frc_mk2",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "frc_mk3",
+      "tier": 3,
+      "req_exp": 2400,
+      "ge_cost": 250,
+      "value": 4400,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "fsbc_mk5",
+      "tier": 1,
+      "req_exp": 1900,
+      "ge_cost": 200,
+      "value": 3500,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": 0.051,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 2400,
+      "ge_cost": 250,
+      "value": 4400,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3800,
+      "repair_coeff": 0.036,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1900,
+      "ge_cost": 200,
+      "value": 3500,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 220,
+      "value": 3800,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "us_mine_mk13_mod0",
+      "tier": 4,
+      "req_exp": 2500,
+      "ge_cost": 260,
+      "value": 4500,
+      "repair_coeff": null,
+      "icon": "modifications/air_naval_mine.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "f8f1_default",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-4_hvar",
+      "weapons": []
+    },
+    {
+      "name": "f8f1_tiny_tim",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-2_250lb_bombs",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-2_500lb_bombs",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-3_1000lb_bombs",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-1_1600lb_ap_bombs",
+      "weapons": []
+    },
+    {
+      "name": "f8f1-3_mine_mk13_mod0",
+      "weapons": []
+    },
+    {
+      "name": "f8f1_dgp_1",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1750.0,
+    "max_load_left_wing": 820.0,
+    "max_load_right_wing": 820.0,
+    "max_disbalance": 115.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

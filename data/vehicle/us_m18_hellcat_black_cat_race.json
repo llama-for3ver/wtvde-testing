@@ -1,0 +1,148 @@
+{
+  "id": "us_m18_hellcat_black_cat_race",
+  "country": "usa",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 3,
+  "economic_rank": 9,
+  "br": {
+    "arcade": 4.7,
+    "realistic": 5.0,
+    "simulation": 4.7
+  },
+  "premium": true,
+  "value": 76000,
+  "req_exp": 26000,
+  "crew_total_count": 5,
+  "train1_cost": 22000,
+  "train2_cost": 76000,
+  "train3_cost_gold": 400,
+  "train3_cost_exp": 320000,
+  "sl_mul_arcade": 1.81,
+  "sl_mul_realistic": 2.66,
+  "sl_mul_simulator": 3.48,
+  "exp_mul": 1.42,
+  "repair_time_arcade": 20.85,
+  "repair_time_realistic": 41.71,
+  "repair_time_simulator": 42.71,
+  "repair_time_no_crew_arcade": 377.7,
+  "repair_time_no_crew_realistic": 419.42,
+  "repair_time_no_crew_simulator": 421.42,
+  "repair_cost_arcade": 1018,
+  "repair_cost_realistic": 1186,
+  "repair_cost_simulator": 1470,
+  "repair_cost_per_min_arcade": 350,
+  "repair_cost_per_min_realistic": 318,
+  "repair_cost_per_min_simulator": 334,
+  "repair_cost_full_upgraded_arcade": 1188,
+  "repair_cost_full_upgraded_realistic": 1384,
+  "repair_cost_full_upgraded_simulator": 1715,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 17690,
+  "modifications": [
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 95,
+      "value": 3500,
+      "repair_coeff": 0.008,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 95,
+      "value": 3500,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 195,
+      "value": 7300,
+      "repair_coeff": 0.046,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 150,
+      "value": 5600,
+      "repair_coeff": 0.029,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 95,
+      "value": 3500,
+      "repair_coeff": 0.009,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 2500,
+      "ge_cost": 120,
+      "value": 4500,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 4000,
+      "ge_cost": 195,
+      "value": 7300,
+      "repair_coeff": 0.04,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 150,
+      "value": 5600,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 2500,
+      "ge_cost": 120,
+      "value": 4500,
+      "repair_coeff": 0.008,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false
+}

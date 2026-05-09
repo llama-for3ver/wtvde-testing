@@ -1,0 +1,401 @@
+{
+  "id": "f-5th_thailand",
+  "country": "japan",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 8,
+  "economic_rank": 28,
+  "br": {
+    "arcade": 13.0,
+    "realistic": 13.0,
+    "simulation": 13.0,
+    "ground_realistic": 12.3,
+    "ground_simulation": 12.3
+  },
+  "premium": false,
+  "release_date": "2025-09-23",
+  "value": 860000,
+  "req_exp": 320000,
+  "crew_total_count": 1,
+  "train1_cost": 250000,
+  "train2_cost": 860000,
+  "train3_cost_gold": 3600,
+  "train3_cost_exp": 1350000,
+  "sl_mul_arcade": 0.94,
+  "sl_mul_realistic": 3.19,
+  "sl_mul_simulator": 5.0,
+  "exp_mul": 2.56,
+  "repair_time_arcade": 189.18,
+  "repair_time_realistic": 756.55,
+  "repair_time_simulator": 759.77,
+  "repair_time_no_crew_arcade": 714.36,
+  "repair_time_no_crew_realistic": 1849.1,
+  "repair_time_no_crew_simulator": 1855.54,
+  "repair_cost_arcade": 3276,
+  "repair_cost_realistic": 9456,
+  "repair_cost_simulator": 11135,
+  "repair_cost_per_min_arcade": 1354,
+  "repair_cost_per_min_realistic": 1348,
+  "repair_cost_per_min_simulator": 1103,
+  "repair_cost_full_upgraded_arcade": 4427,
+  "repair_cost_full_upgraded_realistic": 12779,
+  "repair_cost_full_upgraded_simulator": 15047,
+  "required_vehicle": "f-5t_thailand",
+  "aerodynamics": {
+    "length": 19.96,
+    "wingspan": 19.51,
+    "wing_area": 88.8,
+    "empty_weight": 10300.0,
+    "max_takeoff_weight": 20865.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "br_lizard",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 890,
+      "value": 32000,
+      "repair_coeff": null,
+      "icon": "modifications/laser_guided_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 13000,
+      "ge_cost": 550,
+      "value": 20000,
+      "repair_coeff": 0.053,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "countermeasures_belt_pack",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "f4c_zuni",
+      "tier": 3,
+      "req_exp": 13000,
+      "ge_cost": 550,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket_large.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "f_4c_CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "f_4c_g_suit",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.051,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "gr_litening_iii_pod",
+      "tier": 3,
+      "req_exp": 13000,
+      "ge_cost": 550,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/thermal_sight.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 890,
+      "value": 32000,
+      "repair_coeff": 0.078,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hydravlic_power",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.02,
+      "icon": "modifications/booster.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "il_python_3",
+      "tier": 3,
+      "req_exp": 13000,
+      "ge_cost": 550,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 890,
+      "value": 32000,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "t_160_belt_pack",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "t_160_new_gun",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_1000lb_mk83_us_2000lb_mk84",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_2_75_in_ffar_lau_3a",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_500lb_mk82",
+      "tier": 1,
+      "req_exp": 8800,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_agm_65b",
+      "tier": 3,
+      "req_exp": 13000,
+      "ge_cost": 550,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/agm_middle_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_agm_65d",
+      "tier": 4,
+      "req_exp": 21000,
+      "ge_cost": 890,
+      "value": 32000,
+      "repair_coeff": null,
+      "icon": "modifications/agm_middle_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_aim_9m",
+      "tier": 2,
+      "req_exp": 9900,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN3",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN3"
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": "GEN1",
+    "targeting_pod_device": "GEN3",
+    "gunner_device": null
+  },
+  "ballistic_computer": {
+    "has_gun_ccip": true,
+    "has_turret_ccip": false,
+    "has_bombs_ccip": true,
+    "has_rocket_ccip": true,
+    "has_gun_ccrp": true,
+    "has_turret_ccrp": false,
+    "has_bombs_ccrp": true,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "f_5th_thailand_default",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_aim_9m",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_python_3",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_derby",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_ffar",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_zuni",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_agm_65b",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_agm_65d",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_mk82",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_mk83",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_mk84",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_gbu_12",
+      "weapons": []
+    },
+    {
+      "name": "f_5th_thailand_blu1",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 7257.0,
+    "max_load_left_wing": 3000.0,
+    "max_load_right_wing": 3000.0,
+    "max_disbalance": 1500.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

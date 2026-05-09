@@ -1,0 +1,392 @@
+{
+  "id": "il_machbet",
+  "country": "israel",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "tank",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 6,
+  "economic_rank": 23,
+  "br": {
+    "arcade": 9.3,
+    "realistic": 9.3,
+    "simulation": 9.3
+  },
+  "premium": false,
+  "release_date": "2022-03-22",
+  "value": 620000,
+  "req_exp": 220000,
+  "crew_total_count": 4,
+  "train1_cost": 175000,
+  "train2_cost": 620000,
+  "train3_cost_gold": 2100,
+  "train3_cost_exp": 1010000,
+  "sl_mul_arcade": 1.6,
+  "sl_mul_realistic": 2.06,
+  "sl_mul_simulator": 2.5,
+  "exp_mul": 2.26,
+  "repair_time_arcade": 162.18,
+  "repair_time_realistic": 306.36,
+  "repair_time_simulator": 324.36,
+  "repair_time_no_crew_arcade": 660.36,
+  "repair_time_no_crew_realistic": 948.72,
+  "repair_time_no_crew_simulator": 984.72,
+  "repair_cost_arcade": 5259,
+  "repair_cost_realistic": 4592,
+  "repair_cost_simulator": 4893,
+  "repair_cost_per_min_arcade": 1037,
+  "repair_cost_per_min_realistic": 1089,
+  "repair_cost_per_min_simulator": 1039,
+  "repair_cost_full_upgraded_arcade": 7408,
+  "repair_cost_full_upgraded_realistic": 6468,
+  "repair_cost_full_upgraded_simulator": 6892,
+  "required_vehicle": "il_zsu_23_4",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 11203,
+  "modifications": [
+    {
+      "name": "20mm_Vulcan_API_ammo_pack",
+      "tier": 2,
+      "req_exp": 8800,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "20mm_Vulcan_HEI_ammo_pack",
+      "tier": 1,
+      "req_exp": 9800,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "70mm_stinger_block2_aam_ammo_pack",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 410,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 13000,
+      "ge_cost": 450,
+      "value": 20000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 2600,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "modern_tank_laser_rangefinder",
+      "tier": 4,
+      "req_exp": 13000,
+      "ge_cost": 450,
+      "value": 20000,
+      "repair_coeff": 0.021,
+      "icon": "modifications/tank_laser_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 8800,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 13000,
+      "ge_cost": 450,
+      "value": 20000,
+      "repair_coeff": 0.055,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 410,
+      "value": 19000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 9800,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 8800,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.011,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 9800,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 13000,
+      "ge_cost": 450,
+      "value": 20000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 410,
+      "value": 19000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "night_vision_system",
+      "tier": 4,
+      "req_exp": 13000,
+      "ge_cost": 450,
+      "value": 20000,
+      "repair_coeff": 0.075,
+      "icon": "modifications/night_vision_device.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 410,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 8800,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.023,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 2900,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "20mm_M168_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "20mm_m53",
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_m52a1",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_m56a3",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "h761",
+          "explosive_mass": 0.0107
+        },
+        {
+          "name": "20mm_m52a1",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_m242a1",
+          "ammo_type": "he_i_t",
+          "caliber": 0.02,
+          "mass": 0.102,
+          "speed": 1030.0,
+          "max_distance": 5150.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.0075
+        },
+        {
+          "name": "20mm_m56a3",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "h761",
+          "explosive_mass": 0.0107
+        },
+        {
+          "name": "20mm_m52a1",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_m56a3",
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "h761",
+          "explosive_mass": 0.0107
+        },
+        {
+          "name": "20mm_m53",
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "20mm_m242a1",
+          "ammo_type": "he_i_t",
+          "caliber": 0.02,
+          "mass": 0.102,
+          "speed": 1030.0,
+          "max_distance": 5150.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.0075
+        },
+        {
+          "name": "20mm_m52a1",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "70mm_FIM_92E_Stinger_Machbet_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "70mm_fim_92e",
+          "ammo_type": "sam_tank",
+          "caliber": 0.07,
+          "mass": 10.1,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "id": "a6m2_zero",
+  "country": "japan",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "naval_aircraft"
+  ],
+  "rank": 2,
+  "economic_rank": 6,
+  "br": {
+    "arcade": 3.7,
+    "realistic": 3.7,
+    "simulation": 3.3
+  },
+  "premium": false,
+  "value": 22000,
+  "req_exp": 5600,
+  "crew_total_count": 1,
+  "train1_cost": 6300,
+  "train2_cost": 22000,
+  "train3_cost_gold": 250,
+  "train3_cost_exp": 220000,
+  "sl_mul_arcade": 0.39,
+  "sl_mul_realistic": 0.95,
+  "sl_mul_simulator": 1.97,
+  "exp_mul": 1.24,
+  "repair_time_arcade": 1.56,
+  "repair_time_realistic": 4.2,
+  "repair_time_simulator": 7.75,
+  "repair_time_no_crew_arcade": 339.12,
+  "repair_time_no_crew_realistic": 344.4,
+  "repair_time_no_crew_simulator": 351.5,
+  "repair_cost_arcade": 599,
+  "repair_cost_realistic": 1290,
+  "repair_cost_simulator": 1818,
+  "repair_cost_per_min_arcade": 212,
+  "repair_cost_per_min_realistic": 217,
+  "repair_cost_per_min_simulator": 178,
+  "repair_cost_full_upgraded_arcade": 841,
+  "repair_cost_full_upgraded_realistic": 1753,
+  "repair_cost_full_upgraded_simulator": 2470,
+  "required_vehicle": "a6m2_mod11",
+  "aerodynamics": {
+    "length": 9.05,
+    "wingspan": 11.8,
+    "wing_area": 22.438,
+    "empty_weight": 1848.5,
+    "max_takeoff_weight": 2421.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 690,
+      "ge_cost": 120,
+      "value": 910,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "a6m_9in_mod30",
+      "tier": 2,
+      "req_exp": 580,
+      "ge_cost": 100,
+      "value": 770,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 3,
+      "req_exp": 650,
+      "ge_cost": 115,
+      "value": 860,
+      "repair_coeff": 0.072,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 650,
+      "ge_cost": 115,
+      "value": 860,
+      "repair_coeff": 0.053,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 650,
+      "ge_cost": 115,
+      "value": 860,
+      "repair_coeff": 0.052,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ki49_12in_mod30",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 145,
+      "value": 1100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 580,
+      "ge_cost": 100,
+      "value": 770,
+      "repair_coeff": 0.037,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 145,
+      "value": 1100,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 145,
+      "value": 1100,
+      "repair_coeff": 0.018,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 690,
+      "ge_cost": 120,
+      "value": 910,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 580,
+      "ge_cost": 100,
+      "value": 770,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "type89_belt_pack",
+      "tier": 1,
+      "req_exp": 690,
+      "ge_cost": 120,
+      "value": 910,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type97_new_gun",
+      "tier": 2,
+      "req_exp": 580,
+      "ge_cost": 100,
+      "value": 770,
+      "repair_coeff": 0.01,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type99mk1_belt_pack",
+      "tier": 3,
+      "req_exp": 650,
+      "ge_cost": 115,
+      "value": 860,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type99mk1_new_gun",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 145,
+      "value": 1100,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonType99",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "t_shell",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.005
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.005
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.005
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.005
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.127,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.0099
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.02,
+          "mass": 0.131,
+          "speed": 600.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.004
+        }
+      ]
+    },
+    {
+      "name": "gunType97",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball",
+          "caliber": 0.0077,
+          "mass": 0.0096,
+          "speed": 720.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_ball",
+          "caliber": 0.0077,
+          "mass": 0.0098,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_ball",
+          "caliber": 0.0077,
+          "mass": 0.0098,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0077,
+          "mass": 0.0095,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_ball",
+          "caliber": 0.0077,
+          "mass": 0.0098,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0077,
+          "mass": 0.0112,
+          "speed": 730.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "i_ball",
+          "caliber": 0.0077,
+          "mass": 0.0096,
+          "speed": 720.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "a6m2_default",
+      "weapons": []
+    },
+    {
+      "name": "A6M2_2x60kg",
+      "weapons": [
+        {
+          "name": "jp_navy_type97mod6_60kg",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.199,
+              "mass": 60.4,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "shimose",
+              "explosive_mass": 23.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "a6m2_250kg",
+      "weapons": [
+        {
+          "name": "jp_navy_mod25mark2_250kg",
+          "weapon_type": "bomb",
+          "count": 1,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.358,
+              "mass": 257.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "shimose",
+              "explosive_mass": 111.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "me-262c-1a",
+  "country": "germany",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 5,
+  "economic_rank": 18,
+  "br": {
+    "arcade": 7.3,
+    "realistic": 7.3,
+    "simulation": 7.7
+  },
+  "premium": false,
+  "value": 300000,
+  "req_exp": 53000,
+  "crew_total_count": 1,
+  "train1_cost": 86000,
+  "train2_cost": 300000,
+  "train3_cost_gold": 1700,
+  "train3_cost_exp": 720000,
+  "sl_mul_arcade": 1.3,
+  "sl_mul_realistic": 3.55,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.96,
+  "repair_time_arcade": 99.18,
+  "repair_time_realistic": 577.98,
+  "repair_time_simulator": 584.72,
+  "repair_time_no_crew_arcade": 534.36,
+  "repair_time_no_crew_realistic": 1491.96,
+  "repair_time_no_crew_simulator": 1505.44,
+  "repair_cost_arcade": 3715,
+  "repair_cost_realistic": 10204,
+  "repair_cost_simulator": 13709,
+  "repair_cost_per_min_arcade": 1194,
+  "repair_cost_per_min_realistic": 1201,
+  "repair_cost_per_min_simulator": 907,
+  "repair_cost_full_upgraded_arcade": 4708,
+  "repair_cost_full_upgraded_realistic": 12932,
+  "repair_cost_full_upgraded_simulator": 17375,
+  "required_vehicle": "me-262a-1a",
+  "aerodynamics": {
+    "length": 10.58,
+    "wingspan": 12.5,
+    "wing_area": 21.78,
+    "empty_weight": 4995.0,
+    "max_takeoff_weight": 7800.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 9100,
+      "ge_cost": 260,
+      "value": 15000,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 320,
+      "value": 18000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 15000,
+      "ge_cost": 430,
+      "value": 24000,
+      "repair_coeff": 0.074,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "mk108_belt_pack",
+      "tier": 1,
+      "req_exp": 9100,
+      "ge_cost": 260,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mk108_new_gun",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 320,
+      "value": 18000,
+      "repair_coeff": 0.019,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 10000,
+      "ge_cost": 290,
+      "value": 16000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 15000,
+      "ge_cost": 430,
+      "value": 24000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 10000,
+      "ge_cost": 290,
+      "value": 16000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonMK108",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "i",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.37,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta",
+          "explosive_mass": 0.04
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "id": "f-104a_china",
+  "country": "china",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 6,
+  "economic_rank": 22,
+  "br": {
+    "arcade": 9.7,
+    "realistic": 9.3,
+    "simulation": 9.7
+  },
+  "premium": false,
+  "release_date": "2020-06-01",
+  "value": 480000,
+  "req_exp": 170000,
+  "crew_total_count": 1,
+  "train1_cost": 135000,
+  "train2_cost": 480000,
+  "train3_cost_gold": 2400,
+  "train3_cost_exp": 950000,
+  "sl_mul_arcade": 1.25,
+  "sl_mul_realistic": 3.8,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.2,
+  "repair_time_arcade": 135.18,
+  "repair_time_realistic": 650.21,
+  "repair_time_simulator": 649.75,
+  "repair_time_no_crew_arcade": 606.36,
+  "repair_time_no_crew_realistic": 1636.42,
+  "repair_time_no_crew_simulator": 1635.5,
+  "repair_cost_arcade": 3138,
+  "repair_cost_realistic": 10323,
+  "repair_cost_simulator": 10080,
+  "repair_cost_per_min_arcade": 1254,
+  "repair_cost_per_min_realistic": 1209,
+  "repair_cost_per_min_simulator": 987,
+  "repair_cost_full_upgraded_arcade": 4156,
+  "repair_cost_full_upgraded_realistic": 13673,
+  "repair_cost_full_upgraded_simulator": 13352,
+  "required_vehicle": "f-100a_china",
+  "aerodynamics": {
+    "length": 11.58,
+    "wingspan": 11.277,
+    "wing_area": 20.88,
+    "empty_weight": 4400.0,
+    "max_takeoff_weight": 7170.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 270,
+      "value": 15000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "M60_belt_pack",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 270,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "M60_new_gun",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 340,
+      "value": 19000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 340,
+      "value": 19000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": 23000,
+      "ge_cost": 650,
+      "value": 37000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 340,
+      "value": 19000,
+      "repair_coeff": 0.077,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 16000,
+      "ge_cost": 450,
+      "value": 25000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 23000,
+      "ge_cost": 650,
+      "value": 37000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 16000,
+      "ge_cost": 450,
+      "value": 25000,
+      "repair_coeff": 0.045,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "us_aim_9b",
+      "tier": 1,
+      "req_exp": 9600,
+      "ge_cost": 270,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonM61A1_low_rpm",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.02,
+          "mass": 0.10166,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.01
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.09962,
+          "speed": 1030.0,
+          "max_distance": 6250.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "f_104a_default",
+      "weapons": []
+    },
+    {
+      "name": "f-104a_aim_9b",
+      "weapons": [
+        {
+          "name": "us_aim9b_sidewinder",
+          "weapon_type": "rocket",
+          "count": 2,
+          "ammos": [
+            {
+              "name": "us_aim9b_sidewinder",
+              "ammo_type": "aam",
+              "caliber": 0.127,
+              "mass": 72.57,
+              "speed": null,
+              "max_distance": 12000.0,
+              "explosive_type": "hbx",
+              "explosive_mass": 4.76
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

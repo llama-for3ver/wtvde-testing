@@ -1,0 +1,437 @@
+{
+  "id": "saab_jas39d",
+  "country": "sweden",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 8,
+  "economic_rank": 29,
+  "br": {
+    "arcade": 13.7,
+    "realistic": 13.7,
+    "simulation": 13.7,
+    "ground_realistic": 12.7,
+    "ground_simulation": 12.7
+  },
+  "premium": false,
+  "release_date": "2026-03-18",
+  "value": 990000,
+  "req_exp": 600000,
+  "crew_total_count": 2,
+  "train1_cost": 270000,
+  "train2_cost": 940000,
+  "train3_cost_gold": 3700,
+  "train3_cost_exp": 1380000,
+  "sl_mul_arcade": 0.95,
+  "sl_mul_realistic": 3.21,
+  "sl_mul_simulator": 5.04,
+  "exp_mul": 2.62,
+  "repair_time_arcade": 198.18,
+  "repair_time_realistic": 360.36,
+  "repair_time_simulator": 776.01,
+  "repair_time_no_crew_arcade": 732.36,
+  "repair_time_no_crew_realistic": 1056.72,
+  "repair_time_no_crew_simulator": 1888.02,
+  "repair_cost_arcade": 3013,
+  "repair_cost_realistic": 8668,
+  "repair_cost_simulator": 10216,
+  "repair_cost_per_min_arcade": 1245,
+  "repair_cost_per_min_realistic": 1236,
+  "repair_cost_per_min_simulator": 1012,
+  "repair_cost_full_upgraded_arcade": 4464,
+  "repair_cost_full_upgraded_realistic": 12842,
+  "repair_cost_full_upgraded_simulator": 15135,
+  "aerodynamics": {
+    "length": 19.96,
+    "wingspan": 19.51,
+    "wing_area": 88.8,
+    "empty_weight": 10300.0,
+    "max_takeoff_weight": 20865.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 24000,
+      "ge_cost": 810,
+      "value": 37000,
+      "repair_coeff": 0.079,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 15000,
+      "ge_cost": 510,
+      "value": 23000,
+      "repair_coeff": 0.058,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "countermeasures_belt_pack",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "f_4c_CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "f_4c_g_suit",
+      "tier": 3,
+      "req_exp": 15000,
+      "ge_cost": 510,
+      "value": 23000,
+      "repair_coeff": 0.056,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "gr_litening_pod",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/thermal_sight.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 24000,
+      "ge_cost": 810,
+      "value": 37000,
+      "repair_coeff": 0.086,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hydravlic_power",
+      "tier": 2,
+      "req_exp": 17000,
+      "ge_cost": 580,
+      "value": 26000,
+      "repair_coeff": 0.056,
+      "icon": "modifications/booster.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": 0.04,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 3,
+      "req_exp": 15000,
+      "ge_cost": 510,
+      "value": 23000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 17000,
+      "ge_cost": 580,
+      "value": 26000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "swd_rb74",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "swd_rb74m",
+      "tier": 3,
+      "req_exp": 15000,
+      "ge_cost": 510,
+      "value": 23000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "swd_rb75t",
+      "tier": 3,
+      "req_exp": 15000,
+      "ge_cost": 510,
+      "value": 23000,
+      "repair_coeff": null,
+      "icon": "modifications/agm_middle_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "swd_rb99",
+      "tier": 4,
+      "req_exp": 24000,
+      "ge_cost": 810,
+      "value": 37000,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_midrange_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "uk_ltc_bol",
+      "tier": 2,
+      "req_exp": 17000,
+      "ge_cost": 580,
+      "value": 26000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_agm_65g",
+      "tier": 4,
+      "req_exp": 24000,
+      "ge_cost": 810,
+      "value": 37000,
+      "repair_coeff": null,
+      "icon": "modifications/agm_middle_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_gbu_laser",
+      "tier": 2,
+      "req_exp": 17000,
+      "ge_cost": 580,
+      "value": 26000,
+      "repair_coeff": null,
+      "icon": "modifications/laser_guided_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_jdam",
+      "tier": 1,
+      "req_exp": 10000,
+      "ge_cost": 340,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/bomb_jdam_01.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN3",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN3"
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": "GEN1",
+    "targeting_pod_device": "GEN2",
+    "gunner_device": null
+  },
+  "ballistic_computer": {
+    "has_gun_ccip": true,
+    "has_turret_ccip": false,
+    "has_bombs_ccip": true,
+    "has_rocket_ccip": true,
+    "has_gun_ccrp": true,
+    "has_turret_ccrp": false,
+    "has_bombs_ccrp": true,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "saab_jas39d_default",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_74m_default",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_74",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_74_bol",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_74m",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_74m_bol",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_99",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_99_bol",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_bol",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rocket_135mm_psrak_m70",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_75",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_rb_75t",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_rockets_agm_65g",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_120kg_m71",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_mk82",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_mk83",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_120kg_sb_m71_retarded",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_mk82_snakeye",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_38",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_31",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_12",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_16",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_24",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_39",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_62",
+      "weapons": []
+    },
+    {
+      "name": "saab_jas39d_gbu_64",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 5000.0,
+    "max_load_left_wing": 2500.0,
+    "max_load_right_wing": 2500.0,
+    "max_disbalance": 1250.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

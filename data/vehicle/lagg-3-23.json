@@ -1,0 +1,243 @@
+{
+  "id": "lagg-3-23",
+  "country": "ussr",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 2,
+  "economic_rank": 4,
+  "br": {
+    "arcade": 2.3,
+    "realistic": 2.3,
+    "simulation": 2.3
+  },
+  "premium": true,
+  "value": 0,
+  "req_exp": 7900,
+  "ge_cost": 700,
+  "crew_total_count": 1,
+  "train1_cost": 2300,
+  "train2_cost": 15000,
+  "train3_cost_gold": 125,
+  "train3_cost_exp": 320000,
+  "sl_mul_arcade": 0.6,
+  "sl_mul_realistic": 1.17,
+  "sl_mul_simulator": 2.36,
+  "exp_mul": 1.12,
+  "repair_time_arcade": 0.39,
+  "repair_time_realistic": 0.68,
+  "repair_time_simulator": 0.78,
+  "repair_time_no_crew_arcade": 336.78,
+  "repair_time_no_crew_realistic": 337.36,
+  "repair_time_no_crew_simulator": 337.56,
+  "repair_cost_arcade": 548,
+  "repair_cost_realistic": 451,
+  "repair_cost_simulator": 602,
+  "repair_cost_per_min_arcade": 196,
+  "repair_cost_per_min_realistic": 82,
+  "repair_cost_per_min_simulator": 69,
+  "repair_cost_full_upgraded_arcade": 548,
+  "repair_cost_full_upgraded_realistic": 451,
+  "repair_cost_full_upgraded_simulator": 602,
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "LaGG_dz-40_r",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "LaGG_ro-82_r",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "shvak_belt_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shvak_new_gun",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ub_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "LaGG-3-23_default",
+      "weapons": []
+    },
+    {
+      "name": "LaGG-3-23_fab50",
+      "weapons": []
+    },
+    {
+      "name": "LaGG-3-23_fab100",
+      "weapons": []
+    },
+    {
+      "name": "LaGG-3-23_rockets",
+      "weapons": []
+    },
+    {
+      "name": "LaGG-3-23_rockets_rbs",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 300.0,
+    "max_load_left_wing": 150.0,
+    "max_load_right_wing": 150.0,
+    "max_disbalance": 60.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

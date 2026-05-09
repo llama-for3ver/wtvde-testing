@@ -1,0 +1,446 @@
+{
+  "id": "ussr_sdkfz_251_21_kit_3rank",
+  "country": "ussr",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "tank",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 3,
+  "economic_rank": 8,
+  "br": {
+    "arcade": 4.0,
+    "realistic": 4.0,
+    "simulation": 4.0
+  },
+  "premium": true,
+  "release_date": "2025-06-25",
+  "value": 0,
+  "req_exp": 9200,
+  "ge_cost": 1300,
+  "crew_total_count": 4,
+  "train1_cost": 10000,
+  "train2_cost": 67000,
+  "train3_cost_gold": 330,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.51,
+  "sl_mul_realistic": 1.79,
+  "sl_mul_simulator": 2.69,
+  "exp_mul": 1.36,
+  "repair_time_arcade": 3.4,
+  "repair_time_realistic": 6.54,
+  "repair_time_simulator": 7.35,
+  "repair_time_no_crew_arcade": 342.8,
+  "repair_time_no_crew_realistic": 349.08,
+  "repair_time_no_crew_simulator": 350.7,
+  "repair_cost_arcade": 792,
+  "repair_cost_realistic": 661,
+  "repair_cost_simulator": 997,
+  "repair_cost_per_min_arcade": 180,
+  "repair_cost_per_min_realistic": 186,
+  "repair_cost_per_min_simulator": 188,
+  "repair_cost_full_upgraded_arcade": 792,
+  "repair_cost_full_upgraded_realistic": 661,
+  "repair_cost_full_upgraded_simulator": 997,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 8000,
+  "modifications": [
+    {
+      "name": "15mm_ger_ap_ammo_pack",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "15mm_ger_he_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "20mm_mg151_20_mid_drilling_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        }
+      ]
+    },
+    {
+      "name": "20mm_mg151_20_out_drilling_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": "20mm_mgr",
+          "ammo_type": "he_i_mine",
+          "caliber": 0.02,
+          "mass": 0.092,
+          "speed": 785.0,
+          "max_distance": 3000.0,
+          "explosive_type": "ha_41",
+          "explosive_mass": 0.0186
+        },
+        {
+          "name": "20mm_pzsprgr",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.02,
+          "mass": 0.115,
+          "speed": 705.0,
+          "max_distance": 3000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.004
+        }
+      ]
+    }
+  ]
+}

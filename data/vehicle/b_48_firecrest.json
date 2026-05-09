@@ -1,0 +1,248 @@
+{
+  "id": "b_48_firecrest",
+  "country": "britain",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "naval_aircraft",
+    "strike_aircraft",
+    "torpedo"
+  ],
+  "rank": 2,
+  "economic_rank": 7,
+  "br": {
+    "arcade": 2.7,
+    "realistic": 2.3,
+    "simulation": 3.3
+  },
+  "premium": false,
+  "release_date": "2019-03-26",
+  "value": 32000,
+  "req_exp": 155000,
+  "crew_total_count": 1,
+  "train1_cost": 9200,
+  "train2_cost": 32000,
+  "train3_cost_gold": 320,
+  "train3_cost_exp": 250000,
+  "sl_mul_arcade": 0.53,
+  "sl_mul_realistic": 1.16,
+  "sl_mul_simulator": 1.92,
+  "exp_mul": 1.3,
+  "repair_time_arcade": 2.84,
+  "repair_time_realistic": 5.67,
+  "repair_time_simulator": 18.28,
+  "repair_time_no_crew_arcade": 341.68,
+  "repair_time_no_crew_realistic": 347.34,
+  "repair_time_no_crew_simulator": 372.56,
+  "repair_cost_arcade": 756,
+  "repair_cost_realistic": 982,
+  "repair_cost_simulator": 2356,
+  "repair_cost_per_min_arcade": 278,
+  "repair_cost_per_min_realistic": 284,
+  "repair_cost_per_min_simulator": 250,
+  "repair_cost_full_upgraded_arcade": 978,
+  "repair_cost_full_upgraded_realistic": 1234,
+  "repair_cost_full_upgraded_simulator": 2959,
+  "aerodynamics": {
+    "length": 11.91,
+    "wingspan": 15.62,
+    "wing_area": 35.4,
+    "empty_weight": 5970.0,
+    "max_takeoff_weight": 7574.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 920,
+      "ge_cost": 115,
+      "value": 1300,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "blackburn_tc",
+      "tier": 2,
+      "req_exp": 780,
+      "ge_cost": 100,
+      "value": 1100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_torpedo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_belt_pack",
+      "tier": 2,
+      "req_exp": 780,
+      "ge_cost": 100,
+      "value": 1100,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_new_gun",
+      "tier": 4,
+      "req_exp": 1500,
+      "ge_cost": 190,
+      "value": 2200,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 150,
+      "value": 1700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "halker_mbc",
+      "tier": 1,
+      "req_exp": 920,
+      "ge_cost": 115,
+      "value": 1300,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_rc",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 150,
+      "value": 1700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 150,
+      "value": 1700,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 780,
+      "ge_cost": 100,
+      "value": 1100,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 1500,
+      "ge_cost": 190,
+      "value": 2200,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 1500,
+      "ge_cost": 190,
+      "value": 2200,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 920,
+      "ge_cost": 115,
+      "value": 1300,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 780,
+      "ge_cost": 100,
+      "value": 1100,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "b_48_firecrest_default",
+      "weapons": []
+    },
+    {
+      "name": "b_48_firecrest_rockets",
+      "weapons": []
+    },
+    {
+      "name": "b_48_firecrest_500lbs_bombs",
+      "weapons": []
+    },
+    {
+      "name": "b_48_firecrest_torpedo",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 820.0,
+    "max_load_left_wing": 410.0,
+    "max_load_right_wing": 410.0,
+    "max_disbalance": 200.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

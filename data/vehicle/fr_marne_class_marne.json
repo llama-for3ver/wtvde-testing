@@ -1,0 +1,256 @@
+{
+  "id": "fr_marne_class_marne",
+  "country": "france",
+  "unit_class": "exp_torpedo_gun_boat",
+  "unit_move_type": "fast_ship",
+  "vehicle_type": "frigate",
+  "vehicle_sub_types": [
+    "frigate",
+    "heavy_gun_boat"
+  ],
+  "rank": 3,
+  "economic_rank": 11,
+  "br": {
+    "arcade": 3.3,
+    "realistic": 3.3,
+    "simulation": 3.3
+  },
+  "premium": false,
+  "release_date": "2025-03-18",
+  "value": 180000,
+  "req_exp": 48000,
+  "crew_total_count": 113,
+  "train1_cost": 52000,
+  "train2_cost": 180000,
+  "train3_cost_gold": 700,
+  "train3_cost_exp": 390000,
+  "sl_mul_arcade": 2.41,
+  "sl_mul_realistic": 3.79,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.54,
+  "repair_time_arcade": 45.18,
+  "repair_time_realistic": 144.36,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 426.36,
+  "repair_time_no_crew_realistic": 624.72,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 4351,
+  "repair_cost_realistic": 6286,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 478,
+  "repair_cost_per_min_realistic": 468,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 5550,
+  "repair_cost_full_upgraded_realistic": 8018,
+  "required_vehicle": "fr_lcg_m_l9059",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 850000,
+  "modifications": [
+    {
+      "name": "100mm_45_fr_navy_ap_ammo_pack",
+      "tier": 1,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "65mm_50_navy_ap_ammo_pack",
+      "tier": 1,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 2600,
+      "ge_cost": 185,
+      "value": 5600,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": 2600,
+      "ge_cost": 185,
+      "value": 5600,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.008,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 4900,
+      "ge_cost": 340,
+      "value": 10000,
+      "repair_coeff": 0.022,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.024,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 4900,
+      "ge_cost": 340,
+      "value": 10000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 2600,
+      "ge_cost": 185,
+      "value": 5600,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_ammo_wetting",
+      "tier": 4,
+      "req_exp": 4900,
+      "ge_cost": 340,
+      "value": 10000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/ship_ammo_wetting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_anti_fragmentation_protection",
+      "tier": 3,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_anti_fragmentation_protection.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": 2600,
+      "ge_cost": 185,
+      "value": 5600,
+      "repair_coeff": 0.033,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_venting",
+      "tier": 3,
+      "req_exp": 2300,
+      "ge_cost": 160,
+      "value": 4900,
+      "repair_coeff": 0.013,
+      "icon": "modifications/ship_venting.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "100mm_45_m1917_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": "100mm_45_common",
+          "ammo_type": "common_tank",
+          "caliber": 0.1,
+          "mass": 14.0,
+          "speed": 740.0,
+          "max_distance": 50000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.69
+        }
+      ]
+    },
+    {
+      "name": "65mm_50_m1902_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "65mm_50_fr_common",
+          "ammo_type": "common_tank",
+          "caliber": 0.065,
+          "mass": 4.0,
+          "speed": 870.0,
+          "max_distance": 15000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.195
+        }
+      ]
+    }
+  ]
+}

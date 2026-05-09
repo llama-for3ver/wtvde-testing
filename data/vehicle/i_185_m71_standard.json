@@ -1,0 +1,262 @@
+{
+  "id": "i_185_m71_standard",
+  "country": "ussr",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 3,
+  "economic_rank": 9,
+  "br": {
+    "arcade": 4.3,
+    "realistic": 4.3,
+    "simulation": 4.3
+  },
+  "premium": false,
+  "value": 76000,
+  "req_exp": 26000,
+  "crew_total_count": 1,
+  "train1_cost": 22000,
+  "train2_cost": 76000,
+  "train3_cost_gold": 500,
+  "train3_cost_exp": 320000,
+  "sl_mul_arcade": 0.59,
+  "sl_mul_realistic": 1.45,
+  "sl_mul_simulator": 3.07,
+  "exp_mul": 1.42,
+  "repair_time_arcade": 7.37,
+  "repair_time_realistic": 26.6,
+  "repair_time_simulator": 49.48,
+  "repair_time_no_crew_arcade": 350.74,
+  "repair_time_no_crew_realistic": 389.2,
+  "repair_time_no_crew_simulator": 434.96,
+  "repair_cost_arcade": 1006,
+  "repair_cost_realistic": 2308,
+  "repair_cost_simulator": 3481,
+  "repair_cost_per_min_arcade": 357,
+  "repair_cost_per_min_realistic": 370,
+  "repair_cost_per_min_simulator": 305,
+  "repair_cost_full_upgraded_arcade": 1301,
+  "repair_cost_full_upgraded_realistic": 2899,
+  "repair_cost_full_upgraded_simulator": 4373,
+  "required_vehicle": "i_185_m82",
+  "aerodynamics": {
+    "length": 8.05,
+    "wingspan": 9.8,
+    "wing_area": 15.53,
+    "empty_weight": 3145.0,
+    "max_takeoff_weight": 4300.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 150,
+      "value": 3100,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 130,
+      "value": 2700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 130,
+      "value": 2700,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "i-185_der-25",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 165,
+      "value": 3500,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "i-185_ro-82",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 130,
+      "value": 2700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "la-7_dz-40",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 150,
+      "value": 3100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 165,
+      "value": 3500,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 240,
+      "value": 4900,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 240,
+      "value": 4900,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1700,
+      "ge_cost": 150,
+      "value": 3100,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "shvak_belt_pack",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 130,
+      "value": 2700,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shvak_new_gun",
+      "tier": 4,
+      "req_exp": 2700,
+      "ge_cost": 240,
+      "value": 4900,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1900,
+      "ge_cost": 165,
+      "value": 3500,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "i-185_m71_default",
+      "weapons": []
+    },
+    {
+      "name": "I-185_m71_8xRS-82",
+      "weapons": []
+    },
+    {
+      "name": "I-185_m71_8xRS-82_rbs",
+      "weapons": []
+    },
+    {
+      "name": "i-185_m71_4xfab50",
+      "weapons": []
+    },
+    {
+      "name": "i-185_m71_4xfab100",
+      "weapons": []
+    },
+    {
+      "name": "i-185_m71_2xfab250",
+      "weapons": []
+    },
+    {
+      "name": "i-185_m71_4xzab50",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 510.0,
+    "max_load_left_wing": 255.0,
+    "max_load_right_wing": 255.0,
+    "max_disbalance": 150.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "id": "fr_amx_m4",
+  "country": "france",
+  "unit_class": "exp_tank",
+  "unit_move_type": "tank",
+  "vehicle_type": "medium_tank",
+  "vehicle_sub_types": [
+    "medium_tank"
+  ],
+  "rank": 4,
+  "economic_rank": 15,
+  "br": {
+    "arcade": 7.0,
+    "realistic": 7.0,
+    "simulation": 7.0
+  },
+  "premium": false,
+  "release_date": "2017-12-18",
+  "value": 210000,
+  "req_exp": 71000,
+  "crew_total_count": 5,
+  "train1_cost": 61000,
+  "train2_cost": 210000,
+  "train3_cost_gold": 890,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.21,
+  "sl_mul_realistic": 1.83,
+  "sl_mul_simulator": 2.06,
+  "exp_mul": 1.78,
+  "repair_time_arcade": 72.18,
+  "repair_time_realistic": 162.36,
+  "repair_time_simulator": 180.36,
+  "repair_time_no_crew_arcade": 480.36,
+  "repair_time_no_crew_realistic": 660.72,
+  "repair_time_no_crew_simulator": 696.72,
+  "repair_cost_arcade": 3583,
+  "repair_cost_realistic": 4192,
+  "repair_cost_simulator": 5456,
+  "repair_cost_per_min_arcade": 911,
+  "repair_cost_per_min_realistic": 907,
+  "repair_cost_per_min_simulator": 909,
+  "repair_cost_full_upgraded_arcade": 4605,
+  "repair_cost_full_upgraded_realistic": 5388,
+  "repair_cost_full_upgraded_simulator": 7013,
+  "required_vehicle": "fr_arl_44",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 52000,
+  "modifications": [
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 6600,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": 0.039,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 145,
+      "value": 5800,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 145,
+      "value": 5800,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 6600,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 5100,
+      "ge_cost": 210,
+      "value": 8500,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 170,
+      "value": 6800,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 145,
+      "value": 5800,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 170,
+      "value": 6800,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 6600,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 5100,
+      "ge_cost": 210,
+      "value": 8500,
+      "repair_coeff": 0.03,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 5100,
+      "ge_cost": 210,
+      "value": 8500,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 145,
+      "value": 5800,
+      "repair_coeff": 0.021,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 170,
+      "value": 6800,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "7_5mm_MAC_31_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0075,
+          "mass": 0.0108,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0075,
+          "mass": 0.0108,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0075,
+          "mass": 0.0095,
+          "speed": 835.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "90mm_SA47_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "90mm_sa45_apc",
+          "ammo_type": "apcbc_solid_medium_caliber_tank",
+          "caliber": 0.09,
+          "mass": 11.2,
+          "speed": 1030.0,
+          "max_distance": 10000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

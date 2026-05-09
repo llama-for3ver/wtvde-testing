@@ -1,0 +1,234 @@
+{
+  "id": "m249_para",
+  "country": "usa",
+  "unit_class": "exp_human",
+  "unit_move_type": "unknown",
+  "vehicle_type": "human",
+  "vehicle_sub_types": [
+    "human",
+    "human_gunner"
+  ],
+  "rank": 6,
+  "economic_rank": 21,
+  "br": {
+    "arcade": 9.7,
+    "realistic": 9.7,
+    "simulation": 9.7
+  },
+  "premium": true,
+  "value": 450000,
+  "req_exp": 160000,
+  "train1_cost": 130000,
+  "train2_cost": 450000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 890000,
+  "sl_mul_arcade": 1.46,
+  "sl_mul_realistic": 1.0,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 2.14,
+  "repair_time_arcade": 153.18,
+  "repair_time_realistic": 0.0,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 642.36,
+  "repair_time_no_crew_realistic": 0.0,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 5950,
+  "repair_cost_realistic": 0,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 1416,
+  "repair_cost_per_min_realistic": 0,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 6166,
+  "modifications": [
+    {
+      "name": "5_56mm_ap_ammo_belt",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": null,
+      "icon": "modifications/magazine_ammobox_regular.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "5_56mm_tracer_ammo_belt",
+      "tier": 1,
+      "req_exp": 7100,
+      "ge_cost": 370,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/magazine_ammopack_small_1.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "at_laucher_at_4",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": null,
+      "icon": "modifications/atgm_heli_preset.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "bulletproof_vest_heavy",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/heavy_armor.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "bulletproof_vest_light",
+      "tier": 1,
+      "req_exp": 7100,
+      "ge_cost": 370,
+      "value": 11000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/light_armor.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "explosive_charge",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 620,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/depth_charge.avif",
+      "mod_class": "equipment_grenade"
+    },
+    {
+      "name": "fpv_drone",
+      "tier": 4,
+      "req_exp": 23000,
+      "ge_cost": 1200,
+      "value": 36000,
+      "repair_coeff": null,
+      "icon": "modifications/fpv_drone.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "human_medkit",
+      "tier": 4,
+      "req_exp": 23000,
+      "ge_cost": 1200,
+      "value": 36000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/first_aid_kit_plus_mod.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "mpads_stinger",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": null,
+      "icon": "modifications/air_to_air_missile.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "muzzle_m249_compensator",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/muzzle_attachment_brake.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_acog_ta31",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_small_ratio_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_aimpoint_pro_red_dot",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_collimator_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_exps3",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_holographic_sight.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "scope_vortex_lpvo",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 620,
+      "value": 19000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/optics_lvpo.svg",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shotgun_mossberg_590",
+      "tier": 1,
+      "req_exp": 7100,
+      "ge_cost": 370,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/underbarrel_shotgun.svg",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "sidearms_pistol_beretta_m9",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/ship_type_boat.avif",
+      "mod_class": "equipment_common"
+    },
+    {
+      "name": "smoke_grenade",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 165,
+      "value": 5100,
+      "repair_coeff": null,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "equipment_grenade"
+    },
+    {
+      "name": "strike_drone",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 620,
+      "value": 19000,
+      "repair_coeff": null,
+      "icon": "modifications/kamikaze_drone_mod.avif",
+      "mod_class": "equipment_special"
+    },
+    {
+      "name": "stun_grenade",
+      "tier": 1,
+      "req_exp": 7100,
+      "ge_cost": 370,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "equipment_grenade"
+    }
+  ]
+}

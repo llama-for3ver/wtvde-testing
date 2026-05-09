@@ -1,0 +1,384 @@
+{
+  "id": "douglas_ad_4",
+  "country": "usa",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft",
+    "torpedo"
+  ],
+  "rank": 4,
+  "economic_rank": 14,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 6.0,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "release_date": "2017-12-18",
+  "value": 200000,
+  "req_exp": 31000,
+  "crew_total_count": 1,
+  "train1_cost": 57000,
+  "train2_cost": 200000,
+  "train3_cost_gold": 1100,
+  "train3_cost_exp": 520000,
+  "sl_mul_arcade": 1.08,
+  "sl_mul_realistic": 1.86,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.72,
+  "repair_time_arcade": 54.18,
+  "repair_time_realistic": 144.36,
+  "repair_time_simulator": 90.36,
+  "repair_time_no_crew_arcade": 444.36,
+  "repair_time_no_crew_realistic": 624.72,
+  "repair_time_no_crew_simulator": 516.72,
+  "repair_cost_arcade": 2750,
+  "repair_cost_realistic": 4563,
+  "repair_cost_simulator": 8389,
+  "repair_cost_per_min_arcade": 932,
+  "repair_cost_per_min_realistic": 973,
+  "repair_cost_per_min_simulator": 804,
+  "repair_cost_full_upgraded_arcade": 3557,
+  "repair_cost_full_upgraded_realistic": 5732,
+  "repair_cost_full_upgraded_simulator": 10539,
+  "required_vehicle": "douglas_ad_2",
+  "aerodynamics": {
+    "length": 11.94,
+    "wingspan": 15.244,
+    "wing_area": 37.2,
+    "empty_weight": 5481.5,
+    "max_takeoff_weight": 9071.84,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 2100,
+      "ge_cost": 180,
+      "value": 3600,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "anm3_belt_pack",
+      "tier": 1,
+      "req_exp": 2100,
+      "ge_cost": 180,
+      "value": 3600,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "anm3_new_gun",
+      "tier": 3,
+      "req_exp": 3300,
+      "ge_cost": 280,
+      "value": 5700,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "btd_lbc",
+      "tier": 4,
+      "req_exp": 3400,
+      "ge_cost": 290,
+      "value": 5900,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "btd_mbc",
+      "tier": 3,
+      "req_exp": 3300,
+      "ge_cost": 280,
+      "value": 5700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "btd_sbc",
+      "tier": 1,
+      "req_exp": 2100,
+      "ge_cost": 180,
+      "value": 3600,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "btd_tc",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 260,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_torpedo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 3300,
+      "ge_cost": 280,
+      "value": 5700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "frc_mk3",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 260,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 3300,
+      "ge_cost": 280,
+      "value": 5700,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 260,
+      "value": 5200,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 3400,
+      "ge_cost": 290,
+      "value": 5900,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 3400,
+      "ge_cost": 290,
+      "value": 5900,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 2100,
+      "ge_cost": 180,
+      "value": 3600,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 260,
+      "value": 5200,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "us_2_75_in_ffar",
+      "tier": 4,
+      "req_exp": 3400,
+      "ge_cost": 290,
+      "value": 5900,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_mine_mk13_mod0",
+      "tier": 4,
+      "req_exp": 3400,
+      "ge_cost": 290,
+      "value": 5900,
+      "repair_coeff": null,
+      "icon": "modifications/air_naval_mine.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_mk78_mod0",
+      "tier": 1,
+      "req_exp": 2100,
+      "ge_cost": 180,
+      "value": 3600,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "douglas_ad_4_default",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_hvars",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_rockets_ffar",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_tyni_tim",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_3x250lb",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_3x500lb",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_24_3x1000lb",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_bomb_3xmine_mk13_mod0",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_3x2000lb",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_torpedo",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_2x_mk78_mod2",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_3x1000lb_ap",
+      "weapons": []
+    },
+    {
+      "name": "douglas_ad_4_3x1600lb_ap",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 4490.0,
+    "max_load_left_wing": 2245.0,
+    "max_load_right_wing": 2245.0,
+    "max_disbalance": 1200.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 10,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 11,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 12,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 13,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 14,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 15,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

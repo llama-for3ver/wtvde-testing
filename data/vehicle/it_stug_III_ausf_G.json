@@ -1,0 +1,239 @@
+{
+  "id": "it_stug_III_ausf_G",
+  "country": "italy",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 4.3,
+    "realistic": 4.0,
+    "simulation": 4.0
+  },
+  "premium": false,
+  "release_date": "2021-03-10",
+  "value": 105000,
+  "req_exp": 17000,
+  "crew_total_count": 4,
+  "train1_cost": 30000,
+  "train2_cost": 105000,
+  "train3_cost_gold": 470,
+  "train3_cost_exp": 360000,
+  "sl_mul_arcade": 0.88,
+  "sl_mul_realistic": 1.32,
+  "sl_mul_simulator": 1.69,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 10.48,
+  "repair_time_realistic": 20.95,
+  "repair_time_simulator": 26.55,
+  "repair_time_no_crew_arcade": 356.96,
+  "repair_time_no_crew_realistic": 377.9,
+  "repair_time_no_crew_simulator": 389.1,
+  "repair_cost_arcade": 1319,
+  "repair_cost_realistic": 1511,
+  "repair_cost_simulator": 1922,
+  "repair_cost_per_min_arcade": 365,
+  "repair_cost_per_min_realistic": 363,
+  "repair_cost_per_min_simulator": 363,
+  "repair_cost_full_upgraded_arcade": 1714,
+  "repair_cost_full_upgraded_realistic": 1963,
+  "repair_cost_full_upgraded_simulator": 2496,
+  "required_vehicle": "it_semovente_m41m_90",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 24350,
+  "modifications": [
+    {
+      "name": "75mm_ger_Smoke_ammo_pack",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 250,
+      "value": 6300,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "75mm_kwk_37_40_HEAT_ammo_pack",
+      "tier": 2,
+      "req_exp": 1300,
+      "ge_cost": 100,
+      "value": 2500,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "75mm_kwk_40_APCR_ammo_pack",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 115,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 1300,
+      "ge_cost": 100,
+      "value": 2500,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 1300,
+      "ge_cost": 100,
+      "value": 2500,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 250,
+      "value": 6300,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 115,
+      "value": 2900,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 155,
+      "value": 3900,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 1300,
+      "ge_cost": 100,
+      "value": 2500,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 155,
+      "value": 3900,
+      "repair_coeff": 0.013,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 250,
+      "value": 6300,
+      "repair_coeff": 0.044,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 115,
+      "value": 2900,
+      "repair_coeff": 0.03,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 115,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 1300,
+      "ge_cost": 100,
+      "value": 2500,
+      "repair_coeff": 0.021,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 115,
+      "value": 2900,
+      "repair_coeff": 0.049,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 155,
+      "value": 3900,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "75mm_StuK40_L48_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "75mm_pzgr_39",
+          "ammo_type": "apcbc_tank",
+          "caliber": 0.075,
+          "mass": 6.8,
+          "speed": 770.0,
+          "max_distance": 7000.0,
+          "explosive_type": "h10",
+          "explosive_mass": 0.017
+        }
+      ]
+    }
+  ]
+}

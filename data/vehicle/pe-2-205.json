@@ -1,0 +1,327 @@
+{
+  "id": "pe-2-205",
+  "country": "ussr",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "dive_bomber",
+    "frontline_bomber"
+  ],
+  "rank": 3,
+  "economic_rank": 8,
+  "br": {
+    "arcade": 3.7,
+    "realistic": 3.7,
+    "simulation": 3.7
+  },
+  "premium": true,
+  "value": 0,
+  "req_exp": 18000,
+  "ge_cost": 1500,
+  "crew_total_count": 3,
+  "train1_cost": 10000,
+  "train2_cost": 67000,
+  "train3_cost_gold": 400,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.41,
+  "sl_mul_realistic": 3.74,
+  "sl_mul_simulator": 6.35,
+  "exp_mul": 1.36,
+  "repair_time_arcade": 3.27,
+  "repair_time_realistic": 19.91,
+  "repair_time_simulator": 19.91,
+  "repair_time_no_crew_arcade": 342.54,
+  "repair_time_no_crew_realistic": 375.82,
+  "repair_time_no_crew_simulator": 375.82,
+  "repair_cost_arcade": 681,
+  "repair_cost_realistic": 2973,
+  "repair_cost_simulator": 2525,
+  "repair_cost_per_min_arcade": 201,
+  "repair_cost_per_min_realistic": 463,
+  "repair_cost_per_min_simulator": 183,
+  "repair_cost_full_upgraded_arcade": 681,
+  "repair_cost_full_upgraded_realistic": 2973,
+  "repair_cost_full_upgraded_simulator": 2525,
+  "aerodynamics": {
+    "length": 12.241,
+    "wingspan": 17.15,
+    "wing_area": 40.5,
+    "empty_weight": 6417.0,
+    "max_takeoff_weight": 8900.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "pe-2_dz-40",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "pe-2_ro-132",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_turret_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_turret_new_gun",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ub_belt_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_new_gun",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_turret_belt_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_turret_new_gun",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "pe_2_31_default",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_6xfab100",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_10xfab100",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_4xfab250",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_4xbrab250",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_2xfab500",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_2xbrab500",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_10xrs132",
+      "weapons": []
+    },
+    {
+      "name": "pe_2_31_10xrbs132",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1050.0,
+    "max_load_left_wing": 500.0,
+    "max_load_right_wing": 500.0,
+    "max_disbalance": 500.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

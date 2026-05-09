@@ -1,0 +1,348 @@
+{
+  "id": "j7w1",
+  "country": "japan",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 4,
+  "economic_rank": 12,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 6.0,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "value": 155000,
+  "req_exp": 46000,
+  "crew_total_count": 1,
+  "train1_cost": 45000,
+  "train2_cost": 155000,
+  "train3_cost_gold": 820,
+  "train3_cost_exp": 440000,
+  "sl_mul_arcade": 0.85,
+  "sl_mul_realistic": 1.95,
+  "sl_mul_simulator": 4.08,
+  "exp_mul": 1.6,
+  "repair_time_arcade": 31.28,
+  "repair_time_realistic": 126.36,
+  "repair_time_simulator": 180.36,
+  "repair_time_no_crew_arcade": 398.56,
+  "repair_time_no_crew_realistic": 588.72,
+  "repair_time_no_crew_simulator": 696.72,
+  "repair_cost_arcade": 2075,
+  "repair_cost_realistic": 4943,
+  "repair_cost_simulator": 7131,
+  "repair_cost_per_min_arcade": 653,
+  "repair_cost_per_min_realistic": 672,
+  "repair_cost_per_min_simulator": 543,
+  "repair_cost_full_upgraded_arcade": 2699,
+  "repair_cost_full_upgraded_realistic": 6241,
+  "repair_cost_full_upgraded_simulator": 9004,
+  "required_vehicle": "j5n1",
+  "aerodynamics": {
+    "length": 9.76,
+    "wingspan": 11.1,
+    "wing_area": 20.496,
+    "empty_weight": 4400.0,
+    "max_takeoff_weight": 5400.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 220,
+      "value": 7900,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 5100,
+      "ge_cost": 270,
+      "value": 9800,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 5100,
+      "ge_cost": 270,
+      "value": 9800,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 4400,
+      "ge_cost": 240,
+      "value": 8500,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 4400,
+      "ge_cost": 240,
+      "value": 8500,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 220,
+      "value": 7900,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "type5_belt_pack",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "type5_new_gun",
+      "tier": 4,
+      "req_exp": 4400,
+      "ge_cost": 240,
+      "value": 8500,
+      "repair_coeff": 0.019,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonType5",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.039
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0275
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.029
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.029
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.029
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0275
+        },
+        {
+          "name": null,
+          "ammo_type": "aphe",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "detonite",
+          "explosive_mass": 0.0116
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.039
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.03,
+          "mass": 0.35,
+          "speed": 770.0,
+          "max_distance": 2000.0,
+          "explosive_type": "pentolite",
+          "explosive_mass": 0.039
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "j7w1_default",
+      "weapons": []
+    },
+    {
+      "name": "j7w1_2x60kg_bomb",
+      "weapons": [
+        {
+          "name": "jp_navy_type97mod6_60kg",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.199,
+              "mass": 60.4,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "shimose",
+              "explosive_mass": 23.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "j7w1_4x60kg_bomb",
+      "weapons": [
+        {
+          "name": "jp_navy_type97mod6_60kg",
+          "weapon_type": "bomb",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.199,
+              "mass": 60.4,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "shimose",
+              "explosive_mass": 23.6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

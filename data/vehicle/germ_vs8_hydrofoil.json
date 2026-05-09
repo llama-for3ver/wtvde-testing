@@ -1,0 +1,367 @@
+{
+  "id": "germ_vs8_hydrofoil",
+  "country": "germany",
+  "unit_class": "exp_gun_boat",
+  "unit_move_type": "fast_ship",
+  "vehicle_type": "boat",
+  "vehicle_sub_types": [
+    "boat",
+    "minelayer"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 2.7,
+    "realistic": 2.7,
+    "simulation": 2.7
+  },
+  "premium": true,
+  "release_date": "2021-06-02",
+  "value": 0,
+  "req_exp": 36000,
+  "ge_cost": 1600,
+  "crew_total_count": 22,
+  "train1_cost": 10000,
+  "train2_cost": 180000,
+  "train3_cost_gold": 590,
+  "train3_cost_exp": 710000,
+  "sl_mul_arcade": 1.97,
+  "sl_mul_realistic": 3.3,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 7.08,
+  "repair_time_realistic": 19.91,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 350.16,
+  "repair_time_no_crew_realistic": 375.82,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 988,
+  "repair_cost_realistic": 2078,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 289,
+  "repair_cost_per_min_realistic": 464,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 988,
+  "repair_cost_full_upgraded_realistic": 2078,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 71000,
+  "modifications": [
+    {
+      "name": "15mm_ger_ap_navy_ammo_pack",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "15mm_ger_he_navy_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_main_caliber_support",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_mines",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/naval_mine.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "15mm_mg151_1936_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.0045
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.0045
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.00195
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.0045
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.0045
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.0045
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i_t",
+          "caliber": 0.015,
+          "mass": 0.072,
+          "speed": 850.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i_t",
+          "caliber": 0.015,
+          "mass": 0.057,
+          "speed": 960.0,
+          "max_distance": 3500.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.00195
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "emc_mines",
+      "weapons": [
+        {
+          "name": "germ_mine_emc",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": null,
+              "mass": 1100.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "sw_39a",
+              "explosive_mass": 300.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "germ_vs8_hydrofoil_default",
+      "weapons": []
+    }
+  ]
+}

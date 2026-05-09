@@ -1,0 +1,268 @@
+{
+  "id": "halifax_mk3",
+  "country": "britain",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "longrange_bomber"
+  ],
+  "rank": 3,
+  "economic_rank": 8,
+  "br": {
+    "arcade": 4.0,
+    "realistic": 4.0,
+    "simulation": 4.3
+  },
+  "premium": false,
+  "value": 47000,
+  "req_exp": 18000,
+  "crew_total_count": 7,
+  "train1_cost": 13000,
+  "train2_cost": 47000,
+  "train3_cost_gold": 400,
+  "train3_cost_exp": 280000,
+  "sl_mul_arcade": 0.69,
+  "sl_mul_realistic": 1.51,
+  "sl_mul_simulator": 2.78,
+  "exp_mul": 1.36,
+  "repair_time_arcade": 4.53,
+  "repair_time_realistic": 16.74,
+  "repair_time_simulator": 62.55,
+  "repair_time_no_crew_arcade": 345.06,
+  "repair_time_no_crew_realistic": 369.48,
+  "repair_time_no_crew_simulator": 461.1,
+  "repair_cost_arcade": 972,
+  "repair_cost_realistic": 1949,
+  "repair_cost_simulator": 3816,
+  "repair_cost_per_min_arcade": 292,
+  "repair_cost_per_min_realistic": 303,
+  "repair_cost_per_min_simulator": 243,
+  "repair_cost_full_upgraded_arcade": 1343,
+  "repair_cost_full_upgraded_realistic": 2609,
+  "repair_cost_full_upgraded_simulator": 5108,
+  "required_vehicle": "wellington_mk3",
+  "aerodynamics": {
+    "length": 21.82,
+    "wingspan": 31.75,
+    "wing_area": 117.9,
+    "empty_weight": 16000.0,
+    "max_takeoff_weight": 32727.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.071,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "bmg303_turret_belt_pack",
+      "tier": 2,
+      "req_exp": 1500,
+      "ge_cost": 160,
+      "value": 2500,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg303_turret_new_gun",
+      "tier": 4,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.009,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1700,
+      "ge_cost": 180,
+      "value": 2800,
+      "repair_coeff": 0.052,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1700,
+      "ge_cost": 180,
+      "value": 2800,
+      "repair_coeff": 0.051,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1500,
+      "ge_cost": 160,
+      "value": 2500,
+      "repair_coeff": 0.036,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1500,
+      "ge_cost": 160,
+      "value": 2500,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "subc_mk1",
+      "tier": 1,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "subc_mk3",
+      "tier": 3,
+      "req_exp": 1700,
+      "ge_cost": 180,
+      "value": 2800,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "wellington_2000",
+      "tier": 4,
+      "req_exp": 1300,
+      "ge_cost": 140,
+      "value": 2100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "halifax_mk3_250lb_gp",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_500lb_gp",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_250lb_mc",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_500lb_mc",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_1000lb_mc",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_500lb_sap",
+      "weapons": []
+    },
+    {
+      "name": "halifax_mk3_2000lb_sap",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 6000.0,
+    "max_load_left_wing": 1800.0,
+    "max_load_right_wing": 1800.0,
+    "max_disbalance": 900.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

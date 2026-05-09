@@ -1,0 +1,317 @@
+{
+  "id": "ju-88a-4_finland",
+  "country": "sweden",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "dive_bomber"
+  ],
+  "rank": 2,
+  "economic_rank": 5,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 3.0,
+    "simulation": 2.7
+  },
+  "premium": false,
+  "release_date": "2022-10-26",
+  "value": 16000,
+  "req_exp": 9200,
+  "crew_total_count": 4,
+  "train1_cost": 4500,
+  "train2_cost": 16000,
+  "train3_cost_gold": 180,
+  "train3_cost_exp": 190000,
+  "sl_mul_arcade": 0.43,
+  "sl_mul_realistic": 0.9,
+  "sl_mul_simulator": 1.83,
+  "exp_mul": 1.18,
+  "repair_time_arcade": 0.89,
+  "repair_time_realistic": 2.86,
+  "repair_time_simulator": 6.41,
+  "repair_time_no_crew_arcade": 337.78,
+  "repair_time_no_crew_realistic": 341.72,
+  "repair_time_no_crew_simulator": 348.82,
+  "repair_cost_arcade": 690,
+  "repair_cost_realistic": 1106,
+  "repair_cost_simulator": 1765,
+  "repair_cost_per_min_arcade": 179,
+  "repair_cost_per_min_realistic": 180,
+  "repair_cost_per_min_simulator": 151,
+  "repair_cost_full_upgraded_arcade": 896,
+  "repair_cost_full_upgraded_realistic": 1395,
+  "repair_cost_full_upgraded_simulator": 2226,
+  "required_vehicle": "saab_b18a",
+  "aerodynamics": {
+    "length": 14.359,
+    "wingspan": 20.08,
+    "wing_area": 54.7,
+    "empty_weight": 9228.0,
+    "max_takeoff_weight": 13750.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 530,
+      "ge_cost": 120,
+      "value": 600,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "flamm_250",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "flamm_500",
+      "tier": 2,
+      "req_exp": 380,
+      "ge_cost": 85,
+      "value": 430,
+      "repair_coeff": null,
+      "icon": "modifications/napalm_fire_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 530,
+      "ge_cost": 120,
+      "value": 600,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ju-88_2xSC500",
+      "tier": 3,
+      "req_exp": 530,
+      "ge_cost": 120,
+      "value": 600,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ju-88_4xSC250",
+      "tier": 2,
+      "req_exp": 380,
+      "ge_cost": 85,
+      "value": 430,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ju-88_etc1000",
+      "tier": 4,
+      "req_exp": 680,
+      "ge_cost": 155,
+      "value": 770,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ju-88_itc50",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg81_new_gun",
+      "tier": 4,
+      "req_exp": 680,
+      "ge_cost": 155,
+      "value": 770,
+      "repair_coeff": 0.009,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg81_turret_new_gun",
+      "tier": 2,
+      "req_exp": 380,
+      "ge_cost": 85,
+      "value": 430,
+      "repair_coeff": 0.009,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg_belt_pack",
+      "tier": 3,
+      "req_exp": 530,
+      "ge_cost": 120,
+      "value": 600,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 380,
+      "ge_cost": 85,
+      "value": 430,
+      "repair_coeff": 0.034,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 680,
+      "ge_cost": 155,
+      "value": 770,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 680,
+      "ge_cost": 155,
+      "value": 770,
+      "repair_coeff": 0.016,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 340,
+      "ge_cost": 75,
+      "value": 380,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 380,
+      "ge_cost": 85,
+      "value": 430,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "ju_88a_4_10x50",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_28x50",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_4x250",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_4x_flamm_250",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_2x500",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_2xpc500",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_2_flamm_500",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_1x1000",
+      "weapons": []
+    },
+    {
+      "name": "ju_88a_4_1xpc1000",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 2450.0,
+    "max_load_left_wing": 1025.0,
+    "max_load_right_wing": 1025.0,
+    "max_disbalance": 1010.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

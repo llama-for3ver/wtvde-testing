@@ -1,0 +1,219 @@
+{
+  "id": "sw_ikv_103",
+  "country": "sweden",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 3,
+  "economic_rank": 10,
+  "br": {
+    "arcade": 4.0,
+    "realistic": 4.0,
+    "simulation": 4.0
+  },
+  "premium": false,
+  "release_date": "2020-03-10",
+  "value": 105000,
+  "req_exp": 17000,
+  "crew_total_count": 4,
+  "train1_cost": 30000,
+  "train2_cost": 105000,
+  "train3_cost_gold": 470,
+  "train3_cost_exp": 360000,
+  "sl_mul_arcade": 0.88,
+  "sl_mul_realistic": 1.32,
+  "sl_mul_simulator": 1.69,
+  "exp_mul": 1.48,
+  "repair_time_arcade": 10.48,
+  "repair_time_realistic": 20.95,
+  "repair_time_simulator": 26.55,
+  "repair_time_no_crew_arcade": 356.96,
+  "repair_time_no_crew_realistic": 377.9,
+  "repair_time_no_crew_simulator": 389.1,
+  "repair_cost_arcade": 1335,
+  "repair_cost_realistic": 1586,
+  "repair_cost_simulator": 2017,
+  "repair_cost_per_min_arcade": 383,
+  "repair_cost_per_min_realistic": 381,
+  "repair_cost_per_min_simulator": 381,
+  "repair_cost_full_upgraded_arcade": 1652,
+  "repair_cost_full_upgraded_realistic": 1963,
+  "repair_cost_full_upgraded_simulator": 2496,
+  "required_vehicle": "sw_pvkv_m43_1946",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 8800,
+  "modifications": [
+    {
+      "name": "105mm_sw_kan_HEAT_ammo_pack",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 220,
+      "value": 6300,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "105mm_sw_kan_Smoke_ammo_pack",
+      "tier": 3,
+      "req_exp": 1900,
+      "ge_cost": 130,
+      "value": 3700,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 1700,
+      "ge_cost": 115,
+      "value": 3300,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 1700,
+      "ge_cost": 115,
+      "value": 3300,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 220,
+      "value": 6300,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 1900,
+      "ge_cost": 130,
+      "value": 3700,
+      "repair_coeff": 0.031,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 135,
+      "value": 3900,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 1700,
+      "ge_cost": 115,
+      "value": 3300,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 135,
+      "value": 3900,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 3200,
+      "ge_cost": 220,
+      "value": 6300,
+      "repair_coeff": 0.042,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 1900,
+      "ge_cost": 130,
+      "value": 3700,
+      "repair_coeff": 0.028,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 1900,
+      "ge_cost": 130,
+      "value": 3700,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 1700,
+      "ge_cost": 115,
+      "value": 3300,
+      "repair_coeff": 0.02,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 2000,
+      "ge_cost": 135,
+      "value": 3900,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "105mm_kan_ikv_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "105mm_psgr_m49",
+          "ammo_type": "heat_tank",
+          "caliber": 0.105,
+          "mass": 10.25,
+          "speed": 418.0,
+          "max_distance": 7000.0,
+          "explosive_type": "comp_b",
+          "explosive_mass": 0.95
+        }
+      ]
+    }
+  ]
+}

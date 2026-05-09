@@ -1,0 +1,181 @@
+{
+  "id": "me-262a-1a_u4",
+  "country": "germany",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 4,
+  "economic_rank": 15,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 6.3,
+    "simulation": 6.7,
+    "ground_realistic": 6.7,
+    "ground_simulation": 6.7
+  },
+  "premium": false,
+  "value": 210000,
+  "req_exp": 71000,
+  "crew_total_count": 1,
+  "train1_cost": 61000,
+  "train2_cost": 210000,
+  "train3_cost_gold": 1200,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.12,
+  "sl_mul_realistic": 2.22,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.78,
+  "repair_time_arcade": 63.18,
+  "repair_time_realistic": 198.36,
+  "repair_time_simulator": 108.36,
+  "repair_time_no_crew_arcade": 462.36,
+  "repair_time_no_crew_realistic": 732.72,
+  "repair_time_no_crew_simulator": 552.72,
+  "repair_cost_arcade": 2974,
+  "repair_cost_realistic": 5926,
+  "repair_cost_simulator": 8305,
+  "repair_cost_per_min_arcade": 1008,
+  "repair_cost_per_min_realistic": 1012,
+  "repair_cost_per_min_simulator": 834,
+  "repair_cost_full_upgraded_arcade": 3842,
+  "repair_cost_full_upgraded_realistic": 7656,
+  "repair_cost_full_upgraded_simulator": 10730,
+  "required_vehicle": "fw-190f-8",
+  "aerodynamics": {
+    "length": 10.58,
+    "wingspan": 12.5,
+    "wing_area": 21.78,
+    "empty_weight": 4280.0,
+    "max_takeoff_weight": 6520.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 6100,
+      "ge_cost": 220,
+      "value": 10000,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 7700,
+      "ge_cost": 270,
+      "value": 13000,
+      "repair_coeff": 0.05,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 10000,
+      "ge_cost": 350,
+      "value": 17000,
+      "repair_coeff": 0.075,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "mk214_belt_pack",
+      "tier": 1,
+      "req_exp": 6100,
+      "ge_cost": 220,
+      "value": 10000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mk214_new_gun",
+      "tier": 3,
+      "req_exp": 7700,
+      "ge_cost": 270,
+      "value": 13000,
+      "repair_coeff": 0.039,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 6900,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 10000,
+      "ge_cost": 350,
+      "value": 17000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 6900,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonMk214a",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.05,
+          "mass": 2.05,
+          "speed": 835.0,
+          "max_distance": 7000.0,
+          "explosive_type": "np_10",
+          "explosive_mass": 0.017
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t",
+          "caliber": 0.05,
+          "mass": 1.82,
+          "speed": 870.0,
+          "max_distance": 4000.0,
+          "explosive_type": "fp02_np10",
+          "explosive_mass": 0.17
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.05,
+          "mass": 1.52,
+          "speed": 920.0,
+          "max_distance": 3000.0,
+          "explosive_type": "hta",
+          "explosive_mass": 0.35
+        }
+      ]
+    }
+  ]
+}

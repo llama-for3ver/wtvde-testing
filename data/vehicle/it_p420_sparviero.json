@@ -1,0 +1,209 @@
+{
+  "id": "it_p420_sparviero",
+  "country": "italy",
+  "unit_class": "exp_gun_boat",
+  "unit_move_type": "fast_ship",
+  "vehicle_type": "boat",
+  "vehicle_sub_types": [
+    "boat",
+    "gun_boat"
+  ],
+  "rank": 4,
+  "economic_rank": 13,
+  "br": {
+    "arcade": 3.7,
+    "realistic": 3.7,
+    "simulation": 3.7
+  },
+  "premium": true,
+  "release_date": "2020-06-01",
+  "value": 0,
+  "req_exp": 75000,
+  "ge_cost": 3850,
+  "crew_total_count": 10,
+  "train1_cost": 10000,
+  "train2_cost": 400000,
+  "train3_cost_gold": 940,
+  "train3_cost_exp": 960000,
+  "sl_mul_arcade": 2.2,
+  "sl_mul_realistic": 3.6,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.66,
+  "repair_time_arcade": 28.94,
+  "repair_time_realistic": 64.11,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 393.88,
+  "repair_time_no_crew_realistic": 464.22,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 1902,
+  "repair_cost_realistic": 2370,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 485,
+  "repair_cost_per_min_realistic": 484,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 1902,
+  "repair_cost_full_upgraded_realistic": 2370,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 66000,
+  "modifications": [
+    {
+      "name": "76mm_it_oto_mom_navy_he_vt_ammo_pack",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/he_frag_dist_fuse_ship.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "76mm_it_oto_sapom_navy_sap_ammo_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_main_caliber_support",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "76mm_62_oto_melara_compact_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "76mm_dm251",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.0762,
+          "mass": 6.296,
+          "speed": 914.0,
+          "max_distance": 18400.0,
+          "explosive_type": "comp_b",
+          "explosive_mass": 0.66
+        }
+      ]
+    }
+  ]
+}

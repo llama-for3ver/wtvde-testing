@@ -1,0 +1,247 @@
+{
+  "id": "saab_sk60b",
+  "country": "sweden",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 5,
+  "economic_rank": 17,
+  "br": {
+    "arcade": 7.3,
+    "realistic": 7.0,
+    "simulation": 7.3
+  },
+  "premium": false,
+  "release_date": "2020-11-15",
+  "value": 270000,
+  "req_exp": 95000,
+  "crew_total_count": 2,
+  "train1_cost": 78000,
+  "train2_cost": 270000,
+  "train3_cost_gold": 1500,
+  "train3_cost_exp": 670000,
+  "sl_mul_arcade": 1.18,
+  "sl_mul_realistic": 2.6,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.9,
+  "repair_time_arcade": 90.18,
+  "repair_time_realistic": 252.36,
+  "repair_time_simulator": 561.8,
+  "repair_time_no_crew_arcade": 516.36,
+  "repair_time_no_crew_realistic": 840.72,
+  "repair_time_no_crew_simulator": 1459.6,
+  "repair_cost_arcade": 3220,
+  "repair_cost_realistic": 6471,
+  "repair_cost_simulator": 11147,
+  "repair_cost_per_min_arcade": 1040,
+  "repair_cost_per_min_realistic": 1039,
+  "repair_cost_per_min_simulator": 812,
+  "repair_cost_full_upgraded_arcade": 4614,
+  "repair_cost_full_upgraded_realistic": 9272,
+  "repair_cost_full_upgraded_simulator": 15971,
+  "required_vehicle": "saab_t18b_1",
+  "aerodynamics": {
+    "length": 11.58,
+    "wingspan": 11.277,
+    "wing_area": 20.88,
+    "empty_weight": 4400.0,
+    "max_takeoff_weight": 7170.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 8000,
+      "ge_cost": 400,
+      "value": 13000,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "aden_belt_pack",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 230,
+      "value": 7300,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "aden_new_gun",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 440,
+      "value": 14000,
+      "repair_coeff": 0.021,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 250,
+      "value": 8100,
+      "repair_coeff": 0.076,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 250,
+      "value": 8100,
+      "repair_coeff": 0.056,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "g_suit",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 440,
+      "value": 14000,
+      "repair_coeff": 0.054,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 250,
+      "value": 8100,
+      "repair_coeff": 0.083,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 230,
+      "value": 7300,
+      "repair_coeff": 0.039,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 440,
+      "value": 14000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "rb_05a",
+      "tier": 3,
+      "req_exp": 5000,
+      "ge_cost": 250,
+      "value": 8100,
+      "repair_coeff": null,
+      "icon": "modifications/agm_missile.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 230,
+      "value": 7300,
+      "repair_coeff": 0.049,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "swe_m49_56",
+      "tier": 1,
+      "req_exp": 8000,
+      "ge_cost": 400,
+      "value": 13000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "swe_m56d",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 230,
+      "value": 7300,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "saab_sk60b_default",
+      "weapons": []
+    },
+    {
+      "name": "saab_sk60b_145mm_psrak_m49_56",
+      "weapons": []
+    },
+    {
+      "name": "saab_sk60b_135mm_srak_m56d",
+      "weapons": []
+    },
+    {
+      "name": "saab_sk60b_rb_05a",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1100.0,
+    "max_load_left_wing": 550.0,
+    "max_load_right_wing": 550.0,
+    "max_disbalance": 480.0,
+    "pylons": [
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

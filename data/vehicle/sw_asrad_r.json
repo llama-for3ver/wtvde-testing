@@ -1,0 +1,265 @@
+{
+  "id": "sw_asrad_r",
+  "country": "sweden",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "tank",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 7,
+  "economic_rank": 26,
+  "br": {
+    "arcade": 10.3,
+    "realistic": 10.3,
+    "simulation": 10.3
+  },
+  "premium": false,
+  "release_date": "2020-12-17",
+  "value": 950000,
+  "req_exp": 175000,
+  "crew_total_count": 4,
+  "train1_cost": 270000,
+  "train2_cost": 950000,
+  "train3_cost_gold": 2200,
+  "train3_cost_exp": 1210000,
+  "sl_mul_arcade": 1.6,
+  "sl_mul_realistic": 2.03,
+  "sl_mul_simulator": 2.44,
+  "exp_mul": 2.44,
+  "repair_time_arcade": 180.18,
+  "repair_time_realistic": 360.36,
+  "repair_time_simulator": 378.36,
+  "repair_time_no_crew_arcade": 696.36,
+  "repair_time_no_crew_realistic": 1056.72,
+  "repair_time_no_crew_simulator": 1092.72,
+  "repair_cost_arcade": 4527,
+  "repair_cost_realistic": 4568,
+  "repair_cost_simulator": 5233,
+  "repair_cost_per_min_arcade": 964,
+  "repair_cost_per_min_realistic": 1072,
+  "repair_cost_per_min_simulator": 1061,
+  "repair_cost_full_upgraded_arcade": 6870,
+  "repair_cost_full_upgraded_realistic": 6932,
+  "repair_cost_full_upgraded_simulator": 7941,
+  "required_vehicle": "sw_lvkv_90c",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 11160,
+  "modifications": [
+    {
+      "name": "105mm_bolide_aam_ammo_pack",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 280,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 280,
+      "value": 20000,
+      "repair_coeff": 0.033,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.046,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.033,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3900,
+      "ge_cost": 280,
+      "value": 20000,
+      "repair_coeff": 0.011,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 280,
+      "value": 20000,
+      "repair_coeff": 0.02,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.059,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.038,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 20000,
+      "ge_cost": 430,
+      "value": 31000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 280,
+      "value": 20000,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 20000,
+      "ge_cost": 430,
+      "value": 31000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "night_vision_system",
+      "tier": 4,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.08,
+      "icon": "modifications/night_vision_device.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 3,
+      "req_exp": 19000,
+      "ge_cost": 410,
+      "value": 29000,
+      "repair_coeff": 0.058,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 430,
+      "value": 31000,
+      "repair_coeff": 0.011,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "105mm_Rbs_70_ASRAD_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "105mm_rb_70_2",
+          "ammo_type": "sam_tank",
+          "caliber": 0.105,
+          "mass": 17.0,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

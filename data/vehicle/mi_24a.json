@@ -1,0 +1,266 @@
+{
+  "id": "mi_24a",
+  "country": "ussr",
+  "unit_class": "exp_helicopter",
+  "unit_move_type": "helicopter",
+  "vehicle_type": "attack_helicopter",
+  "vehicle_sub_types": [
+    "attack_helicopter"
+  ],
+  "rank": 5,
+  "economic_rank": 19,
+  "br": {
+    "arcade": 9.3,
+    "realistic": 8.7,
+    "simulation": 9.0
+  },
+  "premium": false,
+  "release_date": "2018-09-11",
+  "value": 490000,
+  "req_exp": 150000,
+  "crew_total_count": 2,
+  "train1_cost": 140000,
+  "train2_cost": 490000,
+  "train3_cost_gold": 1800,
+  "train3_cost_exp": 780000,
+  "sl_mul_arcade": 1.0,
+  "sl_mul_realistic": 3.0,
+  "sl_mul_simulator": 4.3,
+  "exp_mul": 2.02,
+  "repair_time_arcade": 90.18,
+  "repair_time_realistic": 198.36,
+  "repair_time_simulator": 252.36,
+  "repair_time_no_crew_arcade": 516.36,
+  "repair_time_no_crew_realistic": 732.72,
+  "repair_time_no_crew_simulator": 840.72,
+  "repair_cost_arcade": 9339,
+  "repair_cost_realistic": 2714,
+  "repair_cost_simulator": 4874,
+  "repair_cost_per_min_arcade": 756,
+  "repair_cost_per_min_realistic": 799,
+  "repair_cost_per_min_simulator": 957,
+  "repair_cost_full_upgraded_arcade": 12828,
+  "repair_cost_full_upgraded_realistic": 3728,
+  "repair_cost_full_upgraded_simulator": 6695,
+  "required_vehicle": "mi_4av",
+  "modifications": [
+    {
+      "name": "YaK-B_belt_pack",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 240,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "YaK-B_new_gun",
+      "tier": 2,
+      "req_exp": 15000,
+      "ge_cost": 270,
+      "value": 24000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "automatic_air_extinguisher",
+      "tier": 3,
+      "req_exp": 17000,
+      "ge_cost": 310,
+      "value": 27000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98_main_rotor",
+      "tier": 2,
+      "req_exp": 15000,
+      "ge_cost": 270,
+      "value": 24000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/cd_98_main_rotor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "heli_flak_jacket",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 240,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_flak_jacket.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_structure",
+      "tier": 2,
+      "req_exp": 15000,
+      "ge_cost": 270,
+      "value": 24000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/heli_structure.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 17000,
+      "ge_cost": 310,
+      "value": 27000,
+      "repair_coeff": 0.08,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "il_28sh_upk23_gunpod",
+      "tier": 3,
+      "req_exp": 17000,
+      "ge_cost": 310,
+      "value": 27000,
+      "repair_coeff": null,
+      "icon": "modifications/gunpods.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_24_fab_250",
+      "tier": 2,
+      "req_exp": 15000,
+      "ge_cost": 270,
+      "value": 24000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_24_fab_500",
+      "tier": 3,
+      "req_exp": 17000,
+      "ge_cost": 310,
+      "value": 27000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_24_su_9M17M",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 240,
+      "value": 20000,
+      "repair_coeff": null,
+      "icon": "modifications/atgm_heli_preset.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_heli",
+      "tier": 1,
+      "req_exp": 13000,
+      "ge_cost": 240,
+      "value": 20000,
+      "repair_coeff": 0.038,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_heli_cover",
+      "tier": 4,
+      "req_exp": 43000,
+      "ge_cost": 780,
+      "value": 68000,
+      "repair_coeff": 0.069,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ns23_belt_pack",
+      "tier": 4,
+      "req_exp": 43000,
+      "ge_cost": 780,
+      "value": 68000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN1",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "mi_24a_default",
+      "weapons": []
+    },
+    {
+      "name": "mi_24a_ub32",
+      "weapons": []
+    },
+    {
+      "name": "mi_24a_rocket_9M17M",
+      "weapons": []
+    },
+    {
+      "name": "mi_24a_4xfab250",
+      "weapons": []
+    },
+    {
+      "name": "mi_24a_2xfab500",
+      "weapons": []
+    },
+    {
+      "name": "mi_24a_upk_23_250",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 3017.0,
+    "max_load_left_wing": 800.0,
+    "max_load_right_wing": 800.0,
+    "max_disbalance": 480.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

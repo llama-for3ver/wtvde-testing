@@ -1,0 +1,53 @@
+{
+  "id": "uav_quadcopter",
+  "country": "usa",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 7,
+  "economic_rank": 24,
+  "br": {
+    "arcade": 10.7,
+    "realistic": 10.7,
+    "simulation": 10.7
+  },
+  "premium": true,
+  "value": 0,
+  "req_exp": 210000,
+  "ge_cost": 9270,
+  "train1_cost": 10000,
+  "train2_cost": 940000,
+  "train3_cost_gold": 2800,
+  "train3_cost_exp": 2150000,
+  "sl_mul_arcade": 2.2,
+  "sl_mul_realistic": 6.28,
+  "sl_mul_simulator": 12.0,
+  "exp_mul": 2.32,
+  "repair_time_arcade": 104.46,
+  "repair_time_realistic": 270.27,
+  "repair_time_simulator": 270.27,
+  "repair_time_no_crew_arcade": 544.92,
+  "repair_time_no_crew_realistic": 876.54,
+  "repair_time_no_crew_simulator": 876.54,
+  "repair_cost_arcade": 1960,
+  "repair_cost_realistic": 6206,
+  "repair_cost_simulator": 5875,
+  "repair_cost_per_min_arcade": 853,
+  "repair_cost_per_min_realistic": 884,
+  "repair_cost_per_min_simulator": 712,
+  "repair_cost_full_upgraded_arcade": 1960,
+  "repair_cost_full_upgraded_realistic": 6206,
+  "repair_cost_full_upgraded_simulator": 5875,
+  "thermal_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": "GEN2+",
+    "gunner_device": null
+  },
+  "has_customizable_weapons": false
+}

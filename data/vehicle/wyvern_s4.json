@@ -1,0 +1,362 @@
+{
+  "id": "wyvern_s4",
+  "country": "britain",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "naval_aircraft",
+    "strike_aircraft",
+    "torpedo"
+  ],
+  "rank": 4,
+  "economic_rank": 12,
+  "br": {
+    "arcade": 4.3,
+    "realistic": 5.0,
+    "simulation": 5.3,
+    "ground_realistic": 4.7,
+    "ground_simulation": 4.7
+  },
+  "premium": true,
+  "value": 0,
+  "req_exp": 46000,
+  "ge_cost": 2980,
+  "crew_total_count": 1,
+  "train1_cost": 10000,
+  "train2_cost": 250000,
+  "train3_cost_gold": 820,
+  "train3_cost_exp": 870000,
+  "sl_mul_arcade": 1.71,
+  "sl_mul_realistic": 3.14,
+  "sl_mul_simulator": 9.84,
+  "exp_mul": 1.6,
+  "repair_time_arcade": 20.85,
+  "repair_time_realistic": 46.91,
+  "repair_time_simulator": 81.27,
+  "repair_time_no_crew_arcade": 377.7,
+  "repair_time_no_crew_realistic": 429.82,
+  "repair_time_no_crew_simulator": 498.54,
+  "repair_cost_arcade": 1117,
+  "repair_cost_realistic": 2002,
+  "repair_cost_simulator": 3917,
+  "repair_cost_per_min_arcade": 426,
+  "repair_cost_per_min_realistic": 432,
+  "repair_cost_per_min_simulator": 369,
+  "repair_cost_full_upgraded_arcade": 1117,
+  "repair_cost_full_upgraded_realistic": 2002,
+  "repair_cost_full_upgraded_simulator": 3917,
+  "aerodynamics": {
+    "length": 12.8,
+    "wingspan": 13.4,
+    "wing_area": 35.0,
+    "empty_weight": 7490.0,
+    "max_takeoff_weight": 11113.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "blackburn_tc",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_torpedo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "gloster_rc",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "gloster_rc_add",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_lbc",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_mbc",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "halker_rc",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_belt_pack",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk5_new_gun",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "red_angel",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "wyvern_s4_default",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_8x25lb_rockets",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_8x60lb_rockets",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_16x25lb_rockets",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_16x60lb_rockets",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_redangel",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_3x500lb",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_3x500lb_sap",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_3x1000lb",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_1x2000lb_sap",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_torpedo_mk15",
+      "weapons": []
+    },
+    {
+      "name": "wyvern_s4_torpedo_mk15_16x60lb_rockets",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1500.0,
+    "max_load_left_wing": 750.0,
+    "max_load_right_wing": 750.0,
+    "max_disbalance": 480.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 10,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 11,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

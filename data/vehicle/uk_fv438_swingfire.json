@@ -1,0 +1,214 @@
+{
+  "id": "uk_fv438_swingfire",
+  "country": "britain",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "missile_tank",
+    "tank_destroyer"
+  ],
+  "rank": 5,
+  "economic_rank": 18,
+  "br": {
+    "arcade": 8.0,
+    "realistic": 8.0,
+    "simulation": 8.0
+  },
+  "premium": false,
+  "value": 300000,
+  "req_exp": 105000,
+  "crew_total_count": 3,
+  "train1_cost": 86000,
+  "train2_cost": 300000,
+  "train3_cost_gold": 1200,
+  "train3_cost_exp": 720000,
+  "sl_mul_arcade": 1.52,
+  "sl_mul_realistic": 2.1,
+  "sl_mul_simulator": 2.5,
+  "exp_mul": 1.96,
+  "repair_time_arcade": 117.18,
+  "repair_time_realistic": 234.36,
+  "repair_time_simulator": 162.36,
+  "repair_time_no_crew_arcade": 570.36,
+  "repair_time_no_crew_realistic": 804.72,
+  "repair_time_no_crew_simulator": 660.72,
+  "repair_cost_arcade": 5474,
+  "repair_cost_realistic": 5520,
+  "repair_cost_simulator": 9140,
+  "repair_cost_per_min_arcade": 1130,
+  "repair_cost_per_min_realistic": 1034,
+  "repair_cost_per_min_simulator": 1113,
+  "repair_cost_full_upgraded_arcade": 6684,
+  "repair_cost_full_upgraded_realistic": 6740,
+  "repair_cost_full_upgraded_simulator": 11160,
+  "required_vehicle": "uk_as_90_mk_2",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 15932,
+  "modifications": [
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 4400,
+      "ge_cost": 170,
+      "value": 11000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 6800,
+      "ge_cost": 170,
+      "value": 11000,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 9900,
+      "ge_cost": 250,
+      "value": 16000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 280,
+      "value": 18000,
+      "repair_coeff": 0.031,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 6800,
+      "ge_cost": 170,
+      "value": 11000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 9100,
+      "ge_cost": 230,
+      "value": 15000,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 9900,
+      "ge_cost": 250,
+      "value": 16000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 11000,
+      "ge_cost": 280,
+      "value": 18000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 4,
+      "req_exp": 9900,
+      "ge_cost": 250,
+      "value": 16000,
+      "repair_coeff": 0.046,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 5900,
+      "ge_cost": 230,
+      "value": 15000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "170mm_bae_swingfire_fv438_launcher_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "170mm_swingfire",
+          "ammo_type": "atgm_tank",
+          "caliber": 0.17,
+          "mass": 27.0,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "7_62mm_L3A1_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.00762,
+          "mass": 0.009849433,
+          "speed": 835.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

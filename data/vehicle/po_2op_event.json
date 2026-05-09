@@ -1,0 +1,225 @@
+{
+  "id": "po_2op_event",
+  "country": "ussr",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 1,
+  "economic_rank": 1,
+  "br": {
+    "arcade": 1.0,
+    "realistic": 1.0,
+    "simulation": 1.0
+  },
+  "premium": false,
+  "value": 700,
+  "req_exp": 2900,
+  "crew_total_count": 2,
+  "train1_cost": 200,
+  "train2_cost": 1000,
+  "train3_cost_gold": 20,
+  "train3_cost_exp": 96000,
+  "sl_mul_arcade": 0.15,
+  "sl_mul_realistic": 0.3,
+  "sl_mul_simulator": 0.56,
+  "exp_mul": 1.0,
+  "repair_time_arcade": 0.18,
+  "repair_time_realistic": 0.36,
+  "repair_time_simulator": 0.36,
+  "repair_time_no_crew_arcade": 336.36,
+  "repair_time_no_crew_realistic": 336.72,
+  "repair_time_no_crew_simulator": 336.72,
+  "repair_cost_arcade": 135,
+  "repair_cost_realistic": 188,
+  "repair_cost_simulator": 216,
+  "repair_cost_per_min_arcade": 39,
+  "repair_cost_per_min_realistic": 41,
+  "repair_cost_per_min_simulator": 31,
+  "repair_cost_full_upgraded_arcade": 135,
+  "repair_cost_full_upgraded_realistic": 188,
+  "repair_cost_full_upgraded_simulator": 216,
+  "aerodynamics": {
+    "length": 8.17,
+    "wingspan": 11.4,
+    "wing_area": 33.15,
+    "empty_weight": 761.0,
+    "max_takeoff_weight": 1450.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonGAU_13A",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        },
+        {
+          "name": null,
+          "ammo_type": "apcr_t",
+          "caliber": 0.03,
+          "mass": 0.43,
+          "speed": 980.0,
+          "max_distance": 3660.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.03,
+          "mass": 0.378,
+          "speed": 1020.0,
+          "max_distance": 3660.0,
+          "explosive_type": "rdx",
+          "explosive_mass": 0.058
+        }
+      ]
+    }
+  ]
+}

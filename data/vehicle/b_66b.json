@@ -1,0 +1,181 @@
+{
+  "id": "b_66b",
+  "country": "usa",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "jet_bomber"
+  ],
+  "rank": 6,
+  "economic_rank": 22,
+  "br": {
+    "arcade": 9.0,
+    "realistic": 9.0,
+    "simulation": 9.0,
+    "ground_realistic": 8.7,
+    "ground_simulation": 8.7
+  },
+  "premium": false,
+  "release_date": "2025-09-23",
+  "value": 480000,
+  "req_exp": 170000,
+  "crew_total_count": 3,
+  "train1_cost": 135000,
+  "train2_cost": 480000,
+  "train3_cost_gold": 2400,
+  "train3_cost_exp": 950000,
+  "sl_mul_arcade": 1.02,
+  "sl_mul_realistic": 2.67,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.2,
+  "repair_time_arcade": 135.18,
+  "repair_time_realistic": 653.05,
+  "repair_time_simulator": 663.35,
+  "repair_time_no_crew_arcade": 606.36,
+  "repair_time_no_crew_realistic": 1642.1,
+  "repair_time_no_crew_simulator": 1662.7,
+  "repair_cost_arcade": 3370,
+  "repair_cost_realistic": 11799,
+  "repair_cost_simulator": 17155,
+  "repair_cost_per_min_arcade": 1323,
+  "repair_cost_per_min_realistic": 1331,
+  "repair_cost_per_min_simulator": 972,
+  "repair_cost_full_upgraded_arcade": 4250,
+  "repair_cost_full_upgraded_realistic": 14880,
+  "repair_cost_full_upgraded_simulator": 21633,
+  "required_vehicle": "b-57",
+  "aerodynamics": {
+    "length": 19.96,
+    "wingspan": 19.51,
+    "wing_area": 88.8,
+    "empty_weight": 13350.0,
+    "max_takeoff_weight": 25854.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 14000,
+      "ge_cost": 360,
+      "value": 22000,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 19000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 19000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 280,
+      "value": 17000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 47000,
+      "ge_cost": 1200,
+      "value": 75000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 280,
+      "value": 17000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "t_160_belt_pack",
+      "tier": 1,
+      "req_exp": 14000,
+      "ge_cost": 360,
+      "value": 22000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "t_160_new_gun",
+      "tier": 3,
+      "req_exp": 12000,
+      "ge_cost": 310,
+      "value": 19000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "us_3000lb_mk118",
+      "tier": 2,
+      "req_exp": 11000,
+      "ge_cost": 280,
+      "value": 17000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "b_66b_default",
+      "weapons": []
+    },
+    {
+      "name": "b_66b_3000lb",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 5550.0,
+    "max_load_left_wing": 2000.0,
+    "max_load_right_wing": 2000.0,
+    "max_disbalance": 1500.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

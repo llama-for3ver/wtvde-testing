@@ -1,0 +1,163 @@
+{
+  "id": "wasp_has_mk1",
+  "country": "britain",
+  "unit_class": "exp_helicopter",
+  "unit_move_type": "helicopter",
+  "vehicle_type": "utility_helicopter",
+  "vehicle_sub_types": [
+    "utility_helicopter"
+  ],
+  "rank": 5,
+  "economic_rank": 19,
+  "br": {
+    "arcade": 9.0,
+    "realistic": 9.0,
+    "simulation": 9.0
+  },
+  "premium": false,
+  "release_date": "2019-09-10",
+  "value": 490000,
+  "req_exp": 150000,
+  "crew_total_count": 2,
+  "train1_cost": 140000,
+  "train2_cost": 490000,
+  "train3_cost_gold": 1800,
+  "train3_cost_exp": 780000,
+  "sl_mul_arcade": 1.0,
+  "sl_mul_realistic": 3.0,
+  "sl_mul_simulator": 4.3,
+  "exp_mul": 2.02,
+  "repair_time_arcade": 298.04,
+  "repair_time_realistic": 198.36,
+  "repair_time_simulator": 252.36,
+  "repair_time_no_crew_arcade": 932.08,
+  "repair_time_no_crew_realistic": 732.72,
+  "repair_time_no_crew_simulator": 840.72,
+  "repair_cost_arcade": 10253,
+  "repair_cost_realistic": 2964,
+  "repair_cost_simulator": 4996,
+  "repair_cost_per_min_arcade": 848,
+  "repair_cost_per_min_realistic": 861,
+  "repair_cost_per_min_simulator": 966,
+  "repair_cost_full_upgraded_arcade": 12832,
+  "repair_cost_full_upgraded_realistic": 3710,
+  "repair_cost_full_upgraded_simulator": 6253,
+  "required_vehicle": "scout_ah_mk1",
+  "modifications": [
+    {
+      "name": "cd_98_main_rotor",
+      "tier": 2,
+      "req_exp": 30000,
+      "ge_cost": 230,
+      "value": 47000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/cd_98_main_rotor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "heli_flak_jacket",
+      "tier": 1,
+      "req_exp": 27000,
+      "ge_cost": 210,
+      "value": 42000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_flak_jacket.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_structure",
+      "tier": 2,
+      "req_exp": 30000,
+      "ge_cost": 230,
+      "value": 47000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/heli_structure.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 67000,
+      "ge_cost": 520,
+      "value": 105000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_heli",
+      "tier": 1,
+      "req_exp": 27000,
+      "ge_cost": 210,
+      "value": 42000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_heli_cover",
+      "tier": 4,
+      "req_exp": 87000,
+      "ge_cost": 680,
+      "value": 135000,
+      "repair_coeff": 0.063,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN1",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "presets": [
+    {
+      "name": "wasp_has_mk1_default",
+      "weapons": [
+        {
+          "name": "fr_ss_11",
+          "weapon_type": "rocket",
+          "count": 4,
+          "ammos": [
+            {
+              "name": "fr_ss_11",
+              "ammo_type": "atgm_tank",
+              "caliber": 0.164,
+              "mass": 29.99,
+              "speed": 220.0,
+              "max_distance": 3500.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wasp_has_mk1_ss12",
+      "weapons": [
+        {
+          "name": "fr_ss_12",
+          "weapon_type": "rocket",
+          "count": 2,
+          "ammos": [
+            {
+              "name": "fr_ss_12",
+              "ammo_type": "atgm_tank",
+              "caliber": 0.21,
+              "mass": 76.0,
+              "speed": 210.0,
+              "max_distance": 7000.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 4.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

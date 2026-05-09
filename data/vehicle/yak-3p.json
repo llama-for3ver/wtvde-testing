@@ -1,0 +1,564 @@
+{
+  "id": "yak-3p",
+  "country": "ussr",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter"
+  ],
+  "rank": 4,
+  "economic_rank": 13,
+  "br": {
+    "arcade": 5.3,
+    "realistic": 5.0,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "value": 185000,
+  "req_exp": 54000,
+  "crew_total_count": 1,
+  "train1_cost": 52000,
+  "train2_cost": 185000,
+  "train3_cost_gold": 940,
+  "train3_cost_exp": 480000,
+  "sl_mul_arcade": 0.93,
+  "sl_mul_realistic": 2.12,
+  "sl_mul_simulator": 4.44,
+  "exp_mul": 1.66,
+  "repair_time_arcade": 45.18,
+  "repair_time_realistic": 162.36,
+  "repair_time_simulator": 72.36,
+  "repair_time_no_crew_arcade": 426.36,
+  "repair_time_no_crew_realistic": 660.72,
+  "repair_time_no_crew_simulator": 480.72,
+  "repair_cost_arcade": 2650,
+  "repair_cost_realistic": 5998,
+  "repair_cost_simulator": 8928,
+  "repair_cost_per_min_arcade": 847,
+  "repair_cost_per_min_realistic": 841,
+  "repair_cost_per_min_simulator": 679,
+  "repair_cost_full_upgraded_arcade": 3275,
+  "repair_cost_full_upgraded_realistic": 7414,
+  "repair_cost_full_upgraded_simulator": 11036,
+  "required_vehicle": "yak-3",
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 4700,
+      "ge_cost": 240,
+      "value": 8500,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "b20_new_gun",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 260,
+      "value": 9300,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 5900,
+      "ge_cost": 300,
+      "value": 11000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 5900,
+      "ge_cost": 300,
+      "value": 11000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 175,
+      "value": 6400,
+      "repair_coeff": 0.033,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 260,
+      "value": 9300,
+      "repair_coeff": 0.041,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 4700,
+      "ge_cost": 240,
+      "value": 8500,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "shvak_belt_pack",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 175,
+      "value": 6400,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 175,
+      "value": 6400,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ussr_fuel_b-100",
+      "tier": 4,
+      "req_exp": 5100,
+      "ge_cost": 260,
+      "value": 9300,
+      "repair_coeff": 0.25,
+      "icon": "modifications/oil.avif",
+      "mod_class": "lth"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonB20M",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.0056
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        }
+      ]
+    },
+    {
+      "name": "cannonB20S",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.0056
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.02,
+          "mass": 0.091,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.004
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_i",
+          "caliber": 0.02,
+          "mass": 0.0969,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "frag_i_t",
+          "caliber": 0.02,
+          "mass": 0.096,
+          "speed": 800.0,
+          "max_distance": 3500.0,
+          "explosive_type": "a_ix_2",
+          "explosive_mass": 0.00413
+        }
+      ]
+    }
+  ]
+}

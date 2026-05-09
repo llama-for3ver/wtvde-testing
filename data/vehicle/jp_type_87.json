@@ -1,0 +1,356 @@
+{
+  "id": "jp_type_87",
+  "country": "japan",
+  "unit_class": "exp_SPAA",
+  "unit_move_type": "tank",
+  "vehicle_type": "spaa",
+  "vehicle_sub_types": [
+    "spaa"
+  ],
+  "rank": 6,
+  "economic_rank": 20,
+  "br": {
+    "arcade": 8.3,
+    "realistic": 8.3,
+    "simulation": 8.3
+  },
+  "premium": false,
+  "value": 380000,
+  "req_exp": 135000,
+  "crew_total_count": 3,
+  "train1_cost": 110000,
+  "train2_cost": 380000,
+  "train3_cost_gold": 1400,
+  "train3_cost_exp": 830000,
+  "sl_mul_arcade": 1.47,
+  "sl_mul_realistic": 1.88,
+  "sl_mul_simulator": 2.34,
+  "exp_mul": 2.08,
+  "repair_time_arcade": 135.18,
+  "repair_time_realistic": 252.36,
+  "repair_time_simulator": 270.36,
+  "repair_time_no_crew_arcade": 606.36,
+  "repair_time_no_crew_realistic": 840.72,
+  "repair_time_no_crew_simulator": 876.72,
+  "repair_cost_arcade": 4795,
+  "repair_cost_realistic": 4102,
+  "repair_cost_simulator": 5159,
+  "repair_cost_per_min_arcade": 1041,
+  "repair_cost_per_min_realistic": 1042,
+  "repair_cost_per_min_simulator": 1034,
+  "repair_cost_full_upgraded_arcade": 6614,
+  "repair_cost_full_upgraded_realistic": 5658,
+  "repair_cost_full_upgraded_simulator": 7115,
+  "required_vehicle": "jp_m163_vulcan",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 38000,
+  "modifications": [
+    {
+      "name": "35mm_kda_APDS_ammo_pack",
+      "tier": 4,
+      "req_exp": 7900,
+      "ge_cost": 300,
+      "value": 13000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "35mm_kda_APHEI_ammo_pack",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "35mm_kda_HE_ammo_pack",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 230,
+      "value": 9600,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 7900,
+      "ge_cost": 300,
+      "value": 13000,
+      "repair_coeff": 0.041,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "laser_rangefinder_lws",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": 0.021,
+      "icon": "modifications/counterMeasures.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 1400,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 7900,
+      "ge_cost": 300,
+      "value": 13000,
+      "repair_coeff": 0.054,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 10000,
+      "ge_cost": 380,
+      "value": 16000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 230,
+      "value": 9600,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": 0.011,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 6000,
+      "ge_cost": 230,
+      "value": 9600,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 7900,
+      "ge_cost": 300,
+      "value": 13000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 10000,
+      "ge_cost": 380,
+      "value": 16000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 10000,
+      "ge_cost": 380,
+      "value": 16000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 4500,
+      "ge_cost": 170,
+      "value": 7200,
+      "repair_coeff": 0.022,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 4,
+      "req_exp": 7900,
+      "ge_cost": 300,
+      "value": 13000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 1800,
+      "ge_cost": 230,
+      "value": 9600,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "35mm_Oerlikon_KDA_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "35_228mm_aphe_i",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.022
+        },
+        {
+          "name": "35_228mm_aphe_i",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.022
+        },
+        {
+          "name": "35_228mm_aphe_i",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.022
+        },
+        {
+          "name": "35_228mm_he_i_t",
+          "ammo_type": "he_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.12
+        },
+        {
+          "name": "35_228mm_he_i_t",
+          "ammo_type": "he_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.12
+        },
+        {
+          "name": "35_228mm_he_i_t",
+          "ammo_type": "he_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.12
+        },
+        {
+          "name": "35_228mm_he_i_t",
+          "ammo_type": "he_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.12
+        },
+        {
+          "name": "35_228mm_aphe_i",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.022
+        },
+        {
+          "name": "35_228mm_aphe_i",
+          "ammo_type": "ap_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.022
+        },
+        {
+          "name": "35_228mm_he_i_t",
+          "ammo_type": "he_i_t",
+          "caliber": 0.035,
+          "mass": 0.55,
+          "speed": 1175.0,
+          "max_distance": 10575.0,
+          "explosive_type": "hexal",
+          "explosive_mass": 0.12
+        }
+      ]
+    }
+  ]
+}

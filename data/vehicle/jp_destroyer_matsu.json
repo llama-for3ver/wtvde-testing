@@ -1,0 +1,514 @@
+{
+  "id": "jp_destroyer_matsu",
+  "country": "japan",
+  "unit_class": "exp_destroyer",
+  "unit_move_type": "ship",
+  "vehicle_type": "destroyer",
+  "vehicle_sub_types": [
+    "destroyer"
+  ],
+  "rank": 1,
+  "economic_rank": 2,
+  "br": {
+    "arcade": 3.7,
+    "realistic": 3.7,
+    "simulation": 3.7
+  },
+  "premium": false,
+  "release_date": "2025-03-18",
+  "value": 2100,
+  "req_exp": 4000,
+  "crew_total_count": 211,
+  "train1_cost": 600,
+  "train2_cost": 2100,
+  "train3_cost_gold": 45,
+  "train3_cost_exp": 110000,
+  "sl_mul_arcade": 0.5,
+  "sl_mul_realistic": 0.86,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.0,
+  "repair_time_arcade": 0.21,
+  "repair_time_realistic": 0.55,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 336.42,
+  "repair_time_no_crew_realistic": 337.1,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 434,
+  "repair_cost_realistic": 682,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 59,
+  "repair_cost_per_min_realistic": 58,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 554,
+  "repair_cost_full_upgraded_realistic": 871,
+  "required_vehicle": "jp_destroyer_momi",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 1520000,
+  "modifications": [
+    {
+      "name": "127mm_jp_type1_naval_aa_distant_fuse_he_ammo_pack",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "25mm_type96_naval_ap_ammo_pack",
+      "tier": 1,
+      "req_exp": 260,
+      "ge_cost": 80,
+      "value": 140,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "25mm_type96_naval_incendiary_ammo_pack",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 200,
+      "ge_cost": 60,
+      "value": 105,
+      "repair_coeff": 0.008,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 320,
+      "ge_cost": 100,
+      "value": 170,
+      "repair_coeff": 0.022,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 260,
+      "ge_cost": 80,
+      "value": 140,
+      "repair_coeff": 0.024,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 320,
+      "ge_cost": 100,
+      "value": 170,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 200,
+      "ge_cost": 60,
+      "value": 105,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_ammo_wetting",
+      "tier": 4,
+      "req_exp": 320,
+      "ge_cost": 100,
+      "value": 170,
+      "repair_coeff": 0.009,
+      "icon": "modifications/ship_ammo_wetting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_anti_fragmentation_protection",
+      "tier": 3,
+      "req_exp": 200,
+      "ge_cost": 60,
+      "value": 105,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_anti_fragmentation_protection.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_bomb_mortar",
+      "tier": 4,
+      "req_exp": 320,
+      "ge_cost": 100,
+      "value": 170,
+      "repair_coeff": null,
+      "icon": "modifications/ship_mortar.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": 200,
+      "ge_cost": 60,
+      "value": 105,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": 150,
+      "ge_cost": 45,
+      "value": 80,
+      "repair_coeff": 0.033,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 260,
+      "ge_cost": 80,
+      "value": 140,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_venting",
+      "tier": 3,
+      "req_exp": 200,
+      "ge_cost": 60,
+      "value": 105,
+      "repair_coeff": 0.013,
+      "icon": "modifications/ship_venting.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "127mm_5_40_type_89_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 3,
+      "ammos": [
+        {
+          "name": "127mm_type_0_aa",
+          "ammo_type": "he_frag_dist_fuse",
+          "caliber": 0.127,
+          "mass": 23.0,
+          "speed": 720.0,
+          "max_distance": 50000.0,
+          "explosive_type": "shimose",
+          "explosive_mass": 1.78
+        }
+      ]
+    },
+    {
+      "name": "25mm_60_type96_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 25,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.025,
+          "mass": 0.283,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.025,
+          "mass": 0.283,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.025,
+          "mass": 0.283,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.025,
+          "mass": 0.25,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0165
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.025,
+          "mass": 0.243,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0085
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.025,
+          "mass": 0.255,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.00552
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.025,
+          "mass": 0.255,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.00552
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.025,
+          "mass": 0.255,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.00552
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.025,
+          "mass": 0.243,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0085
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.025,
+          "mass": 0.25,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0165
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.025,
+          "mass": 0.283,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.025,
+          "mass": 0.255,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.00552
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_t",
+          "caliber": 0.025,
+          "mass": 0.243,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.0085
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag",
+          "caliber": 0.025,
+          "mass": 0.25,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tetryl",
+          "explosive_mass": 0.0165
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.025,
+          "mass": 0.283,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i",
+          "caliber": 0.025,
+          "mass": 0.255,
+          "speed": 900.0,
+          "max_distance": 8500.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.00552
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "torpedoes",
+      "weapons": [
+        {
+          "name": "jp_610mm_type93_model_1_mod2_torpedo",
+          "weapon_type": "torpedo",
+          "count": 1,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.61,
+              "mass": 2700.0,
+              "speed": 25.2,
+              "max_distance": 20000.0,
+              "explosive_type": "tp_97",
+              "explosive_mass": 490.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "type95_bomb_mortar",
+      "weapons": [
+        {
+          "name": "depth_charge_jp_type95_mortar",
+          "weapon_type": "bomb",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.45,
+              "mass": 160.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "amatol",
+              "explosive_mass": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "type95_bomb_mortar_type90_torpedoes",
+      "weapons": [
+        {
+          "name": "depth_charge_jp_type95_mortar",
+          "weapon_type": "bomb",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.45,
+              "mass": 160.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "amatol",
+              "explosive_mass": 100.0
+            }
+          ]
+        },
+        {
+          "name": "jp_610mm_type93_model_1_mod2_torpedo",
+          "weapon_type": "torpedo",
+          "count": 1,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.61,
+              "mass": 2700.0,
+              "speed": 25.2,
+              "max_distance": 20000.0,
+              "explosive_type": "tp_97",
+              "explosive_mass": 490.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jp_destroyer_matsu_default",
+      "weapons": []
+    }
+  ]
+}

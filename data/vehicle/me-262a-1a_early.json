@@ -1,0 +1,406 @@
+{
+  "id": "me-262a-1a_early",
+  "country": "germany",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 5,
+  "economic_rank": 18,
+  "br": {
+    "arcade": 7.3,
+    "realistic": 7.0,
+    "simulation": 7.3
+  },
+  "premium": false,
+  "release_date": "2021-03-10",
+  "value": 300000,
+  "req_exp": 105000,
+  "crew_total_count": 1,
+  "train1_cost": 86000,
+  "train2_cost": 300000,
+  "train3_cost_gold": 1700,
+  "train3_cost_exp": 720000,
+  "sl_mul_arcade": 1.22,
+  "sl_mul_realistic": 2.68,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.96,
+  "repair_time_arcade": 99.18,
+  "repair_time_realistic": 306.36,
+  "repair_time_simulator": 583.04,
+  "repair_time_no_crew_arcade": 534.36,
+  "repair_time_no_crew_realistic": 948.72,
+  "repair_time_no_crew_simulator": 1502.08,
+  "repair_cost_arcade": 3730,
+  "repair_cost_realistic": 7480,
+  "repair_cost_simulator": 12836,
+  "repair_cost_per_min_arcade": 1204,
+  "repair_cost_per_min_realistic": 1202,
+  "repair_cost_per_min_simulator": 935,
+  "repair_cost_full_upgraded_arcade": 4728,
+  "repair_cost_full_upgraded_realistic": 9481,
+  "repair_cost_full_upgraded_simulator": 16268,
+  "required_vehicle": "me-262a-1a_u4",
+  "aerodynamics": {
+    "length": 10.58,
+    "wingspan": 12.5,
+    "wing_area": 21.78,
+    "empty_weight": 4280.0,
+    "max_takeoff_weight": 6520.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 9100,
+      "ge_cost": 430,
+      "value": 15000,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "Fw-190A-5_SC500",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 360,
+      "value": 12000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 360,
+      "value": 12000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "etc250_2_mod",
+      "tier": 1,
+      "req_exp": 9100,
+      "ge_cost": 430,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": 7400,
+      "ge_cost": 350,
+      "value": 12000,
+      "repair_coeff": 0.074,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "me262_r1",
+      "tier": 2,
+      "req_exp": 5100,
+      "ge_cost": 240,
+      "value": 8200,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "me262_r1_2",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 360,
+      "value": 12000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "me262_wgr21",
+      "tier": 4,
+      "req_exp": 7400,
+      "ge_cost": 350,
+      "value": 12000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mk108_belt_pack",
+      "tier": 2,
+      "req_exp": 5100,
+      "ge_cost": 240,
+      "value": 8200,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mk108_new_gun",
+      "tier": 4,
+      "req_exp": 7400,
+      "ge_cost": 350,
+      "value": 12000,
+      "repair_coeff": 0.019,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": 5100,
+      "ge_cost": 240,
+      "value": 8200,
+      "repair_coeff": 0.034,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 7400,
+      "ge_cost": 350,
+      "value": 12000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 5100,
+      "ge_cost": 240,
+      "value": 8200,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonMK108",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "i",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_n_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 1635.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_i_t_mine",
+          "caliber": 0.03,
+          "mass": 0.33,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta_petn",
+          "explosive_mass": 0.075
+        },
+        {
+          "name": null,
+          "ammo_type": "he_frag_i",
+          "caliber": 0.03,
+          "mass": 0.37,
+          "speed": 500.0,
+          "max_distance": 2500.0,
+          "explosive_type": "hta",
+          "explosive_mass": 0.04
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "ME_262A_1A_default",
+      "weapons": []
+    },
+    {
+      "name": "me-262a-2a_2xsc250",
+      "weapons": [
+        {
+          "name": "de_sc250",
+          "weapon_type": "bomb",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.368,
+              "mass": 250.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "fp60_40",
+              "explosive_mass": 125.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "me-262a-2a_1xsc500",
+      "weapons": [
+        {
+          "name": "de_sc500",
+          "weapon_type": "bomb",
+          "count": 1,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.457,
+              "mass": 500.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "fp60_40",
+              "explosive_mass": 260.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "me-262a-1a_r4m_rocket24",
+      "weapons": [
+        {
+          "name": "de_r4m_orkan_rocket",
+          "weapon_type": "rocket",
+          "count": 24,
+          "ammos": [
+            {
+              "name": "de_r4m_orkan_rocket",
+              "ammo_type": "rocket_tank",
+              "caliber": 0.055,
+              "mass": 3.85,
+              "speed": 525.0,
+              "max_distance": 6200.0,
+              "explosive_type": "hta",
+              "explosive_mass": 0.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "me-262a-1a_r4m_rocket48",
+      "weapons": [
+        {
+          "name": "de_r4m_orkan_rocket",
+          "weapon_type": "rocket",
+          "count": 48,
+          "ammos": [
+            {
+              "name": "de_r4m_orkan_rocket",
+              "ammo_type": "rocket_tank",
+              "caliber": 0.055,
+              "mass": 3.85,
+              "speed": 525.0,
+              "max_distance": 6200.0,
+              "explosive_type": "hta",
+              "explosive_mass": 0.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "me-262a-1a_2xwgr21_rockets",
+      "weapons": [
+        {
+          "name": "de_br20",
+          "weapon_type": "rocket",
+          "count": 2,
+          "ammos": [
+            {
+              "name": "de_br20",
+              "ammo_type": "rocket_tank",
+              "caliber": 0.214,
+              "mass": 112.0,
+              "speed": 320.0,
+              "max_distance": 5500.0,
+              "explosive_type": "fp02",
+              "explosive_mass": 9.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

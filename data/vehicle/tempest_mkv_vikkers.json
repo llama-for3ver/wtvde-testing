@@ -1,0 +1,168 @@
+{
+  "id": "tempest_mkv_vikkers",
+  "country": "britain",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 2,
+  "economic_rank": 6,
+  "br": {
+    "arcade": 3.3,
+    "realistic": 3.7,
+    "simulation": 4.0
+  },
+  "premium": false,
+  "value": 22000,
+  "req_exp": 11000,
+  "crew_total_count": 1,
+  "train1_cost": 6300,
+  "train2_cost": 22000,
+  "train3_cost_gold": 250,
+  "train3_cost_exp": 220000,
+  "sl_mul_arcade": 0.41,
+  "sl_mul_realistic": 0.77,
+  "sl_mul_simulator": 1.58,
+  "exp_mul": 1.24,
+  "repair_time_arcade": 1.56,
+  "repair_time_realistic": 3.46,
+  "repair_time_simulator": 11.14,
+  "repair_time_no_crew_arcade": 339.12,
+  "repair_time_no_crew_realistic": 342.92,
+  "repair_time_no_crew_simulator": 358.28,
+  "repair_cost_arcade": 582,
+  "repair_cost_realistic": 901,
+  "repair_cost_simulator": 2008,
+  "repair_cost_per_min_arcade": 220,
+  "repair_cost_per_min_realistic": 228,
+  "repair_cost_per_min_simulator": 195,
+  "repair_cost_full_upgraded_arcade": 770,
+  "repair_cost_full_upgraded_realistic": 1156,
+  "repair_cost_full_upgraded_simulator": 2578,
+  "required_vehicle": "beaufighter_mk6c",
+  "modifications": [
+    {
+      "name": "150_octan_fuel",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 95,
+      "value": 1100,
+      "repair_coeff": 0.031,
+      "icon": "modifications/oil.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1000,
+      "ge_cost": 115,
+      "value": 1300,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1300,
+      "ge_cost": 150,
+      "value": 1700,
+      "repair_coeff": 0.05,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1300,
+      "ge_cost": 150,
+      "value": 1700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1200,
+      "ge_cost": 140,
+      "value": 1600,
+      "repair_coeff": 0.035,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 95,
+      "value": 1100,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 95,
+      "value": 1100,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1000,
+      "ge_cost": 115,
+      "value": 1300,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1200,
+      "ge_cost": 140,
+      "value": 1600,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "vickersS_new_gun",
+      "tier": 4,
+      "req_exp": 840,
+      "ge_cost": 95,
+      "value": 1100,
+      "repair_coeff": 0.036,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "cannonVickers_P",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_t",
+          "caliber": 0.047,
+          "mass": 2.07,
+          "speed": 808.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

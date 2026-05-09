@@ -1,0 +1,376 @@
+{
+  "id": "nt_su_24m",
+  "country": "ussr",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 7,
+  "economic_rank": 26,
+  "br": {
+    "arcade": 11.0,
+    "realistic": 10.3,
+    "simulation": 10.3,
+    "ground_realistic": 10.7,
+    "ground_simulation": 10.7
+  },
+  "premium": false,
+  "value": 720000,
+  "req_exp": 260000,
+  "crew_total_count": 2,
+  "train1_cost": 200000,
+  "train2_cost": 720000,
+  "train3_cost_gold": 3200,
+  "train3_cost_exp": 1210000,
+  "sl_mul_arcade": 0.82,
+  "sl_mul_realistic": 3.25,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 2.44,
+  "repair_time_arcade": 171.18,
+  "repair_time_realistic": 504.36,
+  "repair_time_simulator": 306.36,
+  "repair_time_no_crew_arcade": 678.36,
+  "repair_time_no_crew_realistic": 1344.72,
+  "repair_time_no_crew_simulator": 948.72,
+  "repair_cost_arcade": 3032,
+  "repair_cost_realistic": 8001,
+  "repair_cost_simulator": 9200,
+  "repair_cost_per_min_arcade": 1123,
+  "repair_cost_per_min_realistic": 1121,
+  "repair_cost_per_min_simulator": 882,
+  "repair_cost_full_upgraded_arcade": 4891,
+  "repair_cost_full_upgraded_realistic": 12905,
+  "repair_cost_full_upgraded_simulator": 14839,
+  "aerodynamics": {
+    "length": 19.96,
+    "wingspan": 19.51,
+    "wing_area": 88.8,
+    "empty_weight": 10300.0,
+    "max_takeoff_weight": 20865.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "MAW_system_heli_false_thermal_targets_large",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": 0.132,
+      "icon": "modifications/heli_false_thermal_targets.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 18000,
+      "ge_cost": 770,
+      "value": 28000,
+      "repair_coeff": 0.085,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 14000,
+      "ge_cost": 600,
+      "value": 22000,
+      "repair_coeff": 0.063,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "f_4c_CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": 0.008,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "f_4c_g_suit",
+      "tier": 2,
+      "req_exp": 9800,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.061,
+      "icon": "modifications/g_suit.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "gsh_6_23_belt_pack",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "gsh_6_23_new_gun",
+      "tier": 2,
+      "req_exp": 9800,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 14000,
+      "ge_cost": 600,
+      "value": 22000,
+      "repair_coeff": 0.094,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "il_28sh_s24",
+      "tier": 2,
+      "req_exp": 9800,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mi_28_C13",
+      "tier": 4,
+      "req_exp": 18000,
+      "ge_cost": 770,
+      "value": 28000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket_large.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 18000,
+      "ge_cost": 770,
+      "value": 28000,
+      "repair_coeff": 0.053,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 9800,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": 0.055,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "su_17_s25",
+      "tier": 3,
+      "req_exp": 14000,
+      "ge_cost": 600,
+      "value": 22000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "su_24m2_fab_500_kab_500s",
+      "tier": 2,
+      "req_exp": 9800,
+      "ge_cost": 420,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/optical_guided_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "su_fab_1500",
+      "tier": 3,
+      "req_exp": 14000,
+      "ge_cost": 600,
+      "value": 22000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "su_fab_250_500",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "su_kab_1500l",
+      "tier": 4,
+      "req_exp": 18000,
+      "ge_cost": 770,
+      "value": 28000,
+      "repair_coeff": null,
+      "icon": "modifications/laser_guided_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "yak_38_b8m1",
+      "tier": 1,
+      "req_exp": 7300,
+      "ge_cost": 310,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_block_rocket.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "ballistic_computer": {
+    "has_gun_ccip": true,
+    "has_turret_ccip": false,
+    "has_bombs_ccip": true,
+    "has_rocket_ccip": true,
+    "has_gun_ccrp": false,
+    "has_turret_ccrp": false,
+    "has_bombs_ccrp": true,
+    "has_rocket_ccrp": false
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "nt_su_24m_default",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_bomb_ofab250",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_bomb_fab500m_62",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_bomb_fab1500",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_bomb_kab500kr",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_bomb_kab500l",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_b8m",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_s25o",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_s13",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_kh25",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_kh29l",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_kh29t",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_kh59",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rn_40",
+      "weapons": []
+    },
+    {
+      "name": "nt_su_24m_rocket_kh58u_phantasmagoria_a",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 8000.0,
+    "max_load_left_wing": 3200.0,
+    "max_load_right_wing": 3200.0,
+    "max_disbalance": 2000.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

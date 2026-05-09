@@ -1,0 +1,405 @@
+{
+  "id": "it_mas_stefano_turr",
+  "country": "italy",
+  "unit_class": "exp_torpedo_boat",
+  "unit_move_type": "fast_ship",
+  "vehicle_type": "boat",
+  "vehicle_sub_types": [
+    "boat",
+    "torpedo_boat"
+  ],
+  "rank": 2,
+  "economic_rank": 7,
+  "br": {
+    "arcade": 1.7,
+    "realistic": 1.7,
+    "simulation": 1.7
+  },
+  "premium": false,
+  "release_date": "2020-06-01",
+  "value": 32000,
+  "req_exp": 14000,
+  "crew_total_count": 16,
+  "train1_cost": 9200,
+  "train2_cost": 32000,
+  "train3_cost_gold": 320,
+  "train3_cost_exp": 250000,
+  "sl_mul_arcade": 0.79,
+  "sl_mul_realistic": 1.06,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.3,
+  "repair_time_arcade": 2.84,
+  "repair_time_realistic": 6.41,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 341.68,
+  "repair_time_no_crew_realistic": 348.82,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 749,
+  "repair_cost_realistic": 1101,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 261,
+  "repair_cost_per_min_realistic": 262,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 923,
+  "repair_cost_full_upgraded_realistic": 1357,
+  "required_vehicle": "it_ms15_1a",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 68000,
+  "modifications": [
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 1000,
+      "ge_cost": 115,
+      "value": 1400,
+      "repair_coeff": 0.042,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 140,
+      "value": 1700,
+      "repair_coeff": 0.007,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 1100,
+      "ge_cost": 130,
+      "value": 1600,
+      "repair_coeff": 0.021,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 1400,
+      "ge_cost": 165,
+      "value": 2000,
+      "repair_coeff": 0.023,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 1100,
+      "ge_cost": 130,
+      "value": 1600,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 1000,
+      "ge_cost": 115,
+      "value": 1400,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 140,
+      "value": 1700,
+      "repair_coeff": 0.017,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_depth_charge",
+      "tier": 3,
+      "req_exp": 1200,
+      "ge_cost": 140,
+      "value": 1700,
+      "repair_coeff": null,
+      "icon": "modifications/depth_charge.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_main_caliber_support",
+      "tier": 4,
+      "req_exp": 1100,
+      "ge_cost": 130,
+      "value": 1600,
+      "repair_coeff": 0.02,
+      "icon": "modifications/ship_art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_smoke_screen_system_mod",
+      "tier": 2,
+      "req_exp": 1000,
+      "ge_cost": 115,
+      "value": 1400,
+      "repair_coeff": 0.032,
+      "icon": "modifications/engine_smoke_screen_system.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 1400,
+      "ge_cost": 165,
+      "value": 2000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "torpedoes_movement_mode",
+      "tier": 4,
+      "req_exp": 1100,
+      "ge_cost": 130,
+      "value": 1600,
+      "repair_coeff": 0.004,
+      "icon": "modifications/torpedo.avif",
+      "mod_class": "firepower"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "13_2mm_76_breda_mod31_naval_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 3,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ap_t_ball",
+          "caliber": 0.0132,
+          "mass": 0.0497,
+          "speed": 790.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0132,
+          "mass": 0.052,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0132,
+          "mass": 0.0448,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0132,
+          "mass": 0.0518,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_t_ball",
+          "caliber": 0.0132,
+          "mass": 0.0497,
+          "speed": 790.0,
+          "max_distance": 4000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0132,
+          "mass": 0.052,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0132,
+          "mass": 0.0448,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.0132,
+          "mass": 0.0518,
+          "speed": 790.0,
+          "max_distance": 6500.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "6_5mm_fiat_mod26_naval_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "ball",
+          "caliber": 0.0065,
+          "mass": 0.0138,
+          "speed": 740.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0065,
+          "mass": 0.0138,
+          "speed": 740.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ball",
+          "caliber": 0.0065,
+          "mass": 0.0138,
+          "speed": 740.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.0065,
+          "mass": 0.0138,
+          "speed": 740.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "torpedoes",
+      "weapons": [
+        {
+          "name": "it_450mm_si170_torpedo",
+          "weapon_type": "torpedo",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.45,
+              "mass": 860.0,
+              "speed": 21.09,
+              "max_distance": 4000.0,
+              "explosive_type": "tnt",
+              "explosive_mass": 170.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "depth_charges",
+      "weapons": [
+        {
+          "name": "depth_charge_it_btg",
+          "weapon_type": "bomb",
+          "count": 12,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.36,
+              "mass": 63.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "depth_charges_torpedoes",
+      "weapons": [
+        {
+          "name": "depth_charge_it_btg",
+          "weapon_type": "bomb",
+          "count": 12,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "he_bomb",
+              "caliber": 0.36,
+              "mass": 63.0,
+              "speed": null,
+              "max_distance": null,
+              "explosive_type": "tnt",
+              "explosive_mass": 50.0
+            }
+          ]
+        },
+        {
+          "name": "it_450mm_si170_torpedo",
+          "weapon_type": "torpedo",
+          "count": 4,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.45,
+              "mass": 860.0,
+              "speed": 21.09,
+              "max_distance": 4000.0,
+              "explosive_type": "tnt",
+              "explosive_mass": 170.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "it_mas_stefano_turr_default",
+      "weapons": []
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "arado-234c-3",
+  "country": "germany",
+  "unit_class": "exp_bomber",
+  "unit_move_type": "air",
+  "vehicle_type": "bomber",
+  "vehicle_sub_types": [
+    "bomber",
+    "jet_bomber"
+  ],
+  "rank": 5,
+  "economic_rank": 17,
+  "br": {
+    "arcade": 8.0,
+    "realistic": 7.3,
+    "simulation": 7.3
+  },
+  "premium": false,
+  "value": 270000,
+  "req_exp": 48000,
+  "crew_total_count": 1,
+  "train1_cost": 78000,
+  "train2_cost": 270000,
+  "train3_cost_gold": 1500,
+  "train3_cost_exp": 670000,
+  "sl_mul_arcade": 0.95,
+  "sl_mul_realistic": 3.12,
+  "sl_mul_simulator": 6.0,
+  "exp_mul": 1.9,
+  "repair_time_arcade": 90.18,
+  "repair_time_realistic": 563.17,
+  "repair_time_simulator": 572.42,
+  "repair_time_no_crew_arcade": 516.36,
+  "repair_time_no_crew_realistic": 1462.34,
+  "repair_time_no_crew_simulator": 1480.84,
+  "repair_cost_arcade": 3287,
+  "repair_cost_realistic": 11858,
+  "repair_cost_simulator": 16673,
+  "repair_cost_per_min_arcade": 1187,
+  "repair_cost_per_min_realistic": 1185,
+  "repair_cost_per_min_simulator": 888,
+  "repair_cost_full_upgraded_arcade": 4145,
+  "repair_cost_full_upgraded_realistic": 14954,
+  "repair_cost_full_upgraded_simulator": 21025,
+  "required_vehicle": "arado-234",
+  "aerodynamics": {
+    "length": 12.65,
+    "wingspan": 14.41,
+    "wing_area": 26.8,
+    "empty_weight": 6790.0,
+    "max_takeoff_weight": 11100.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 5300,
+      "ge_cost": 220,
+      "value": 8600,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ar234_SC1000",
+      "tier": 3,
+      "req_exp": 6700,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 6700,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": 0.049,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "etc1800",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 6700,
+      "ge_cost": 280,
+      "value": 11000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ju-88_2xSC500",
+      "tier": 1,
+      "req_exp": 5300,
+      "ge_cost": 220,
+      "value": 8600,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg15120_belt_pack",
+      "tier": 2,
+      "req_exp": 9000,
+      "ge_cost": 380,
+      "value": 15000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "mg15120_new_gun",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 1,
+      "req_exp": 5300,
+      "ge_cost": 220,
+      "value": 8600,
+      "repair_coeff": 0.034,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 8700,
+      "ge_cost": 370,
+      "value": 14000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 9000,
+      "ge_cost": 380,
+      "value": 15000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "arado234_default",
+      "weapons": []
+    },
+    {
+      "name": "arado234_3x500",
+      "weapons": []
+    },
+    {
+      "name": "arado234_1x1000",
+      "weapons": []
+    },
+    {
+      "name": "arado-234_1x1600",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 1600.0,
+    "max_load_left_wing": 800.0,
+    "max_load_right_wing": 800.0,
+    "max_disbalance": 400.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

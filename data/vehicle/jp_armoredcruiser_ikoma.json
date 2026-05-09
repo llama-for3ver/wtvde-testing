@@ -1,0 +1,334 @@
+{
+  "id": "jp_armoredcruiser_ikoma",
+  "country": "japan",
+  "unit_class": "exp_cruiser",
+  "unit_move_type": "ship",
+  "vehicle_type": "battlecruiser",
+  "vehicle_sub_types": [
+    "battlecruiser"
+  ],
+  "rank": 4,
+  "economic_rank": 14,
+  "br": {
+    "arcade": 5.7,
+    "realistic": 5.7,
+    "simulation": 5.7
+  },
+  "premium": false,
+  "release_date": "2020-11-15",
+  "value": 185000,
+  "req_exp": 59000,
+  "crew_total_count": 820,
+  "train1_cost": 53000,
+  "train2_cost": 185000,
+  "train3_cost_gold": 1100,
+  "train3_cost_exp": 520000,
+  "sl_mul_arcade": 4.5,
+  "sl_mul_realistic": 6.0,
+  "sl_mul_simulator": 1.0,
+  "exp_mul": 1.72,
+  "repair_time_arcade": 255.79,
+  "repair_time_realistic": 521.5,
+  "repair_time_simulator": 0.0,
+  "repair_time_no_crew_arcade": 847.58,
+  "repair_time_no_crew_realistic": 1379.0,
+  "repair_time_no_crew_simulator": 0.0,
+  "repair_cost_arcade": 13111,
+  "repair_cost_realistic": 18272,
+  "repair_cost_simulator": 0,
+  "repair_cost_per_min_arcade": 676,
+  "repair_cost_per_min_realistic": 724,
+  "repair_cost_per_min_simulator": 0,
+  "repair_cost_full_upgraded_arcade": 16451,
+  "repair_cost_full_upgraded_realistic": 22926,
+  "required_vehicle": "jp_destroyer_kagero",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 13700000,
+  "modifications": [
+    {
+      "name": "152mm_jp_45_41st_yt_navy_apc_ammo_pack",
+      "tier": 1,
+      "req_exp": 2200,
+      "ge_cost": 165,
+      "value": 4000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "305mm_jp_50_41st_yt_navy_apc_ammo_pack",
+      "tier": 1,
+      "req_exp": 2200,
+      "ge_cost": 165,
+      "value": 4000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_ship_extinguisher",
+      "tier": 2,
+      "req_exp": 4100,
+      "ge_cost": 300,
+      "value": 7500,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_fire_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_aa_caliber_turrets",
+      "tier": 1,
+      "req_exp": 2200,
+      "ge_cost": 165,
+      "value": 4000,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_aa_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_aux_caliber_turrets",
+      "tier": 2,
+      "req_exp": 4100,
+      "ge_cost": 300,
+      "value": 7500,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_aux_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_main_caliber_turrets",
+      "tier": 3,
+      "req_exp": 2700,
+      "ge_cost": 200,
+      "value": 5000,
+      "repair_coeff": 0.008,
+      "icon": "modifications/new_main_caliber_turrets.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_ship_engine",
+      "tier": 4,
+      "req_exp": 5900,
+      "ge_cost": 440,
+      "value": 11000,
+      "repair_coeff": 0.021,
+      "icon": "modifications/new_ship_engine.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_hull",
+      "tier": 1,
+      "req_exp": 2200,
+      "ge_cost": 165,
+      "value": 4000,
+      "repair_coeff": 0.024,
+      "icon": "modifications/new_ship_hull.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_pumps",
+      "tier": 4,
+      "req_exp": 5900,
+      "ge_cost": 440,
+      "value": 11000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_ship_pumps.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "new_ship_rudder",
+      "tier": 2,
+      "req_exp": 4100,
+      "ge_cost": 300,
+      "value": 7500,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_ship_rudder.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "new_ship_screw",
+      "tier": 3,
+      "req_exp": 2700,
+      "ge_cost": 200,
+      "value": 5000,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_ship_screw.avif",
+      "mod_class": "seakeeping"
+    },
+    {
+      "name": "ship_ammo_wetting",
+      "tier": 4,
+      "req_exp": 5900,
+      "ge_cost": 440,
+      "value": 11000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/ship_ammo_wetting.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_anti_fragmentation_protection",
+      "tier": 3,
+      "req_exp": 2700,
+      "ge_cost": 200,
+      "value": 5000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_anti_fragmentation_protection.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_rangefinder",
+      "tier": 3,
+      "req_exp": 2700,
+      "ge_cost": 200,
+      "value": 5000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/ship_rangefinder.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "ship_tool_kit",
+      "tier": 1,
+      "req_exp": 2200,
+      "ge_cost": 165,
+      "value": 4000,
+      "repair_coeff": 0.043,
+      "icon": "modifications/ship_damage_control_crew.avif",
+      "mod_class": "unsinkability"
+    },
+    {
+      "name": "ship_venting",
+      "tier": 3,
+      "req_exp": 2700,
+      "ge_cost": 200,
+      "value": 5000,
+      "repair_coeff": 0.013,
+      "icon": "modifications/ship_venting.avif",
+      "mod_class": "unsinkability"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "120mm_45_3rd_year_type_ww1_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 12,
+      "ammos": [
+        {
+          "name": "120mm_45_3rd_yt_he",
+          "ammo_type": "he_frag_base_fuse_tank",
+          "caliber": 0.12,
+          "mass": 20.413,
+          "speed": 655.0,
+          "max_distance": 50000.0,
+          "explosive_type": "shimose",
+          "explosive_mass": 1.942
+        }
+      ]
+    },
+    {
+      "name": "152mm_45_41st_year_type_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 12,
+      "ammos": [
+        {
+          "name": "152mm_45_41st_yt_he",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.152,
+          "mass": 45.3,
+          "speed": 825.0,
+          "max_distance": 100000.0,
+          "explosive_type": "shimose",
+          "explosive_mass": 4.8
+        }
+      ]
+    },
+    {
+      "name": "305mm_45_41st_year_type_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": "305mm_50_41st_yt_he",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.305,
+          "mass": 400.06,
+          "speed": 825.0,
+          "max_distance": 100000.0,
+          "explosive_type": "shimose",
+          "explosive_mass": 34.38
+        }
+      ]
+    },
+    {
+      "name": "76mm_40_41st_year_type_naval_user_cannon",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": "76mm_40_41st_yt_he_tf",
+          "ammo_type": "he_frag_dist_fuse",
+          "caliber": 0.0762,
+          "mass": 5.67,
+          "speed": 810.0,
+          "max_distance": 15000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 0.462
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "torpedoes",
+      "weapons": [
+        {
+          "name": "jp_450mm_type38_no2b_torpedo",
+          "weapon_type": "torpedo",
+          "count": 1,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.457,
+              "mass": 663.0,
+              "speed": 16.46,
+              "max_distance": 2000.0,
+              "explosive_type": "shimose",
+              "explosive_mass": 95.0
+            }
+          ]
+        },
+        {
+          "name": "jp_533mm_type43_torpedo",
+          "weapon_type": "torpedo",
+          "count": 2,
+          "ammos": [
+            {
+              "name": null,
+              "ammo_type": "torpedo",
+              "caliber": 0.533,
+              "mass": 1187.0,
+              "speed": 13.89,
+              "max_distance": 8000.0,
+              "explosive_type": "shimose",
+              "explosive_mass": 130.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jp_armoredcruiser_ikoma_default",
+      "weapons": []
+    }
+  ]
+}

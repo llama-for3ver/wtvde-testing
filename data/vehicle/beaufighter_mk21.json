@@ -1,0 +1,335 @@
+{
+  "id": "beaufighter_mk21",
+  "country": "britain",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft",
+    "torpedo"
+  ],
+  "rank": 2,
+  "economic_rank": 7,
+  "br": {
+    "arcade": 3.0,
+    "realistic": 3.7,
+    "simulation": 4.0
+  },
+  "premium": false,
+  "value": 32000,
+  "req_exp": 6900,
+  "crew_total_count": 2,
+  "train1_cost": 9200,
+  "train2_cost": 32000,
+  "train3_cost_gold": 320,
+  "train3_cost_exp": 250000,
+  "sl_mul_arcade": 0.51,
+  "sl_mul_realistic": 0.92,
+  "sl_mul_simulator": 1.89,
+  "exp_mul": 1.3,
+  "repair_time_arcade": 2.66,
+  "repair_time_realistic": 6.41,
+  "repair_time_simulator": 18.28,
+  "repair_time_no_crew_arcade": 341.32,
+  "repair_time_no_crew_realistic": 348.82,
+  "repair_time_no_crew_simulator": 372.56,
+  "repair_cost_arcade": 684,
+  "repair_cost_realistic": 1019,
+  "repair_cost_simulator": 2306,
+  "repair_cost_per_min_arcade": 254,
+  "repair_cost_per_min_realistic": 258,
+  "repair_cost_per_min_simulator": 224,
+  "repair_cost_full_upgraded_arcade": 974,
+  "repair_cost_full_upgraded_realistic": 1406,
+  "repair_cost_full_upgraded_simulator": 3181,
+  "required_vehicle": "beaufighter_mkx",
+  "aerodynamics": {
+    "length": 12.7,
+    "wingspan": 17.63,
+    "wing_area": 41.88,
+    "empty_weight": 7333.0,
+    "max_takeoff_weight": 11080.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 550,
+      "ge_cost": 120,
+      "value": 790,
+      "repair_coeff": 0.007,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "beaufighter_rsc",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": null,
+      "icon": "modifications/rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "beaufighter_tsc",
+      "tier": 1,
+      "req_exp": 550,
+      "ge_cost": 120,
+      "value": 790,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_torpedo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg303_turret_belt_pack",
+      "tier": 3,
+      "req_exp": 690,
+      "ge_cost": 150,
+      "value": 1000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg303_turret_new_gun",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": 0.01,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_belt_pack",
+      "tier": 1,
+      "req_exp": 550,
+      "ge_cost": 120,
+      "value": 790,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50raf_new_gun",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 690,
+      "ge_cost": 150,
+      "value": 1000,
+      "repair_coeff": 0.054,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hispano_belt_pack",
+      "tier": 1,
+      "req_exp": 550,
+      "ge_cost": 120,
+      "value": 790,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk2_new_gun",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": 0.015,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk_2_1943_new_gun",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": 0.015,
+      "icon": "modifications/gun_camora_mod.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hispano_mk_2_narrow_chamber_new_gun",
+      "tier": 3,
+      "req_exp": 690,
+      "ge_cost": 150,
+      "value": 1000,
+      "repair_coeff": 0.015,
+      "icon": "modifications/gun_camora_mod.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 690,
+      "ge_cost": 150,
+      "value": 1000,
+      "repair_coeff": 0.052,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": 0.037,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": 0.046,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": 0.018,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 550,
+      "ge_cost": 120,
+      "value": 790,
+      "repair_coeff": 0.006,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "sea_hawk_2x1000lb",
+      "tier": 4,
+      "req_exp": 750,
+      "ge_cost": 160,
+      "value": 1100,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "sea_hawk_2x250lb",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "sea_hawk_2x500lb",
+      "tier": 3,
+      "req_exp": 690,
+      "ge_cost": 150,
+      "value": 1000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 520,
+      "ge_cost": 110,
+      "value": 750,
+      "repair_coeff": 0.047,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "beaufighter_mk21_default",
+      "weapons": []
+    },
+    {
+      "name": "beaufighter_mk21_rockets",
+      "weapons": []
+    },
+    {
+      "name": "beaufighter_mk21_mc250_bomb",
+      "weapons": []
+    },
+    {
+      "name": "beaufighter_mk21_mc500_bomb",
+      "weapons": []
+    },
+    {
+      "name": "beaufighter_mk21_mc1000_bomb",
+      "weapons": []
+    },
+    {
+      "name": "beaufighter_mk21_torpedo",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 930.0,
+    "max_load_left_wing": 285.0,
+    "max_load_right_wing": 285.0,
+    "max_disbalance": 235.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

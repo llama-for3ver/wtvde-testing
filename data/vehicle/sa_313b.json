@@ -1,0 +1,184 @@
+{
+  "id": "sa_313b",
+  "country": "germany",
+  "unit_class": "exp_helicopter",
+  "unit_move_type": "helicopter",
+  "vehicle_type": "utility_helicopter",
+  "vehicle_sub_types": [
+    "utility_helicopter"
+  ],
+  "rank": 5,
+  "economic_rank": 18,
+  "br": {
+    "arcade": 8.7,
+    "realistic": 8.3,
+    "simulation": 8.7
+  },
+  "premium": false,
+  "release_date": "2018-10-23",
+  "value": 390000,
+  "crew_total_count": 2,
+  "train1_cost": 110000,
+  "train2_cost": 390000,
+  "train3_cost_gold": 1700,
+  "train3_cost_exp": 720000,
+  "sl_mul_arcade": 1.0,
+  "sl_mul_realistic": 3.0,
+  "sl_mul_simulator": 4.3,
+  "exp_mul": 1.96,
+  "repair_time_arcade": 288.75,
+  "repair_time_realistic": 180.36,
+  "repair_time_simulator": 234.36,
+  "repair_time_no_crew_arcade": 913.5,
+  "repair_time_no_crew_realistic": 696.72,
+  "repair_time_no_crew_simulator": 804.72,
+  "repair_cost_arcade": 9954,
+  "repair_cost_realistic": 2938,
+  "repair_cost_simulator": 4952,
+  "repair_cost_per_min_arcade": 824,
+  "repair_cost_per_min_realistic": 853,
+  "repair_cost_per_min_simulator": 958,
+  "repair_cost_full_upgraded_arcade": 12569,
+  "repair_cost_full_upgraded_realistic": 3710,
+  "repair_cost_full_upgraded_simulator": 6253,
+  "modifications": [
+    {
+      "name": "M163_Minigun_new_gun",
+      "tier": 1,
+      "req_exp": 7600,
+      "ge_cost": 155,
+      "value": 14000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98_main_rotor",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 260,
+      "value": 24000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/cd_98_main_rotor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "heli_flak_jacket",
+      "tier": 1,
+      "req_exp": 7600,
+      "ge_cost": 155,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_flak_jacket.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_structure",
+      "tier": 2,
+      "req_exp": 13000,
+      "ge_cost": 260,
+      "value": 24000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/heli_structure.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 28000,
+      "ge_cost": 560,
+      "value": 52000,
+      "repair_coeff": 0.073,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_heli",
+      "tier": 1,
+      "req_exp": 7600,
+      "ge_cost": 155,
+      "value": 14000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_heli_cover",
+      "tier": 4,
+      "req_exp": 37000,
+      "ge_cost": 750,
+      "value": 68000,
+      "repair_coeff": 0.063,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN1",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "gunMG3",
+      "weapon_type": "cannon",
+      "count": 4,
+      "ammos": [
+        {
+          "name": null,
+          "ammo_type": "t_ball",
+          "caliber": 0.00762,
+          "mass": 0.009849433,
+          "speed": 835.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": null,
+          "ammo_type": "ap_ball",
+          "caliber": 0.00762,
+          "mass": 0.01073718,
+          "speed": 853.0,
+          "max_distance": 2000.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

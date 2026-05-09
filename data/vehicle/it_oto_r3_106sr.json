@@ -1,0 +1,246 @@
+{
+  "id": "it_oto_r3_106sr",
+  "country": "italy",
+  "unit_class": "exp_tank",
+  "unit_move_type": "wheeled_vehicle",
+  "vehicle_type": "light_tank",
+  "vehicle_sub_types": [
+    "light_tank"
+  ],
+  "rank": 5,
+  "economic_rank": 19,
+  "br": {
+    "arcade": 7.7,
+    "realistic": 8.0,
+    "simulation": 8.0
+  },
+  "premium": false,
+  "release_date": "2018-12-18",
+  "value": 340000,
+  "req_exp": 120000,
+  "crew_total_count": 4,
+  "train1_cost": 98000,
+  "train2_cost": 340000,
+  "train3_cost_gold": 1300,
+  "train3_cost_exp": 780000,
+  "sl_mul_arcade": 1.2,
+  "sl_mul_realistic": 1.67,
+  "sl_mul_simulator": 2.04,
+  "exp_mul": 2.02,
+  "repair_time_arcade": 108.18,
+  "repair_time_realistic": 234.36,
+  "repair_time_simulator": 252.36,
+  "repair_time_no_crew_arcade": 552.36,
+  "repair_time_no_crew_realistic": 804.72,
+  "repair_time_no_crew_simulator": 840.72,
+  "repair_cost_arcade": 3337,
+  "repair_cost_realistic": 3900,
+  "repair_cost_simulator": 4956,
+  "repair_cost_per_min_arcade": 1022,
+  "repair_cost_per_min_realistic": 1024,
+  "repair_cost_per_min_simulator": 1034,
+  "repair_cost_full_upgraded_arcade": 4590,
+  "repair_cost_full_upgraded_realistic": 5365,
+  "repair_cost_full_upgraded_simulator": 6817,
+  "required_vehicle": "it_c13_t90",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 3440,
+  "modifications": [
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 4600,
+      "ge_cost": 165,
+      "value": 7400,
+      "repair_coeff": 0.03,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 8300,
+      "ge_cost": 290,
+      "value": 13000,
+      "repair_coeff": 0.041,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 8300,
+      "ge_cost": 290,
+      "value": 13000,
+      "repair_coeff": 0.03,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3000,
+      "ge_cost": 165,
+      "value": 7400,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_car_suspension",
+      "tier": 2,
+      "req_exp": 4600,
+      "ge_cost": 165,
+      "value": 7400,
+      "repair_coeff": 0.021,
+      "icon": "modifications/new_car_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 4600,
+      "ge_cost": 165,
+      "value": 7400,
+      "repair_coeff": 0.018,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 8300,
+      "ge_cost": 290,
+      "value": 13000,
+      "repair_coeff": 0.054,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 8500,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 6800,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 8300,
+      "ge_cost": 290,
+      "value": 13000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 8500,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": 0.032,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_wheels",
+      "tier": 1,
+      "req_exp": 6800,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/new_wheels.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 8500,
+      "ge_cost": 300,
+      "value": 14000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 4600,
+      "ge_cost": 165,
+      "value": 7400,
+      "repair_coeff": 0.022,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 4400,
+      "ge_cost": 240,
+      "value": 11000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "106mm_106_SR_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "106mm_m344a1",
+          "ammo_type": "heat_grenade_tank",
+          "caliber": 0.106,
+          "mass": 7.96,
+          "speed": 502.92,
+          "max_distance": 7000.0,
+          "explosive_type": "comp_b",
+          "explosive_mass": 1.26
+        }
+      ]
+    },
+    {
+      "name": "12_7mm_M80_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "t_ball_M48A2",
+          "ammo_type": "he_ball",
+          "caliber": 0.0127,
+          "mass": 0.054431,
+          "speed": 525.17,
+          "max_distance": 3400.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

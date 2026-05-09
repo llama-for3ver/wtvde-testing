@@ -1,0 +1,238 @@
+{
+  "id": "bo_105pah1",
+  "country": "germany",
+  "unit_class": "exp_helicopter",
+  "unit_move_type": "helicopter",
+  "vehicle_type": "utility_helicopter",
+  "vehicle_sub_types": [
+    "utility_helicopter"
+  ],
+  "rank": 6,
+  "economic_rank": 20,
+  "br": {
+    "arcade": 9.7,
+    "realistic": 9.3,
+    "simulation": 9.7
+  },
+  "premium": false,
+  "release_date": "2018-10-23",
+  "value": 980000,
+  "req_exp": 360000,
+  "crew_total_count": 2,
+  "train1_cost": 280000,
+  "train2_cost": 980000,
+  "train3_cost_gold": 2000,
+  "train3_cost_exp": 830000,
+  "sl_mul_arcade": 1.0,
+  "sl_mul_realistic": 3.0,
+  "sl_mul_simulator": 4.19,
+  "exp_mul": 2.08,
+  "repair_time_arcade": 306.97,
+  "repair_time_realistic": 234.36,
+  "repair_time_simulator": 288.36,
+  "repair_time_no_crew_arcade": 949.94,
+  "repair_time_no_crew_realistic": 804.72,
+  "repair_time_no_crew_simulator": 912.72,
+  "repair_cost_arcade": 10186,
+  "repair_cost_realistic": 3626,
+  "repair_cost_simulator": 6058,
+  "repair_cost_per_min_arcade": 816,
+  "repair_cost_per_min_realistic": 1036,
+  "repair_cost_per_min_simulator": 1254,
+  "repair_cost_full_upgraded_arcade": 12927,
+  "repair_cost_full_upgraded_realistic": 4602,
+  "repair_cost_full_upgraded_simulator": 7688,
+  "required_vehicle": "uh_1d",
+  "modifications": [
+    {
+      "name": "bmg50_belt_pack",
+      "tier": 2,
+      "req_exp": 21000,
+      "ge_cost": 280,
+      "value": 32000,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "bmg50_new_gun",
+      "tier": 4,
+      "req_exp": 45000,
+      "ge_cost": 600,
+      "value": 69000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "cd_98_main_rotor",
+      "tier": 2,
+      "req_exp": 21000,
+      "ge_cost": 280,
+      "value": 32000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/cd_98_main_rotor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "fn_hmp400_lcc",
+      "tier": 1,
+      "req_exp": 18000,
+      "ge_cost": 240,
+      "value": 28000,
+      "repair_coeff": null,
+      "icon": "modifications/gunpods.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "fn_rmp_lc",
+      "tier": 3,
+      "req_exp": 35000,
+      "ge_cost": 460,
+      "value": 54000,
+      "repair_coeff": null,
+      "icon": "modifications/rocket_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "heli_flak_jacket",
+      "tier": 1,
+      "req_exp": 18000,
+      "ge_cost": 240,
+      "value": 28000,
+      "repair_coeff": null,
+      "icon": "modifications/heli_flak_jacket.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "heli_structure",
+      "tier": 2,
+      "req_exp": 21000,
+      "ge_cost": 280,
+      "value": 32000,
+      "repair_coeff": 0.034,
+      "icon": "modifications/heli_structure.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 3,
+      "req_exp": 35000,
+      "ge_cost": 460,
+      "value": 54000,
+      "repair_coeff": 0.074,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_heli",
+      "tier": 1,
+      "req_exp": 18000,
+      "ge_cost": 240,
+      "value": 28000,
+      "repair_coeff": 0.036,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_heli_cover",
+      "tier": 4,
+      "req_exp": 45000,
+      "ge_cost": 600,
+      "value": 69000,
+      "repair_coeff": 0.063,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": null,
+    "pilot_device": "GEN1",
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": "GEN1"
+  },
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "bo_105pah1_default",
+      "weapons": []
+    },
+    {
+      "name": "bo_105pah1_gun_pod_rmp",
+      "weapons": []
+    },
+    {
+      "name": "bo_105pah1_gun_pod_hmp400",
+      "weapons": []
+    },
+    {
+      "name": "bo_105pah1_ltc",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 950.0,
+    "max_load_left_wing": 425.0,
+    "max_load_right_wing": 425.0,
+    "max_disbalance": 400.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 7,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 8,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 9,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 10,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}

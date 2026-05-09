@@ -1,0 +1,266 @@
+{
+  "id": "cn_plz_83",
+  "country": "china",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 4,
+  "economic_rank": 15,
+  "br": {
+    "arcade": 6.3,
+    "realistic": 6.3,
+    "simulation": 6.3
+  },
+  "premium": false,
+  "release_date": "2023-10-31",
+  "value": 210000,
+  "req_exp": 71000,
+  "crew_total_count": 5,
+  "train1_cost": 61000,
+  "train2_cost": 210000,
+  "train3_cost_gold": 890,
+  "train3_cost_exp": 570000,
+  "sl_mul_arcade": 1.27,
+  "sl_mul_realistic": 1.99,
+  "sl_mul_simulator": 2.5,
+  "exp_mul": 1.78,
+  "repair_time_arcade": 81.18,
+  "repair_time_realistic": 162.36,
+  "repair_time_simulator": 198.36,
+  "repair_time_no_crew_arcade": 498.36,
+  "repair_time_no_crew_realistic": 660.72,
+  "repair_time_no_crew_simulator": 732.72,
+  "repair_cost_arcade": 3895,
+  "repair_cost_realistic": 4375,
+  "repair_cost_simulator": 5938,
+  "repair_cost_per_min_arcade": 945,
+  "repair_cost_per_min_realistic": 936,
+  "repair_cost_per_min_simulator": 929,
+  "repair_cost_full_upgraded_arcade": 4820,
+  "repair_cost_full_upgraded_realistic": 5415,
+  "repair_cost_full_upgraded_simulator": 7349,
+  "required_vehicle": "cn_su_100_1945",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 30000,
+  "modifications": [
+    {
+      "name": "152mm_china_HE_VT_ammo_pack",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 140,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "152mm_china_HE_ammo_pack",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 140,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/tank_ammo.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.009,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 10000,
+      "ge_cost": 450,
+      "value": 17000,
+      "repair_coeff": 0.048,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 140,
+      "value": 5200,
+      "repair_coeff": 0.031,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 185,
+      "value": 6800,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 185,
+      "value": 6800,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 10000,
+      "ge_cost": 450,
+      "value": 17000,
+      "repair_coeff": 0.042,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 140,
+      "value": 5200,
+      "repair_coeff": 0.028,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 3100,
+      "ge_cost": 140,
+      "value": 5200,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 3500,
+      "ge_cost": 160,
+      "value": 5800,
+      "repair_coeff": 0.02,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 4100,
+      "ge_cost": 185,
+      "value": 6800,
+      "repair_coeff": 0.009,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "12_7mm_QJC_88A_user_machinegun",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "ap_i_t_ball_bzt_44",
+          "ammo_type": "ap_i_t_ball",
+          "caliber": 0.0127,
+          "mass": 0.0456,
+          "speed": 865.0,
+          "max_distance": 3400.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "i_ball_mdz",
+          "ammo_type": "he_i_ball",
+          "caliber": 0.0127,
+          "mass": 0.04425,
+          "speed": 860.0,
+          "max_distance": 3400.0,
+          "explosive_type": "petn",
+          "explosive_mass": 0.0019
+        },
+        {
+          "name": "ap_i_t_ball_bzt_44",
+          "ammo_type": "ap_i_t_ball",
+          "caliber": 0.0127,
+          "mass": 0.0456,
+          "speed": 865.0,
+          "max_distance": 3400.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        },
+        {
+          "name": "apcr_i_ball_bs41",
+          "ammo_type": "apcr_i_ball_bs41",
+          "caliber": 0.0127,
+          "mass": 0.0538,
+          "speed": 850.0,
+          "max_distance": 3400.0,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    },
+    {
+      "name": "152mm_pl_66_gai_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "152mm_ddb_1",
+          "ammo_type": "he_frag_tank",
+          "caliber": 0.152,
+          "mass": 43.56,
+          "speed": 655.0,
+          "max_distance": 10000.0,
+          "explosive_type": "tnt",
+          "explosive_mass": 5.86
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "f-89d",
+  "country": "usa",
+  "unit_class": "exp_fighter",
+  "unit_move_type": "air",
+  "vehicle_type": "fighter",
+  "vehicle_sub_types": [
+    "fighter",
+    "jet_fighter"
+  ],
+  "rank": 5,
+  "economic_rank": 19,
+  "br": {
+    "arcade": 6.7,
+    "realistic": 7.0,
+    "simulation": 7.3
+  },
+  "premium": true,
+  "release_date": "2019-09-10",
+  "value": 0,
+  "req_exp": 120000,
+  "ge_cost": 7540,
+  "crew_total_count": 2,
+  "train1_cost": 10000,
+  "train2_cost": 550000,
+  "train3_cost_gold": 1800,
+  "train3_cost_exp": 1550000,
+  "sl_mul_arcade": 2.6,
+  "sl_mul_realistic": 6.75,
+  "sl_mul_simulator": 12.0,
+  "exp_mul": 2.02,
+  "repair_time_arcade": 70.71,
+  "repair_time_realistic": 216.27,
+  "repair_time_simulator": 135.27,
+  "repair_time_no_crew_arcade": 477.42,
+  "repair_time_no_crew_realistic": 768.54,
+  "repair_time_no_crew_simulator": 606.54,
+  "repair_cost_arcade": 2083,
+  "repair_cost_realistic": 6376,
+  "repair_cost_simulator": 8679,
+  "repair_cost_per_min_arcade": 634,
+  "repair_cost_per_min_realistic": 787,
+  "repair_cost_per_min_simulator": 550,
+  "repair_cost_full_upgraded_arcade": 2083,
+  "repair_cost_full_upgraded_realistic": 6376,
+  "repair_cost_full_upgraded_simulator": 8679,
+  "aerodynamics": {
+    "length": 19.96,
+    "wingspan": 19.51,
+    "wing_area": 88.8,
+    "empty_weight": 10300.0,
+    "max_takeoff_weight": 20865.0,
+    "max_altitude": null,
+    "turn_time": null,
+    "runway_length_required": null,
+    "max_speed_at_altitude": null
+  },
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "air_extinguisher",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_engine_extinguisher.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105_jet",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_compressor_jet",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/jet_compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": null,
+      "ge_cost": 0,
+      "value": 0,
+      "repair_coeff": null,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "presets": [
+    {
+      "name": "f_89_default",
+      "weapons": []
+    },
+    {
+      "name": "f_89_HVAR",
+      "weapons": [
+        {
+          "name": "us_2_75_in_ffar_mighty_mouse",
+          "weapon_type": "rocket",
+          "count": 104,
+          "ammos": [
+            {
+              "name": "us_2_75_in_ffar_mighty_mouse",
+              "ammo_type": "heat_fs_tank",
+              "caliber": 0.07,
+              "mass": 8.981129,
+              "speed": 701.0,
+              "max_distance": 12000.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 0.907185
+            }
+          ]
+        },
+        {
+          "name": "us_5_in_hvar_a",
+          "weapon_type": "rocket",
+          "count": 8,
+          "ammos": [
+            {
+              "name": "us_5_in_hvar",
+              "ammo_type": "he_frag_fs_tank",
+              "caliber": 0.127,
+              "mass": 62.8,
+              "speed": 403.0,
+              "max_distance": 7000.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 3.45
+            }
+          ]
+        },
+        {
+          "name": "us_5_in_hvar_b",
+          "weapon_type": "rocket",
+          "count": 8,
+          "ammos": [
+            {
+              "name": "us_5_in_hvar",
+              "ammo_type": "he_frag_fs_tank",
+              "caliber": 0.127,
+              "mass": 62.8,
+              "speed": 403.0,
+              "max_distance": 7000.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 3.45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "f_89_rockets_mighty_mouse_m439",
+      "weapons": [
+        {
+          "name": "us_2_75_in_ffar_mighty_mouse_m439",
+          "weapon_type": "rocket",
+          "count": 104,
+          "ammos": [
+            {
+              "name": "us_2_75_in_ffar_mighty_mouse_m439",
+              "ammo_type": "aam",
+              "caliber": 0.07,
+              "mass": 8.12,
+              "speed": 701.0,
+              "max_distance": 6200.0,
+              "explosive_type": "comp_b",
+              "explosive_mass": 0.404
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

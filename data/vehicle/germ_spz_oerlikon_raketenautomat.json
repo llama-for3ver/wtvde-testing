@@ -1,0 +1,197 @@
+{
+  "id": "germ_spz_oerlikon_raketenautomat",
+  "country": "germany",
+  "unit_class": "exp_tank_destroyer",
+  "unit_move_type": "tank",
+  "vehicle_type": "tank_destroyer",
+  "vehicle_sub_types": [
+    "tank_destroyer"
+  ],
+  "rank": 5,
+  "economic_rank": 18,
+  "br": {
+    "arcade": 7.7,
+    "realistic": 8.0,
+    "simulation": 8.0
+  },
+  "premium": false,
+  "release_date": "2023-06-14",
+  "value": 300000,
+  "req_exp": 105000,
+  "crew_total_count": 3,
+  "train1_cost": 86000,
+  "train2_cost": 300000,
+  "train3_cost_gold": 1200,
+  "train3_cost_exp": 720000,
+  "sl_mul_arcade": 1.52,
+  "sl_mul_realistic": 2.1,
+  "sl_mul_simulator": 2.5,
+  "exp_mul": 1.96,
+  "repair_time_arcade": 117.18,
+  "repair_time_realistic": 234.36,
+  "repair_time_simulator": 162.36,
+  "repair_time_no_crew_arcade": 570.36,
+  "repair_time_no_crew_realistic": 804.72,
+  "repair_time_no_crew_simulator": 660.72,
+  "repair_cost_arcade": 5508,
+  "repair_cost_realistic": 5553,
+  "repair_cost_simulator": 9196,
+  "repair_cost_per_min_arcade": 1137,
+  "repair_cost_per_min_realistic": 1040,
+  "repair_cost_per_min_simulator": 1119,
+  "repair_cost_full_upgraded_arcade": 6684,
+  "repair_cost_full_upgraded_realistic": 6740,
+  "repair_cost_full_upgraded_simulator": 11160,
+  "required_vehicle": "germ_pzh_2000",
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 16000,
+  "modifications": [
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 4400,
+      "ge_cost": 190,
+      "value": 11000,
+      "repair_coeff": 0.008,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 6800,
+      "ge_cost": 190,
+      "value": 11000,
+      "repair_coeff": 0.016,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 15000,
+      "ge_cost": 420,
+      "value": 24000,
+      "repair_coeff": 0.047,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 210,
+      "value": 12000,
+      "repair_coeff": 0.03,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 6100,
+      "ge_cost": 170,
+      "value": 9800,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_suspension",
+      "tier": 2,
+      "req_exp": 6800,
+      "ge_cost": 190,
+      "value": 11000,
+      "repair_coeff": 0.01,
+      "icon": "modifications/new_tank_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_tracks",
+      "tier": 1,
+      "req_exp": 6100,
+      "ge_cost": 170,
+      "value": 9800,
+      "repair_coeff": 0.012,
+      "icon": "modifications/new_tank_traks.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 15000,
+      "ge_cost": 420,
+      "value": 24000,
+      "repair_coeff": 0.041,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 210,
+      "value": 12000,
+      "repair_coeff": 0.028,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 7600,
+      "ge_cost": 210,
+      "value": 12000,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 4000,
+      "ge_cost": 170,
+      "value": 9800,
+      "repair_coeff": 0.008,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "ir_devices": {
+    "commander_device": null,
+    "driver_device": "GEN1",
+    "pilot_device": null,
+    "sight_device": null,
+    "targeting_pod_device": null,
+    "gunner_device": null
+  },
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "81mm_Oerlikon_Typ_3Z_8Dla_Raketenautomat_user_cannon",
+      "weapon_type": "cannon",
+      "count": 2,
+      "ammos": [
+        {
+          "name": "81mm_pl03",
+          "ammo_type": "heat_grenade_tank",
+          "caliber": 0.081,
+          "mass": 13.2,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

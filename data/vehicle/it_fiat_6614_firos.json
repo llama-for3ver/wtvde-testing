@@ -1,0 +1,239 @@
+{
+  "id": "it_fiat_6614_firos",
+  "country": "italy",
+  "unit_class": "exp_tank",
+  "unit_move_type": "wheeled_vehicle",
+  "vehicle_type": "light_tank",
+  "vehicle_sub_types": [
+    "light_tank"
+  ],
+  "rank": 5,
+  "economic_rank": 16,
+  "br": {
+    "arcade": 7.7,
+    "realistic": 7.7,
+    "simulation": 7.7
+  },
+  "premium": true,
+  "event": "2025_03_tank",
+  "release_date": "2025-03-13",
+  "value": 240000,
+  "req_exp": 82000,
+  "crew_total_count": 3,
+  "train1_cost": 68000,
+  "train2_cost": 240000,
+  "train3_cost_gold": 990,
+  "train3_cost_exp": 620000,
+  "sl_mul_arcade": 1.04,
+  "sl_mul_realistic": 1.51,
+  "sl_mul_simulator": 1.85,
+  "exp_mul": 1.84,
+  "repair_time_arcade": 72.18,
+  "repair_time_realistic": 162.36,
+  "repair_time_simulator": 180.36,
+  "repair_time_no_crew_arcade": 480.36,
+  "repair_time_no_crew_realistic": 660.72,
+  "repair_time_no_crew_simulator": 696.72,
+  "repair_cost_arcade": 2804,
+  "repair_cost_realistic": 3291,
+  "repair_cost_simulator": 4196,
+  "repair_cost_per_min_arcade": 866,
+  "repair_cost_per_min_realistic": 864,
+  "repair_cost_per_min_simulator": 875,
+  "repair_cost_full_upgraded_arcade": 4069,
+  "repair_cost_full_upgraded_realistic": 4776,
+  "repair_cost_full_upgraded_simulator": 6090,
+  "engine": {
+    "max_speed_rb_sb": null,
+    "max_reverse_speed_rb_sb": null,
+    "max_speed_ab": null,
+    "max_reverse_speed_ab": null,
+    "max_rpm": null,
+    "min_rpm": null,
+    "horse_power_rb_sb": null,
+    "horse_power_ab": null
+  },
+  "mass": 8700,
+  "modifications": [
+    {
+      "name": "airstrike",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 150,
+      "value": 5200,
+      "repair_coeff": 0.032,
+      "icon": "modifications/airstrike.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "art_support",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 220,
+      "value": 7500,
+      "repair_coeff": 0.044,
+      "icon": "modifications/art_support.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "improved_optics",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 220,
+      "value": 7500,
+      "repair_coeff": 0.032,
+      "icon": "modifications/scouting.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "manual_extinguisher",
+      "tier": 2,
+      "req_exp": 2100,
+      "ge_cost": 150,
+      "value": 5200,
+      "repair_coeff": 0.01,
+      "icon": "modifications/extinguisher.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "new_car_suspension",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 150,
+      "value": 5200,
+      "repair_coeff": 0.022,
+      "icon": "modifications/new_car_suspension.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_brakes",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 150,
+      "value": 5200,
+      "repair_coeff": 0.019,
+      "icon": "modifications/new_tank_break.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_engine",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 220,
+      "value": 7500,
+      "repair_coeff": 0.057,
+      "icon": "modifications/new_tank_engine.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_filter",
+      "tier": 3,
+      "req_exp": 5900,
+      "ge_cost": 280,
+      "value": 9600,
+      "repair_coeff": 0.036,
+      "icon": "modifications/new_tank_filter.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_horizontal_aiming",
+      "tier": 1,
+      "req_exp": 4800,
+      "ge_cost": 220,
+      "value": 7800,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_tank_horizontal_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_tank_transmission",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 220,
+      "value": 7500,
+      "repair_coeff": 0.049,
+      "icon": "modifications/new_tank_transmission.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "new_tank_vertical_aiming",
+      "tier": 3,
+      "req_exp": 5900,
+      "ge_cost": 280,
+      "value": 9600,
+      "repair_coeff": 0.033,
+      "icon": "modifications/new_tank_vertical_aiming.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "new_wheels",
+      "tier": 1,
+      "req_exp": 4800,
+      "ge_cost": 220,
+      "value": 7800,
+      "repair_coeff": 0.015,
+      "icon": "modifications/new_wheels.avif",
+      "mod_class": "mobility"
+    },
+    {
+      "name": "tank_medical_kit",
+      "tier": 3,
+      "req_exp": 5900,
+      "ge_cost": 280,
+      "value": 9600,
+      "repair_coeff": null,
+      "icon": "modifications/tank_medkit.avif",
+      "mod_class": "protection"
+    },
+    {
+      "name": "tank_new_gun",
+      "tier": 2,
+      "req_exp": 3200,
+      "ge_cost": 150,
+      "value": 5200,
+      "repair_coeff": 0.023,
+      "icon": "modifications/tank_cannon.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_smoke_screen_system_mod",
+      "tier": 4,
+      "req_exp": 4600,
+      "ge_cost": 220,
+      "value": 7500,
+      "repair_coeff": 0.055,
+      "icon": "modifications/smoke_screen.avif",
+      "mod_class": "firepower"
+    },
+    {
+      "name": "tank_tool_kit",
+      "tier": 1,
+      "req_exp": 3100,
+      "ge_cost": 220,
+      "value": 7800,
+      "repair_coeff": 0.01,
+      "icon": "modifications/tank_tool_kit.avif",
+      "mod_class": "protection"
+    }
+  ],
+  "has_customizable_weapons": false,
+  "weapons": [
+    {
+      "name": "50mm_firos_6_user_cannon",
+      "weapon_type": "cannon",
+      "count": 1,
+      "ammos": [
+        {
+          "name": "50mm_arf_8m3",
+          "ammo_type": "heat_grenade_tank",
+          "caliber": 0.05,
+          "mass": 4.8,
+          "speed": null,
+          "max_distance": null,
+          "explosive_type": null,
+          "explosive_mass": null
+        }
+      ]
+    }
+  ]
+}

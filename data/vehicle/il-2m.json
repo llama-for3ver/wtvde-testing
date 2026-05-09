@@ -1,0 +1,310 @@
+{
+  "id": "il-2m",
+  "country": "ussr",
+  "unit_class": "exp_assault",
+  "unit_move_type": "air",
+  "vehicle_type": "assault",
+  "vehicle_sub_types": [
+    "assault",
+    "strike_aircraft"
+  ],
+  "rank": 3,
+  "economic_rank": 9,
+  "br": {
+    "arcade": 3.3,
+    "realistic": 3.3,
+    "simulation": 3.3
+  },
+  "premium": false,
+  "value": 76000,
+  "req_exp": 13000,
+  "crew_total_count": 2,
+  "train1_cost": 22000,
+  "train2_cost": 76000,
+  "train3_cost_gold": 500,
+  "train3_cost_exp": 320000,
+  "sl_mul_arcade": 0.64,
+  "sl_mul_realistic": 1.28,
+  "sl_mul_simulator": 2.51,
+  "exp_mul": 1.42,
+  "repair_time_arcade": 7.0,
+  "repair_time_realistic": 16.07,
+  "repair_time_simulator": 31.48,
+  "repair_time_no_crew_arcade": 350.0,
+  "repair_time_no_crew_realistic": 368.14,
+  "repair_time_no_crew_simulator": 398.96,
+  "repair_cost_arcade": 926,
+  "repair_cost_realistic": 1311,
+  "repair_cost_simulator": 2964,
+  "repair_cost_per_min_arcade": 351,
+  "repair_cost_per_min_realistic": 362,
+  "repair_cost_per_min_simulator": 315,
+  "repair_cost_full_upgraded_arcade": 1227,
+  "repair_cost_full_upgraded_realistic": 1685,
+  "repair_cost_full_upgraded_simulator": 3809,
+  "required_vehicle": "il_2m_1943",
+  "modifications": [
+    {
+      "name": "CdMin_Fuse",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.006,
+      "icon": "modifications/aerodinamic_fuse.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "cd_98",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 180,
+      "value": 2700,
+      "repair_coeff": 0.05,
+      "icon": "modifications/aerodinamic_wing.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "hp_105",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 180,
+      "value": 2700,
+      "repair_coeff": 0.049,
+      "icon": "modifications/new_engine.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "il2_mdz_42",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 135,
+      "value": 2000,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_bomb.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "new_compressor",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 135,
+      "value": 2000,
+      "repair_coeff": 0.035,
+      "icon": "modifications/compressor.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_cover",
+      "tier": 4,
+      "req_exp": 1600,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.042,
+      "icon": "modifications/armor_cover.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "new_engine_injection",
+      "tier": 4,
+      "req_exp": 1600,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.017,
+      "icon": "modifications/metanol.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "new_radiator",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": 0.005,
+      "icon": "modifications/radiator.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "ro_132_mod",
+      "tier": 4,
+      "req_exp": 1600,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ro_82_mod",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 180,
+      "value": 2700,
+      "repair_coeff": null,
+      "icon": "modifications/pilon_rocket.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_belt_pack",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "shkas_new_gun",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 135,
+      "value": 2000,
+      "repair_coeff": 0.009,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "structure_str",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 135,
+      "value": 2000,
+      "repair_coeff": 0.044,
+      "icon": "modifications/armor_frame.avif",
+      "mod_class": "armor"
+    },
+    {
+      "name": "ub_turret_belt_pack",
+      "tier": 1,
+      "req_exp": 1200,
+      "ge_cost": 145,
+      "value": 2200,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ub_turret_new_gun",
+      "tier": 2,
+      "req_exp": 1100,
+      "ge_cost": 135,
+      "value": 2000,
+      "repair_coeff": 0.014,
+      "icon": "modifications/turret_gun.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "ussr_fuel_b-95",
+      "tier": 4,
+      "req_exp": 1600,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.26,
+      "icon": "modifications/oil.avif",
+      "mod_class": "lth"
+    },
+    {
+      "name": "vya_belt_pack",
+      "tier": 3,
+      "req_exp": 1500,
+      "ge_cost": 180,
+      "value": 2700,
+      "repair_coeff": null,
+      "icon": "modifications/ammo.avif",
+      "mod_class": "weapon"
+    },
+    {
+      "name": "vya_new_gun",
+      "tier": 4,
+      "req_exp": 1600,
+      "ge_cost": 195,
+      "value": 2900,
+      "repair_coeff": 0.014,
+      "icon": "modifications/weapon.avif",
+      "mod_class": "weapon"
+    }
+  ],
+  "has_customizable_weapons": true,
+  "presets": [
+    {
+      "name": "default",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_ros_82",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_rbs_82",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_rofs_132",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_rbs_132",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_ao_25m",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_fab50",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_fab100",
+      "weapons": []
+    },
+    {
+      "name": "il_2m_fab250",
+      "weapons": []
+    }
+  ],
+  "customizable_presets": {
+    "max_load": 625.0,
+    "max_load_left_wing": 310.0,
+    "max_load_right_wing": 310.0,
+    "max_disbalance": 200.0,
+    "pylons": [
+      {
+        "index": 0,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 1,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      },
+      {
+        "index": 2,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 3,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 4,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 5,
+        "used_for_disbalance": false,
+        "selectable_weapons": []
+      },
+      {
+        "index": 6,
+        "used_for_disbalance": true,
+        "selectable_weapons": []
+      }
+    ]
+  }
+}
